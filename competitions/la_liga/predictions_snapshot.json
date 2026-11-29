@@ -2306,5 +2306,33 @@
       "pd": 0.17175506164429397,
       "pa": 0.1503657174682825
     }
+  },
+  "Deportivo Alav\u00e9s|RCD Espanyol de Barcelona": {
+    "home": "Deportivo Alav\u00e9s",
+    "away": "RCD Espanyol de Barcelona",
+    "date": "2026-12-04",
+    "ph": 0.44403043315884516,
+    "pd": 0.28435226927325624,
+    "pa": 0.2716172975678986,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-11-29",
+    "model": {
+      "sha": "bdf04f2",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.4931428908167951,
+      "pd": 0.27311545315015756,
+      "pa": 0.2337416560330473
+    }
   }
 }
