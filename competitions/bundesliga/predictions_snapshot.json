@@ -1701,5 +1701,33 @@
       "pd": 0.24280336572119635,
       "pa": 0.307899307984818
     }
+  },
+  "FC Bayern M\u00fcnchen|SC Paderborn 07": {
+    "home": "FC Bayern M\u00fcnchen",
+    "away": "SC Paderborn 07",
+    "date": "2026-12-04",
+    "ph": 0.7870392265659875,
+    "pd": 0.1285281062999163,
+    "pa": 0.0844326671340964,
+    "predicted_winner": "H",
+    "predicted_score": "2-0",
+    "snapped_at": "2026-11-29",
+    "model": {
+      "sha": "bdf04f2",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.806962846814889,
+      "pd": 0.11277698192230463,
+      "pa": 0.08026017126280635
+    }
   }
 }

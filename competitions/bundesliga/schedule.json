@@ -820,46 +820,46 @@
   },
   "1. FC K\u00f6ln|SV 07 Elversberg": {
     "date": "2026-11-28",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "1. FC K\u00f6ln": null,
-      "SV 07 Elversberg": null
+      "1. FC K\u00f6ln": 5,
+      "SV 07 Elversberg": 0
     },
     "round": "Matchday 11"
   },
   "1. FSV Mainz 05|1. FC Union Berlin": {
     "date": "2026-11-28",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "1. FSV Mainz 05": null,
-      "1. FC Union Berlin": null
+      "1. FSV Mainz 05": 2,
+      "1. FC Union Berlin": 1
     },
     "round": "Matchday 11"
   },
   "SC Paderborn 07|FC Schalke 04": {
     "date": "2026-11-28",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "SC Paderborn 07": null,
-      "FC Schalke 04": null
+      "SC Paderborn 07": 8,
+      "FC Schalke 04": 1
     },
     "round": "Matchday 11"
   },
   "Hamburger SV|FC Bayern M\u00fcnchen": {
     "date": "2026-11-28",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Hamburger SV": null,
-      "FC Bayern M\u00fcnchen": null
+      "Hamburger SV": 0,
+      "FC Bayern M\u00fcnchen": 0
     },
     "round": "Matchday 11"
   },
   "VfB Stuttgart|Eintracht Frankfurt": {
     "date": "2026-11-28",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "VfB Stuttgart": null,
-      "Eintracht Frankfurt": null
+      "VfB Stuttgart": 2,
+      "Eintracht Frankfurt": 2
     },
     "round": "Matchday 11"
   },
