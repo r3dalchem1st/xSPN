@@ -200,7 +200,7 @@
         "score": "0\u20131",
         "ph": 0.178,
         "pd": 0.358,
-        "pa": 0.463,
+        "pa": 0.464,
         "likely_winner": "Scotland"
       }
     ],
@@ -1160,7 +1160,7 @@
       "away": "DR Congo",
       "score": "2\u20131",
       "winner": "England",
-      "win_pct": 78.7,
+      "win_pct": 78.8,
       "ph": 0.705,
       "pd": 0.17,
       "pa": 0.125,
@@ -1230,7 +1230,7 @@
       "win_pct": 64.7,
       "ph": 0.237,
       "pd": 0.247,
-      "pa": 0.515,
+      "pa": 0.516,
       "reg_winner": "Morocco",
       "lam": 0.98,
       "mu": 1.61
@@ -1436,15 +1436,15 @@
     "mu": 1.8
   },
   "champion": "Spain",
-  "champion_pct": 92.6,
+  "champion_pct": 92.7,
   "reach_final": {
-    "Spain": 97.7,
-    "Argentina": 84.0,
-    "England": 9.1,
+    "Spain": 97.6,
+    "Argentina": 83.9,
+    "England": 9.3,
     "Colombia": 6.1,
     "France": 1.9,
     "Senegal": 0.8,
-    "USA": 0.2,
+    "USA": 0.4,
     "Algeria": 0.1
   }
 }
