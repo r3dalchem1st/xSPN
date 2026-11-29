@@ -991,19 +991,19 @@
   },
   "Leeds United FC|Coventry City FC": {
     "date": "2026-11-28",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Leeds United FC": null,
-      "Coventry City FC": null
+      "Leeds United FC": 3,
+      "Coventry City FC": 0
     },
     "round": "Matchday 12"
   },
   "Ipswich Town FC|Aston Villa FC": {
     "date": "2026-11-28",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Ipswich Town FC": null,
-      "Aston Villa FC": null
+      "Ipswich Town FC": 2,
+      "Aston Villa FC": 2
     },
     "round": "Matchday 12"
   },
@@ -1018,10 +1018,10 @@
   },
   "Manchester United FC|Brentford FC": {
     "date": "2026-11-28",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Manchester United FC": null,
-      "Brentford FC": null
+      "Manchester United FC": 0,
+      "Brentford FC": 4
     },
     "round": "Matchday 12"
   },
