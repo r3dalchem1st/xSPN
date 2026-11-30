@@ -1171,10 +1171,10 @@
   },
   "RC Celta de Vigo|Villarreal CF": {
     "date": "2026-11-29",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "RC Celta de Vigo": null,
-      "Villarreal CF": null
+      "RC Celta de Vigo": 1,
+      "Villarreal CF": 2
     },
     "round": "Matchday 14"
   },
@@ -1198,10 +1198,10 @@
   },
   "Valencia CF|CA Osasuna": {
     "date": "2026-11-29",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Valencia CF": null,
-      "CA Osasuna": null
+      "Valencia CF": 1,
+      "CA Osasuna": 1
     },
     "round": "Matchday 14"
   },
@@ -1225,10 +1225,10 @@
   },
   "Real Sociedad de F\u00fatbol|Sevilla FC": {
     "date": "2026-11-29",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Real Sociedad de F\u00fatbol": null,
-      "Sevilla FC": null
+      "Real Sociedad de F\u00fatbol": 2,
+      "Sevilla FC": 4
     },
     "round": "Matchday 14"
   },
@@ -1243,10 +1243,10 @@
   },
   "RC Deportivo La Coru\u00f1a|FC Barcelona": {
     "date": "2026-11-29",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "RC Deportivo La Coru\u00f1a": null,
-      "FC Barcelona": null
+      "RC Deportivo La Coru\u00f1a": 1,
+      "FC Barcelona": 5
     },
     "round": "Matchday 14"
   },
