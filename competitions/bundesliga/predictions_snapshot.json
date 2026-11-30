@@ -1729,5 +1729,173 @@
       "pd": 0.11277698192230463,
       "pa": 0.08026017126280635
     }
+  },
+  "1. FC Union Berlin|Hamburger SV": {
+    "home": "1. FC Union Berlin",
+    "away": "Hamburger SV",
+    "date": "2026-12-05",
+    "ph": 0.4184780178497626,
+    "pd": 0.2649460764168579,
+    "pa": 0.3165759057333798,
+    "predicted_winner": "H",
+    "predicted_score": "2-1",
+    "snapped_at": "2026-11-30",
+    "model": {
+      "sha": "ae38870",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.3797012056925552,
+      "pd": 0.2728313125714938,
+      "pa": 0.34746748173595116
+    }
+  },
+  "Bayer 04 Leverkusen|Borussia M\u00f6nchengladbach": {
+    "home": "Bayer 04 Leverkusen",
+    "away": "Borussia M\u00f6nchengladbach",
+    "date": "2026-12-05",
+    "ph": 0.6863879185646915,
+    "pd": 0.17143282738601198,
+    "pa": 0.14217925404929646,
+    "predicted_winner": "H",
+    "predicted_score": "2-1",
+    "snapped_at": "2026-11-30",
+    "model": {
+      "sha": "ae38870",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.736126669047748,
+      "pd": 0.15286975555304672,
+      "pa": 0.11100357539920534
+    }
+  },
+  "Eintracht Frankfurt|SV Werder Bremen": {
+    "home": "Eintracht Frankfurt",
+    "away": "SV Werder Bremen",
+    "date": "2026-12-05",
+    "ph": 0.5181936751417598,
+    "pd": 0.2140570553884595,
+    "pa": 0.26774926946978045,
+    "predicted_winner": "H",
+    "predicted_score": "2-1",
+    "snapped_at": "2026-11-30",
+    "model": {
+      "sha": "ae38870",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.45215143929337287,
+      "pd": 0.24184068496948452,
+      "pa": 0.30600787573714266
+    }
+  },
+  "RB Leipzig|1. FSV Mainz 05": {
+    "home": "RB Leipzig",
+    "away": "1. FSV Mainz 05",
+    "date": "2026-12-05",
+    "ph": 0.5987213817707743,
+    "pd": 0.1985294658655988,
+    "pa": 0.20274915236362703,
+    "predicted_winner": "H",
+    "predicted_score": "2-0",
+    "snapped_at": "2026-11-30",
+    "model": {
+      "sha": "ae38870",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.6054943009735,
+      "pd": 0.20030972952225715,
+      "pa": 0.19419596950424278
+    }
+  },
+  "SC Freiburg|TSG 1899 Hoffenheim": {
+    "home": "SC Freiburg",
+    "away": "TSG 1899 Hoffenheim",
+    "date": "2026-12-05",
+    "ph": 0.5258063330654962,
+    "pd": 0.21252138398829337,
+    "pa": 0.2616722829462105,
+    "predicted_winner": "H",
+    "predicted_score": "2-1",
+    "snapped_at": "2026-11-30",
+    "model": {
+      "sha": "ae38870",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.4882976552253882,
+      "pd": 0.23975189082920925,
+      "pa": 0.27195045394540257
+    }
+  },
+  "FC Augsburg|1. FC K\u00f6ln": {
+    "home": "FC Augsburg",
+    "away": "1. FC K\u00f6ln",
+    "date": "2026-12-05",
+    "ph": 0.4437943244353295,
+    "pd": 0.23870091986880568,
+    "pa": 0.31750475569586506,
+    "predicted_winner": "H",
+    "predicted_score": "2-1",
+    "snapped_at": "2026-11-30",
+    "model": {
+      "sha": "ae38870",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.4496258081660318,
+      "pd": 0.24544962134178874,
+      "pa": 0.3049245704921796
+    }
   }
 }

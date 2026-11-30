@@ -865,28 +865,28 @@
   },
   "SC Freiburg|RB Leipzig": {
     "date": "2026-11-29",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "SC Freiburg": null,
-      "RB Leipzig": null
+      "SC Freiburg": 2,
+      "RB Leipzig": 2
     },
     "round": "Matchday 11"
   },
   "TSG 1899 Hoffenheim|FC Augsburg": {
     "date": "2026-11-29",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "TSG 1899 Hoffenheim": null,
-      "FC Augsburg": null
+      "TSG 1899 Hoffenheim": 0,
+      "FC Augsburg": 4
     },
     "round": "Matchday 11"
   },
   "Borussia Dortmund|Bayer 04 Leverkusen": {
     "date": "2026-11-29",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Borussia Dortmund": null,
-      "Bayer 04 Leverkusen": null
+      "Borussia Dortmund": 1,
+      "Bayer 04 Leverkusen": 2
     },
     "round": "Matchday 11"
   },
