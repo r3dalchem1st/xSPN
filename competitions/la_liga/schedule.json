@@ -1216,10 +1216,10 @@
   },
   "RCD Espanyol de Barcelona|Getafe CF": {
     "date": "2026-11-30",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "RCD Espanyol de Barcelona": null,
-      "Getafe CF": null
+      "RCD Espanyol de Barcelona": 0,
+      "Getafe CF": 0
     },
     "round": "Matchday 14"
   },

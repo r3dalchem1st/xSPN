@@ -2446,5 +2446,117 @@
       "pd": 0.24707330576943082,
       "pa": 0.22664046568104987
     }
+  },
+  "CA Osasuna|Elche CF": {
+    "home": "CA Osasuna",
+    "away": "Elche CF",
+    "date": "2026-12-06",
+    "ph": 0.4248255829092696,
+    "pd": 0.2587448165143657,
+    "pa": 0.3164296005763649,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-01",
+    "model": {
+      "sha": "f974c4c",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.4636019364324998,
+      "pd": 0.265101952382528,
+      "pa": 0.27129611118497216
+    }
+  },
+  "Club Atl\u00e9tico de Madrid|Real Betis Balompi\u00e9": {
+    "home": "Club Atl\u00e9tico de Madrid",
+    "away": "Real Betis Balompi\u00e9",
+    "date": "2026-12-06",
+    "ph": 0.5815699077733493,
+    "pd": 0.22089640247796316,
+    "pa": 0.19753368974868774,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-01",
+    "model": {
+      "sha": "f974c4c",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.5926059269650786,
+      "pd": 0.21537688453062923,
+      "pa": 0.19201718850429206
+    }
+  },
+  "Getafe CF|Valencia CF": {
+    "home": "Getafe CF",
+    "away": "Valencia CF",
+    "date": "2026-12-06",
+    "ph": 0.36108663668328994,
+    "pd": 0.34508037288524235,
+    "pa": 0.2938329904314678,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-01",
+    "model": {
+      "sha": "f974c4c",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.3869274020918451,
+      "pd": 0.3158618955029417,
+      "pa": 0.2972107024052131
+    }
+  },
+  "Athletic Club|Real Madrid CF": {
+    "home": "Athletic Club",
+    "away": "Real Madrid CF",
+    "date": "2026-12-06",
+    "ph": 0.24775924893167298,
+    "pd": 0.2459998728518606,
+    "pa": 0.5062408782164661,
+    "predicted_winner": "A",
+    "predicted_score": "1-2",
+    "snapped_at": "2026-12-01",
+    "model": {
+      "sha": "f974c4c",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.20073782189777759,
+      "pd": 0.21637562411249422,
+      "pa": 0.5828865539897281
+    }
   }
 }
