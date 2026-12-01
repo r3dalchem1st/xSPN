@@ -1897,5 +1897,61 @@
       "pd": 0.24544962134178874,
       "pa": 0.3049245704921796
     }
+  },
+  "FC Schalke 04|Borussia Dortmund": {
+    "home": "FC Schalke 04",
+    "away": "Borussia Dortmund",
+    "date": "2026-12-06",
+    "ph": 0.09532653328952306,
+    "pd": 0.2479097412271892,
+    "pa": 0.6567637254832877,
+    "predicted_winner": "A",
+    "predicted_score": "0-1",
+    "snapped_at": "2026-12-01",
+    "model": {
+      "sha": "f974c4c",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.19616541188337355,
+      "pd": 0.22527286269339158,
+      "pa": 0.5785617254232349
+    }
+  },
+  "SV 07 Elversberg|VfB Stuttgart": {
+    "home": "SV 07 Elversberg",
+    "away": "VfB Stuttgart",
+    "date": "2026-12-06",
+    "ph": 0.27002478142839154,
+    "pd": 0.18831967334160085,
+    "pa": 0.5416555452300079,
+    "predicted_winner": "A",
+    "predicted_score": "2-3",
+    "snapped_at": "2026-12-01",
+    "model": {
+      "sha": "f974c4c",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.2629367712911412,
+      "pd": 0.22320965281417174,
+      "pa": 0.513853575894687
+    }
   }
 }
