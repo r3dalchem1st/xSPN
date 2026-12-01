@@ -231,7 +231,7 @@
         "home": "USA",
         "away": "Turkey",
         "lam": 2.06,
-        "mu": 1.65,
+        "mu": 1.64,
         "score": "2\u20131",
         "ph": 0.431,
         "pd": 0.277,
@@ -313,7 +313,7 @@
         "mu": 2.28,
         "score": "0\u20132",
         "ph": 0.095,
-        "pd": 0.241,
+        "pd": 0.242,
         "pa": 0.663,
         "likely_winner": "Ivory Coast"
       },
@@ -347,7 +347,7 @@
         "lam": 1.42,
         "mu": 1.32,
         "score": "1\u20130",
-        "ph": 0.349,
+        "ph": 0.35,
         "pd": 0.339,
         "pa": 0.311,
         "likely_winner": "Netherlands"
@@ -552,7 +552,7 @@
         "mu": 1.2,
         "score": "2\u20131",
         "ph": 0.616,
-        "pd": 0.237,
+        "pd": 0.238,
         "pa": 0.146,
         "likely_winner": "France"
       },
@@ -595,7 +595,7 @@
         "lam": 3.22,
         "mu": 0.82,
         "score": "3\u20130",
-        "ph": 0.785,
+        "ph": 0.786,
         "pd": 0.153,
         "pa": 0.061,
         "likely_winner": "Senegal"
@@ -675,7 +675,7 @@
         "mu": 1.12,
         "score": "2\u20131",
         "ph": 0.668,
-        "pd": 0.213,
+        "pd": 0.214,
         "pa": 0.119,
         "likely_winner": "Austria"
       }
@@ -687,7 +687,7 @@
         "lam": 1.42,
         "mu": 0.82,
         "score": "1\u20130",
-        "ph": 0.45,
+        "ph": 0.451,
         "pd": 0.358,
         "pa": 0.192,
         "likely_winner": "Portugal"
@@ -1083,7 +1083,7 @@
       "score": "3\u20132",
       "winner": "Argentina",
       "win_pct": 80.1,
-      "ph": 0.69,
+      "ph": 0.691,
       "pd": 0.181,
       "pa": 0.128,
       "reg_winner": "Argentina",
@@ -1140,7 +1140,7 @@
       "pa": 0.087,
       "reg_winner": "France",
       "lam": 3.3,
-      "mu": 1.05
+      "mu": 1.06
     },
     {
       "home": "Mexico",
@@ -1403,7 +1403,7 @@
       "win_pct": 59.1,
       "ph": 0.329,
       "pd": 0.226,
-      "pa": 0.446,
+      "pa": 0.445,
       "reg_winner": "Argentina",
       "lam": 1.54,
       "mu": 1.82
@@ -1436,15 +1436,15 @@
     "mu": 1.8
   },
   "champion": "Spain",
-  "champion_pct": 92.7,
+  "champion_pct": 92.6,
   "reach_final": {
-    "Spain": 97.7,
-    "Argentina": 83.9,
+    "Spain": 97.6,
+    "Argentina": 84.1,
     "England": 9.1,
-    "Colombia": 6.3,
+    "Colombia": 5.9,
     "France": 1.9,
-    "Senegal": 0.7,
+    "Senegal": 0.8,
     "USA": 0.3,
-    "Algeria": 0.1
+    "Algeria": 0.2
   }
 }
