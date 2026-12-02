@@ -2,88 +2,88 @@
   "zone_odds": {
     "AS Roma": {
       "top8": 0.0013,
-      "playoff_zone": 0.7571,
-      "eliminated": 0.2416
+      "playoff_zone": 0.7537,
+      "eliminated": 0.245
     },
     "Arsenal FC": {
-      "top8": 0.8929,
-      "playoff_zone": 0.1071,
+      "top8": 0.8941,
+      "playoff_zone": 0.1059,
       "eliminated": 0.0
     },
     "Aston Villa FC": {
-      "top8": 0.3845,
-      "playoff_zone": 0.6117,
-      "eliminated": 0.0038
+      "top8": 0.3814,
+      "playoff_zone": 0.6155,
+      "eliminated": 0.0031
     },
     "Borussia Dortmund": {
-      "top8": 0.3355,
-      "playoff_zone": 0.661,
-      "eliminated": 0.0035
+      "top8": 0.3345,
+      "playoff_zone": 0.6623,
+      "eliminated": 0.0032
     },
     "Club Atl\u00e9tico de Madrid": {
-      "top8": 0.111,
-      "playoff_zone": 0.8297,
-      "eliminated": 0.0593
+      "top8": 0.1106,
+      "playoff_zone": 0.8284,
+      "eliminated": 0.061
     },
     "Club Brugge KV": {
-      "top8": 0.1645,
-      "playoff_zone": 0.7927,
-      "eliminated": 0.0428
+      "top8": 0.1635,
+      "playoff_zone": 0.7949,
+      "eliminated": 0.0416
     },
     "Como 1907": {
-      "top8": 0.5152,
-      "playoff_zone": 0.4848,
+      "top8": 0.5185,
+      "playoff_zone": 0.4815,
       "eliminated": 0.0
     },
     "FC Barcelona": {
-      "top8": 0.8497,
-      "playoff_zone": 0.1503,
+      "top8": 0.8546,
+      "playoff_zone": 0.1454,
       "eliminated": 0.0
     },
     "FC Bayern M\u00fcnchen": {
-      "top8": 0.5144,
-      "playoff_zone": 0.4852,
-      "eliminated": 0.0004
+      "top8": 0.5165,
+      "playoff_zone": 0.4823,
+      "eliminated": 0.0012
     },
     "FC Internazionale Milano": {
-      "top8": 0.2595,
-      "playoff_zone": 0.7368,
-      "eliminated": 0.0037
+      "top8": 0.2642,
+      "playoff_zone": 0.7317,
+      "eliminated": 0.0041
     },
     "FC Porto": {
-      "top8": 0.0014,
-      "playoff_zone": 0.6088,
-      "eliminated": 0.3898
+      "top8": 0.0017,
+      "playoff_zone": 0.6126,
+      "eliminated": 0.3857
     },
     "FK Bod\u00f8/Glimt": {
-      "top8": 0.0402,
-      "playoff_zone": 0.8027,
-      "eliminated": 0.1571
+      "top8": 0.0374,
+      "playoff_zone": 0.8016,
+      "eliminated": 0.161
     },
     "FK Shakhtar Donetsk": {
       "top8": 0.0,
-      "playoff_zone": 0.2383,
-      "eliminated": 0.7617
+      "playoff_zone": 0.2432,
+      "eliminated": 0.7568
     },
     "Fenerbah\u00e7e SK": {
-      "top8": 0.0239,
-      "playoff_zone": 0.7085,
-      "eliminated": 0.2676
+      "top8": 0.0236,
+      "playoff_zone": 0.7143,
+      "eliminated": 0.2621
     },
     "Feyenoord Rotterdam": {
       "top8": 0.0,
-      "playoff_zone": 0.069,
-      "eliminated": 0.931
+      "playoff_zone": 0.0707,
+      "eliminated": 0.9293
     },
     "Galatasaray SK": {
-      "top8": 0.0598,
-      "playoff_zone": 0.8976,
-      "eliminated": 0.0426
+      "top8": 0.059,
+      "playoff_zone": 0.8993,
+      "eliminated": 0.0417
     },
     "LASK Linz": {
-      "top8": 0.0051,
-      "playoff_zone": 0.6663,
-      "eliminated": 0.3286
+      "top8": 0.0052,
+      "playoff_zone": 0.6549,
+      "eliminated": 0.3399
     },
     "Lille OSC": {
       "top8": 0.0,
@@ -91,53 +91,53 @@
       "eliminated": 0.5319
     },
     "Liverpool FC": {
-      "top8": 0.9542,
-      "playoff_zone": 0.0458,
+      "top8": 0.9492,
+      "playoff_zone": 0.0508,
       "eliminated": 0.0
     },
     "Manchester City FC": {
-      "top8": 0.423,
-      "playoff_zone": 0.5761,
-      "eliminated": 0.0009
+      "top8": 0.4067,
+      "playoff_zone": 0.5923,
+      "eliminated": 0.001
     },
     "Manchester United FC": {
-      "top8": 0.0861,
-      "playoff_zone": 0.8113,
-      "eliminated": 0.1026
+      "top8": 0.0897,
+      "playoff_zone": 0.8116,
+      "eliminated": 0.0987
     },
     "PAE AEK": {
       "top8": 0.0,
-      "playoff_zone": 0.0314,
-      "eliminated": 0.9686
+      "playoff_zone": 0.0338,
+      "eliminated": 0.9662
     },
     "PSV": {
       "top8": 0.0,
-      "playoff_zone": 0.3527,
-      "eliminated": 0.6473
+      "playoff_zone": 0.3515,
+      "eliminated": 0.6485
     },
     "Paris Saint-Germain FC": {
-      "top8": 0.9584,
-      "playoff_zone": 0.0416,
+      "top8": 0.9555,
+      "playoff_zone": 0.0445,
       "eliminated": 0.0
     },
     "RB Leipzig": {
-      "top8": 0.0011,
-      "playoff_zone": 0.4697,
-      "eliminated": 0.5292
+      "top8": 0.0009,
+      "playoff_zone": 0.4682,
+      "eliminated": 0.5309
     },
     "Racing Club de Lens": {
       "top8": 0.0,
-      "playoff_zone": 0.0019,
-      "eliminated": 0.9981
+      "playoff_zone": 0.0023,
+      "eliminated": 0.9977
     },
     "Real Betis Balompi\u00e9": {
-      "top8": 0.2337,
-      "playoff_zone": 0.7663,
+      "top8": 0.2377,
+      "playoff_zone": 0.7623,
       "eliminated": 0.0
     },
     "Real Madrid CF": {
-      "top8": 0.986,
-      "playoff_zone": 0.014,
+      "top8": 0.9867,
+      "playoff_zone": 0.0133,
       "eliminated": 0.0
     },
     "SK Slavia Praha": {
@@ -147,33 +147,33 @@
     },
     "SSC Napoli": {
       "top8": 0.0,
-      "playoff_zone": 0.2999,
-      "eliminated": 0.7001
+      "playoff_zone": 0.3002,
+      "eliminated": 0.6998
     },
     "Sabah FK": {
       "top8": 0.0,
-      "playoff_zone": 0.0215,
-      "eliminated": 0.9785
+      "playoff_zone": 0.0213,
+      "eliminated": 0.9787
     },
     "Sporting Clube de Portugal": {
-      "top8": 0.1725,
-      "playoff_zone": 0.8161,
-      "eliminated": 0.0114
+      "top8": 0.184,
+      "playoff_zone": 0.8059,
+      "eliminated": 0.0101
     },
     "VfB Stuttgart": {
-      "top8": 0.0252,
-      "playoff_zone": 0.7055,
-      "eliminated": 0.2693
+      "top8": 0.0225,
+      "playoff_zone": 0.7066,
+      "eliminated": 0.2709
     },
     "Viking FK": {
       "top8": 0.0,
-      "playoff_zone": 0.5395,
-      "eliminated": 0.4605
+      "playoff_zone": 0.5384,
+      "eliminated": 0.4616
     },
     "Villarreal CF": {
-      "top8": 0.0009,
-      "playoff_zone": 0.4309,
-      "eliminated": 0.5682
+      "top8": 0.001,
+      "playoff_zone": 0.4306,
+      "eliminated": 0.5684
     },
     "\u0160K Slovan Bratislava": {
       "top8": 0.0,
@@ -183,200 +183,200 @@
   },
   "stage_odds": {
     "AS Roma": {
-      "round_of_16": 0.4312,
-      "quarterfinal": 0.1882,
-      "semifinal": 0.0771,
-      "final": 0.0258,
-      "champion": 0.0095
+      "round_of_16": 0.4332,
+      "quarterfinal": 0.1889,
+      "semifinal": 0.0697,
+      "final": 0.0238,
+      "champion": 0.0074
     },
     "Arsenal FC": {
-      "round_of_16": 0.9909,
-      "quarterfinal": 0.7831,
-      "semifinal": 0.5906,
-      "final": 0.4216,
-      "champion": 0.268
+      "round_of_16": 0.9899,
+      "quarterfinal": 0.7834,
+      "semifinal": 0.5973,
+      "final": 0.4334,
+      "champion": 0.2757
     },
     "Aston Villa FC": {
-      "round_of_16": 0.8469,
-      "quarterfinal": 0.4789,
-      "semifinal": 0.2395,
-      "final": 0.1077,
-      "champion": 0.0476
+      "round_of_16": 0.8461,
+      "quarterfinal": 0.4805,
+      "semifinal": 0.2471,
+      "final": 0.1154,
+      "champion": 0.052
     },
     "Borussia Dortmund": {
-      "round_of_16": 0.7386,
-      "quarterfinal": 0.3006,
-      "semifinal": 0.0999,
-      "final": 0.0309,
-      "champion": 0.0101
+      "round_of_16": 0.7423,
+      "quarterfinal": 0.3021,
+      "semifinal": 0.1045,
+      "final": 0.0315,
+      "champion": 0.0122
     },
     "Club Atl\u00e9tico de Madrid": {
-      "round_of_16": 0.6598,
-      "quarterfinal": 0.326,
-      "semifinal": 0.1352,
-      "final": 0.0511,
-      "champion": 0.0185
+      "round_of_16": 0.6606,
+      "quarterfinal": 0.3148,
+      "semifinal": 0.1298,
+      "final": 0.049,
+      "champion": 0.0188
     },
     "Club Brugge KV": {
-      "round_of_16": 0.532,
-      "quarterfinal": 0.1491,
-      "semifinal": 0.0339,
-      "final": 0.0065,
-      "champion": 0.0016
+      "round_of_16": 0.5248,
+      "quarterfinal": 0.1487,
+      "semifinal": 0.0335,
+      "final": 0.0063,
+      "champion": 0.0018
     },
     "Como 1907": {
-      "round_of_16": 0.8377,
-      "quarterfinal": 0.459,
-      "semifinal": 0.2421,
-      "final": 0.1215,
-      "champion": 0.058
+      "round_of_16": 0.8412,
+      "quarterfinal": 0.4627,
+      "semifinal": 0.2433,
+      "final": 0.1222,
+      "champion": 0.0594
     },
     "FC Barcelona": {
-      "round_of_16": 0.9752,
-      "quarterfinal": 0.5876,
-      "semifinal": 0.3152,
-      "final": 0.1388,
-      "champion": 0.0609
+      "round_of_16": 0.975,
+      "quarterfinal": 0.5841,
+      "semifinal": 0.3063,
+      "final": 0.1358,
+      "champion": 0.0555
     },
     "FC Bayern M\u00fcnchen": {
-      "round_of_16": 0.9397,
-      "quarterfinal": 0.6708,
-      "semifinal": 0.4363,
-      "final": 0.2601,
-      "champion": 0.1346
+      "round_of_16": 0.9365,
+      "quarterfinal": 0.6677,
+      "semifinal": 0.435,
+      "final": 0.2548,
+      "champion": 0.1292
     },
     "FC Internazionale Milano": {
-      "round_of_16": 0.7488,
-      "quarterfinal": 0.3472,
-      "semifinal": 0.1433,
-      "final": 0.0535,
-      "champion": 0.021
+      "round_of_16": 0.7506,
+      "quarterfinal": 0.351,
+      "semifinal": 0.1483,
+      "final": 0.0517,
+      "champion": 0.0216
     },
     "FC Porto": {
-      "round_of_16": 0.224,
-      "quarterfinal": 0.0709,
-      "semifinal": 0.0194,
-      "final": 0.0048,
-      "champion": 0.0012
+      "round_of_16": 0.2198,
+      "quarterfinal": 0.0712,
+      "semifinal": 0.0214,
+      "final": 0.0063,
+      "champion": 0.0024
     },
     "FK Bod\u00f8/Glimt": {
-      "round_of_16": 0.3907,
-      "quarterfinal": 0.1318,
-      "semifinal": 0.0396,
-      "final": 0.0097,
-      "champion": 0.0033
+      "round_of_16": 0.3842,
+      "quarterfinal": 0.1309,
+      "semifinal": 0.0367,
+      "final": 0.009,
+      "champion": 0.0027
     },
     "FK Shakhtar Donetsk": {
-      "round_of_16": 0.0516,
-      "quarterfinal": 0.0086,
-      "semifinal": 0.0017,
-      "final": 0.0002,
+      "round_of_16": 0.0587,
+      "quarterfinal": 0.0116,
+      "semifinal": 0.0019,
+      "final": 0.0,
       "champion": 0.0
     },
     "Fenerbah\u00e7e SK": {
-      "round_of_16": 0.2347,
-      "quarterfinal": 0.0629,
-      "semifinal": 0.0151,
-      "final": 0.0034,
+      "round_of_16": 0.2365,
+      "quarterfinal": 0.0604,
+      "semifinal": 0.015,
+      "final": 0.0029,
       "champion": 0.0008
     },
     "Feyenoord Rotterdam": {
-      "round_of_16": 0.0179,
-      "quarterfinal": 0.0037,
-      "semifinal": 0.0009,
-      "final": 0.0003,
-      "champion": 0.0
+      "round_of_16": 0.0158,
+      "quarterfinal": 0.0041,
+      "semifinal": 0.0008,
+      "final": 0.0002,
+      "champion": 0.0001
     },
     "Galatasaray SK": {
-      "round_of_16": 0.5047,
-      "quarterfinal": 0.1678,
-      "semifinal": 0.0479,
-      "final": 0.0102,
-      "champion": 0.0021
+      "round_of_16": 0.5104,
+      "quarterfinal": 0.1633,
+      "semifinal": 0.0469,
+      "final": 0.0126,
+      "champion": 0.0027
     },
     "LASK Linz": {
-      "round_of_16": 0.251,
-      "quarterfinal": 0.0745,
-      "semifinal": 0.0194,
-      "final": 0.0042,
-      "champion": 0.0009
+      "round_of_16": 0.2443,
+      "quarterfinal": 0.0686,
+      "semifinal": 0.0173,
+      "final": 0.0038,
+      "champion": 0.0013
     },
     "Lille OSC": {
-      "round_of_16": 0.1956,
-      "quarterfinal": 0.0703,
-      "semifinal": 0.0244,
-      "final": 0.0077,
-      "champion": 0.0029
+      "round_of_16": 0.2008,
+      "quarterfinal": 0.0711,
+      "semifinal": 0.0229,
+      "final": 0.0061,
+      "champion": 0.0021
     },
     "Liverpool FC": {
-      "round_of_16": 0.9896,
-      "quarterfinal": 0.5905,
-      "semifinal": 0.322,
-      "final": 0.158,
-      "champion": 0.0763
+      "round_of_16": 0.9899,
+      "quarterfinal": 0.5875,
+      "semifinal": 0.3117,
+      "final": 0.1525,
+      "champion": 0.0683
     },
     "Manchester City FC": {
-      "round_of_16": 0.7732,
-      "quarterfinal": 0.2937,
-      "semifinal": 0.089,
-      "final": 0.0219,
-      "champion": 0.0062
+      "round_of_16": 0.7611,
+      "quarterfinal": 0.2945,
+      "semifinal": 0.0924,
+      "final": 0.0236,
+      "champion": 0.0065
     },
     "Manchester United FC": {
-      "round_of_16": 0.5221,
-      "quarterfinal": 0.2092,
-      "semifinal": 0.0729,
-      "final": 0.0243,
-      "champion": 0.0084
+      "round_of_16": 0.5287,
+      "quarterfinal": 0.2087,
+      "semifinal": 0.0728,
+      "final": 0.023,
+      "champion": 0.0077
     },
     "PAE AEK": {
-      "round_of_16": 0.0071,
-      "quarterfinal": 0.0012,
-      "semifinal": 0.0001,
+      "round_of_16": 0.0081,
+      "quarterfinal": 0.0015,
+      "semifinal": 0.0004,
       "final": 0.0,
       "champion": 0.0
     },
     "PSV": {
-      "round_of_16": 0.1494,
-      "quarterfinal": 0.0504,
-      "semifinal": 0.0156,
-      "final": 0.0033,
+      "round_of_16": 0.1482,
+      "quarterfinal": 0.0503,
+      "semifinal": 0.0141,
+      "final": 0.0031,
       "champion": 0.0011
     },
     "Paris Saint-Germain FC": {
-      "round_of_16": 0.9963,
-      "quarterfinal": 0.7615,
-      "semifinal": 0.5463,
-      "final": 0.362,
-      "champion": 0.2027
+      "round_of_16": 0.9948,
+      "quarterfinal": 0.7623,
+      "semifinal": 0.5475,
+      "final": 0.3553,
+      "champion": 0.2042
     },
     "RB Leipzig": {
-      "round_of_16": 0.1187,
-      "quarterfinal": 0.0195,
-      "semifinal": 0.003,
-      "final": 0.0002,
+      "round_of_16": 0.1171,
+      "quarterfinal": 0.0184,
+      "semifinal": 0.0024,
+      "final": 0.0006,
       "champion": 0.0
     },
     "Racing Club de Lens": {
-      "round_of_16": 0.0,
-      "quarterfinal": 0.0,
+      "round_of_16": 0.0002,
+      "quarterfinal": 0.0001,
       "semifinal": 0.0,
       "final": 0.0,
       "champion": 0.0
     },
     "Real Betis Balompi\u00e9": {
-      "round_of_16": 0.6773,
-      "quarterfinal": 0.2598,
-      "semifinal": 0.0873,
-      "final": 0.0271,
-      "champion": 0.0099
+      "round_of_16": 0.6817,
+      "quarterfinal": 0.2612,
+      "semifinal": 0.0909,
+      "final": 0.0312,
+      "champion": 0.0109
     },
     "Real Madrid CF": {
-      "round_of_16": 0.9975,
-      "quarterfinal": 0.5616,
-      "semifinal": 0.2708,
-      "final": 0.113,
-      "champion": 0.0445
+      "round_of_16": 0.9973,
+      "quarterfinal": 0.5738,
+      "semifinal": 0.2744,
+      "final": 0.1124,
+      "champion": 0.0451
     },
     "SK Slavia Praha": {
       "round_of_16": 0.0,
@@ -386,43 +386,43 @@
       "champion": 0.0
     },
     "SSC Napoli": {
-      "round_of_16": 0.0667,
-      "quarterfinal": 0.0107,
-      "semifinal": 0.0014,
+      "round_of_16": 0.0664,
+      "quarterfinal": 0.0109,
+      "semifinal": 0.0016,
       "final": 0.0003,
-      "champion": 0.0
+      "champion": 0.0001
     },
     "Sabah FK": {
-      "round_of_16": 0.0019,
-      "quarterfinal": 0.0001,
-      "semifinal": 0.0,
+      "round_of_16": 0.0022,
+      "quarterfinal": 0.0003,
+      "semifinal": 0.0001,
       "final": 0.0,
       "champion": 0.0
     },
     "Sporting Clube de Portugal": {
-      "round_of_16": 0.6191,
-      "quarterfinal": 0.2424,
-      "semifinal": 0.0861,
-      "final": 0.0273,
-      "champion": 0.0089
+      "round_of_16": 0.6302,
+      "quarterfinal": 0.2499,
+      "semifinal": 0.0926,
+      "final": 0.0296,
+      "champion": 0.0096
     },
     "VfB Stuttgart": {
-      "round_of_16": 0.2566,
-      "quarterfinal": 0.0625,
-      "semifinal": 0.0133,
-      "final": 0.0023,
+      "round_of_16": 0.2575,
+      "quarterfinal": 0.0609,
+      "semifinal": 0.0122,
+      "final": 0.0018,
       "champion": 0.0006
     },
     "Viking FK": {
-      "round_of_16": 0.1904,
-      "quarterfinal": 0.0492,
-      "semifinal": 0.0102,
-      "final": 0.0023,
-      "champion": 0.0004
+      "round_of_16": 0.1821,
+      "quarterfinal": 0.0472,
+      "semifinal": 0.0087,
+      "final": 0.0018,
+      "champion": 0.0002
     },
     "Villarreal CF": {
-      "round_of_16": 0.0631,
-      "quarterfinal": 0.0067,
+      "round_of_16": 0.0638,
+      "quarterfinal": 0.0074,
       "semifinal": 0.0005,
       "final": 0.0,
       "champion": 0.0
@@ -436,41 +436,41 @@
     }
   },
   "expected_pos": {
-    "AS Roma": 19.8724,
-    "Arsenal FC": 4.8352,
-    "Aston Villa FC": 10.3061,
-    "Borussia Dortmund": 11.3303,
-    "Club Atl\u00e9tico de Madrid": 15.741,
-    "Club Brugge KV": 14.0517,
-    "Como 1907": 8.7147,
-    "FC Barcelona": 4.9254,
-    "FC Bayern M\u00fcnchen": 9.0402,
-    "FC Internazionale Milano": 11.801,
-    "FC Porto": 22.5619,
-    "FK Bod\u00f8/Glimt": 18.8217,
-    "FK Shakhtar Donetsk": 27.0374,
-    "Fenerbah\u00e7e SK": 20.3025,
-    "Feyenoord Rotterdam": 30.3034,
-    "Galatasaray SK": 15.0442,
-    "LASK Linz": 21.6335,
-    "Lille OSC": 24.4435,
-    "Liverpool FC": 3.8514,
-    "Manchester City FC": 10.3044,
-    "Manchester United FC": 16.8598,
-    "PAE AEK": 31.2329,
-    "PSV": 25.879,
-    "Paris Saint-Germain FC": 3.4913,
-    "RB Leipzig": 24.1032,
-    "Racing Club de Lens": 33.5578,
-    "Real Betis Balompi\u00e9": 12.0229,
-    "Real Madrid CF": 2.5124,
-    "SK Slavia Praha": 34.7672,
-    "SSC Napoli": 26.698,
-    "Sabah FK": 31.3269,
-    "Sporting Clube de Portugal": 14.4336,
-    "VfB Stuttgart": 20.6063,
-    "Viking FK": 23.6585,
-    "Villarreal CF": 24.374,
-    "\u0160K Slovan Bratislava": 35.5543
+    "AS Roma": 19.8894,
+    "Arsenal FC": 4.8111999999999995,
+    "Aston Villa FC": 10.3529,
+    "Borussia Dortmund": 11.3394,
+    "Club Atl\u00e9tico de Madrid": 15.6779,
+    "Club Brugge KV": 14.093,
+    "Como 1907": 8.7255,
+    "FC Barcelona": 4.9463,
+    "FC Bayern M\u00fcnchen": 9.002,
+    "FC Internazionale Milano": 11.7572,
+    "FC Porto": 22.4748,
+    "FK Bod\u00f8/Glimt": 18.918,
+    "FK Shakhtar Donetsk": 26.9804,
+    "Fenerbah\u00e7e SK": 20.2363,
+    "Feyenoord Rotterdam": 30.2465,
+    "Galatasaray SK": 15.0773,
+    "LASK Linz": 21.7953,
+    "Lille OSC": 24.3746,
+    "Liverpool FC": 3.908,
+    "Manchester City FC": 10.4264,
+    "Manchester United FC": 16.7926,
+    "PAE AEK": 31.235,
+    "PSV": 25.8926,
+    "Paris Saint-Germain FC": 3.4663,
+    "RB Leipzig": 24.1349,
+    "Racing Club de Lens": 33.5383,
+    "Real Betis Balompi\u00e9": 11.9913,
+    "Real Madrid CF": 2.4989,
+    "SK Slavia Praha": 34.7548,
+    "SSC Napoli": 26.7035,
+    "Sabah FK": 31.3283,
+    "Sporting Clube de Portugal": 14.2587,
+    "VfB Stuttgart": 20.6489,
+    "Viking FK": 23.7423,
+    "Villarreal CF": 24.4223,
+    "\u0160K Slovan Bratislava": 35.5589
   }
 }
