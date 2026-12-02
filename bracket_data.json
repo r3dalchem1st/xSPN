@@ -548,7 +548,7 @@
       {
         "home": "France",
         "away": "Senegal",
-        "lam": 2.58,
+        "lam": 2.57,
         "mu": 1.2,
         "score": "2\u20131",
         "ph": 0.616,
@@ -1390,7 +1390,7 @@
       "win_pct": 66.1,
       "ph": 0.193,
       "pd": 0.268,
-      "pa": 0.539,
+      "pa": 0.538,
       "reg_winner": "Spain",
       "lam": 0.74,
       "mu": 1.46
@@ -1430,19 +1430,19 @@
     "win_pct": 50.8,
     "ph": 0.389,
     "pd": 0.222,
-    "pa": 0.389,
+    "pa": 0.39,
     "reg_winner": "England",
     "lam": 1.77,
     "mu": 1.8
   },
   "champion": "Spain",
-  "champion_pct": 92.6,
+  "champion_pct": 92.8,
   "reach_final": {
-    "Spain": 97.6,
-    "Argentina": 84.1,
+    "Spain": 97.7,
+    "Argentina": 83.9,
     "England": 9.1,
-    "Colombia": 5.9,
-    "France": 1.9,
+    "Colombia": 6.3,
+    "France": 1.8,
     "Senegal": 0.8,
     "USA": 0.3,
     "Algeria": 0.2
