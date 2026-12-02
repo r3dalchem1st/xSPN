@@ -2558,5 +2558,33 @@
       "pd": 0.21637562411249422,
       "pa": 0.5828865539897281
     }
+  },
+  "Sevilla FC|M\u00e1laga CF": {
+    "home": "Sevilla FC",
+    "away": "M\u00e1laga CF",
+    "date": "2026-12-07",
+    "ph": 0.6612840393307818,
+    "pd": 0.19379679867533856,
+    "pa": 0.1449191619938798,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-02",
+    "model": {
+      "sha": "0612517",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.6572979837529118,
+      "pd": 0.20828890537374664,
+      "pa": 0.13441311087334157
+    }
   }
 }
