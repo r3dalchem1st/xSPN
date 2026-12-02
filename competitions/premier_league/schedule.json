@@ -1135,10 +1135,10 @@
   },
   "Coventry City FC|Ipswich Town FC": {
     "date": "2026-12-01",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Coventry City FC": null,
-      "Ipswich Town FC": null
+      "Coventry City FC": 2,
+      "Ipswich Town FC": 0
     },
     "round": "Matchday 13"
   },
