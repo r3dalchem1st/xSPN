@@ -1,9 +1,110 @@
 {
-  "matches": [],
+  "matches": [
+    {
+      "home": "Reus FC Reddis",
+      "away": "Real Racing Club de Santander",
+      "date": "2026-12-01",
+      "correct_winner": false,
+      "brier": 1.203484306105568,
+      "log_loss": 1.9332146100977694,
+      "total_goal_error": 3,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "SD Huesca",
+      "away": "Girona FC",
+      "date": "2026-12-01",
+      "correct_winner": true,
+      "brier": 0.535448859879786,
+      "log_loss": 0.9084758300913194,
+      "total_goal_error": 4,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "SD Ponferradina",
+      "away": "FC Andorra",
+      "date": "2026-12-01",
+      "correct_winner": false,
+      "brier": 0.6547378011425821,
+      "log_loss": 1.0682448804998372,
+      "total_goal_error": 2,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Gimn\u00e1stica de Torrelavega",
+      "away": "Deportivo Alav\u00e9s",
+      "date": "2026-12-01",
+      "correct_winner": true,
+      "brier": 0.22731026682461994,
+      "log_loss": 0.49295098249029545,
+      "total_goal_error": 1,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "CD Numancia",
+      "away": "Athletic Club",
+      "date": "2026-12-01",
+      "correct_winner": true,
+      "brier": 0.15269773344407273,
+      "log_loss": 0.3842667258089553,
+      "total_goal_error": 1,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "CE Europa",
+      "away": "Rayo Vallecano de Madrid",
+      "date": "2026-12-01",
+      "correct_winner": false,
+      "brier": 0.9703264096935098,
+      "log_loss": 1.5285511369842646,
+      "total_goal_error": 5,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Antequera CF",
+      "away": "Levante UD",
+      "date": "2026-12-01",
+      "correct_winner": false,
+      "brier": 0.8641612522284818,
+      "log_loss": 1.3734636740516624,
+      "total_goal_error": 3,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Albacete",
+      "away": "UD Las Palmas",
+      "date": "2026-12-01",
+      "correct_winner": true,
+      "brier": 0.5094693439596193,
+      "log_loss": 0.8724325718773822,
+      "total_goal_error": 2,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "FC Cartagena",
+      "away": "Elche CF",
+      "date": "2026-12-01",
+      "correct_winner": false,
+      "brier": 1.179235876561315,
+      "log_loss": 1.9023908986839397,
+      "total_goal_error": 6,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "CD Extremadura",
+      "away": "Real Betis Balompi\u00e9",
+      "date": "2026-12-01",
+      "correct_winner": true,
+      "brier": 0.11438363137719279,
+      "log_loss": 0.3231609233189841,
+      "total_goal_error": 1,
+      "xg_regime": "pre_xg"
+    }
+  ],
   "summary": {
-    "n_scored": 0,
-    "accuracy": null,
-    "avg_brier": null,
-    "avg_log_loss": null
+    "n_scored": 10,
+    "accuracy": 0.5,
+    "avg_brier": 0.6411255481216747,
+    "avg_log_loss": 1.078715223390441
   }
 }

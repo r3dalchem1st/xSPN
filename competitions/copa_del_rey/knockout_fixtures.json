@@ -861,7 +861,10 @@
     "date": "2026-12-01",
     "home": "Reus FC Reddis",
     "away": "Real Racing Club de Santander",
-    "score": null,
+    "score": [
+      3,
+      1
+    ],
     "pen_score": null
   },
   {
@@ -869,7 +872,10 @@
     "date": "2026-12-01",
     "home": "SD Huesca",
     "away": "Girona FC",
-    "score": null,
+    "score": [
+      2,
+      3
+    ],
     "pen_score": null
   },
   {
@@ -877,7 +883,10 @@
     "date": "2026-12-01",
     "home": "SD Ponferradina",
     "away": "FC Andorra",
-    "score": null,
+    "score": [
+      1,
+      2
+    ],
     "pen_score": null
   },
   {
@@ -885,7 +894,10 @@
     "date": "2026-12-01",
     "home": "Gimn\u00e1stica de Torrelavega",
     "away": "Deportivo Alav\u00e9s",
-    "score": null,
+    "score": [
+      0,
+      2
+    ],
     "pen_score": null
   },
   {
@@ -893,7 +905,10 @@
     "date": "2026-12-01",
     "home": "CD Numancia",
     "away": "Athletic Club",
-    "score": null,
+    "score": [
+      0,
+      2
+    ],
     "pen_score": null
   },
   {
@@ -901,15 +916,24 @@
     "date": "2026-12-01",
     "home": "CE Europa",
     "away": "Rayo Vallecano de Madrid",
-    "score": null,
-    "pen_score": null
+    "score": [
+      4,
+      4
+    ],
+    "pen_score": [
+      4,
+      3
+    ]
   },
   {
     "round": "Round 2",
     "date": "2026-12-01",
     "home": "Antequera CF",
     "away": "Levante UD",
-    "score": null,
+    "score": [
+      2,
+      0
+    ],
     "pen_score": null
   },
   {
@@ -917,7 +941,10 @@
     "date": "2026-12-01",
     "home": "Albacete",
     "away": "UD Las Palmas",
-    "score": null,
+    "score": [
+      2,
+      1
+    ],
     "pen_score": null
   },
   {
@@ -925,7 +952,10 @@
     "date": "2026-12-01",
     "home": "FC Cartagena",
     "away": "Elche CF",
-    "score": null,
+    "score": [
+      4,
+      3
+    ],
     "pen_score": null
   },
   {
@@ -933,7 +963,10 @@
     "date": "2026-12-01",
     "home": "CD Extremadura",
     "away": "Real Betis Balompi\u00e9",
-    "score": null,
+    "score": [
+      1,
+      3
+    ],
     "pen_score": null
   },
   {
