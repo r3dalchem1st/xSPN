@@ -1106,7 +1106,10 @@
     "date": "2026-12-03",
     "home": "Real \u00c1vila CF",
     "away": "Getafe CF",
-    "score": null,
+    "score": [
+      1,
+      0
+    ],
     "pen_score": null
   },
   {
@@ -1130,7 +1133,10 @@
     "date": "2026-12-03",
     "home": "CD Atl\u00e9tico Paso",
     "away": "Sevilla FC",
-    "score": null,
+    "score": [
+      1,
+      8
+    ],
     "pen_score": null
   },
   {

@@ -209,12 +209,32 @@
       "log_loss": 1.2660219265628,
       "total_goal_error": 2,
       "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Real \u00c1vila CF",
+      "away": "Getafe CF",
+      "date": "2026-12-03",
+      "correct_winner": false,
+      "brier": 1.0994629456727099,
+      "log_loss": 1.8629052794152068,
+      "total_goal_error": 2,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "CD Atl\u00e9tico Paso",
+      "away": "Sevilla FC",
+      "date": "2026-12-03",
+      "correct_winner": true,
+      "brier": 0.427007123771011,
+      "log_loss": 0.759895639425547,
+      "total_goal_error": 6,
+      "xg_regime": "pre_xg"
     }
   ],
   "summary": {
-    "n_scored": 21,
-    "accuracy": 0.42857142857142855,
-    "avg_brier": 0.6280409284615756,
-    "avg_log_loss": 1.0413330765650348
+    "n_scored": 23,
+    "accuracy": 0.43478260869565216,
+    "avg_brier": 0.6397969377016003,
+    "avg_log_loss": 1.0648171968133255
   }
 }
