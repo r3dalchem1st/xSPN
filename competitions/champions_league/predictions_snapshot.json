@@ -1,1 +1,101 @@
-{}
+{
+  "Villarreal CF|Sabah FK": {
+    "home": "Villarreal CF",
+    "away": "Sabah FK",
+    "date": "2026-12-08",
+    "ph": 0.5175558268053736,
+    "pd": 0.22732255096400752,
+    "pa": 0.25512162223061885,
+    "predicted_winner": "H",
+    "predicted_score": "2-1",
+    "snapped_at": "2026-12-03"
+  },
+  "Viking FK|Feyenoord Rotterdam": {
+    "home": "Viking FK",
+    "away": "Feyenoord Rotterdam",
+    "date": "2026-12-08",
+    "ph": 0.6260406621954304,
+    "pd": 0.17102069987667892,
+    "pa": 0.20293863792789082,
+    "predicted_winner": "H",
+    "predicted_score": "2-1",
+    "snapped_at": "2026-12-03"
+  },
+  "FC Barcelona|Manchester City FC": {
+    "home": "FC Barcelona",
+    "away": "Manchester City FC",
+    "date": "2026-12-08",
+    "ph": 0.7094863131775626,
+    "pd": 0.13782845651678238,
+    "pa": 0.15268523030565506,
+    "predicted_winner": "H",
+    "predicted_score": "3-1",
+    "snapped_at": "2026-12-03"
+  },
+  "Aston Villa FC|Paris Saint-Germain FC": {
+    "home": "Aston Villa FC",
+    "away": "Paris Saint-Germain FC",
+    "date": "2026-12-08",
+    "ph": 0.3354550998191002,
+    "pd": 0.22860850065901145,
+    "pa": 0.4359363995218884,
+    "predicted_winner": "A",
+    "predicted_score": "0-1",
+    "snapped_at": "2026-12-03"
+  },
+  "FC Bayern M\u00fcnchen|SK Slavia Praha": {
+    "home": "FC Bayern M\u00fcnchen",
+    "away": "SK Slavia Praha",
+    "date": "2026-12-08",
+    "ph": 0.9597276258717502,
+    "pd": 0.030321568476866283,
+    "pa": 0.009950805651383605,
+    "predicted_winner": "H",
+    "predicted_score": "3-0",
+    "snapped_at": "2026-12-03"
+  },
+  "SSC Napoli|Club Brugge KV": {
+    "home": "SSC Napoli",
+    "away": "Club Brugge KV",
+    "date": "2026-12-08",
+    "ph": 0.321668996337583,
+    "pd": 0.20227028935179686,
+    "pa": 0.47606071431062014,
+    "predicted_winner": "A",
+    "predicted_score": "1-2",
+    "snapped_at": "2026-12-03"
+  },
+  "AS Roma|Sporting Clube de Portugal": {
+    "home": "AS Roma",
+    "away": "Sporting Clube de Portugal",
+    "date": "2026-12-08",
+    "ph": 0.5021289227478868,
+    "pd": 0.2169500613993117,
+    "pa": 0.28092101585280166,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-03"
+  },
+  "Manchester United FC|RB Leipzig": {
+    "home": "Manchester United FC",
+    "away": "RB Leipzig",
+    "date": "2026-12-08",
+    "ph": 0.6825326344666666,
+    "pd": 0.1682617219163158,
+    "pa": 0.14920564361701763,
+    "predicted_winner": "H",
+    "predicted_score": "2-1",
+    "snapped_at": "2026-12-03"
+  },
+  "PAE AEK|Galatasaray SK": {
+    "home": "PAE AEK",
+    "away": "Galatasaray SK",
+    "date": "2026-12-08",
+    "ph": 0.2610480165957034,
+    "pd": 0.23186899133002725,
+    "pa": 0.5070829920742692,
+    "predicted_winner": "A",
+    "predicted_score": "1-2",
+    "snapped_at": "2026-12-03"
+  }
+}
