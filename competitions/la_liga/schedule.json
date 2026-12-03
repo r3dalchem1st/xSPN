@@ -2044,10 +2044,10 @@
   },
   "Real Sociedad de F\u00fatbol|Real Madrid CF": {
     "date": "2026-12-02",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Real Sociedad de F\u00fatbol": null,
-      "Real Madrid CF": null
+      "Real Sociedad de F\u00fatbol": 0,
+      "Real Madrid CF": 4
     },
     "round": "Matchday 23"
   },
@@ -2062,10 +2062,10 @@
   },
   "FC Barcelona|Club Atl\u00e9tico de Madrid": {
     "date": "2026-12-02",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "FC Barcelona": null,
-      "Club Atl\u00e9tico de Madrid": null
+      "FC Barcelona": 2,
+      "Club Atl\u00e9tico de Madrid": 1
     },
     "round": "Matchday 23"
   },
