@@ -99,12 +99,122 @@
       "log_loss": 0.3231609233189841,
       "total_goal_error": 1,
       "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Club Portugalete",
+      "away": "RC Deportivo La Coru\u00f1a",
+      "date": "2026-12-02",
+      "correct_winner": true,
+      "brier": 0.3268541150144191,
+      "log_loss": 0.6111488259309183,
+      "total_goal_error": 4,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "UE Sant Andreu",
+      "away": "SD Eibar",
+      "date": "2026-12-02",
+      "correct_winner": false,
+      "brier": 0.644921482603691,
+      "log_loss": 1.060762346228883,
+      "total_goal_error": 4,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Cultural Leonesa",
+      "away": "CD Castell\u00f3n",
+      "date": "2026-12-02",
+      "correct_winner": false,
+      "brier": 0.7063154319529662,
+      "log_loss": 1.1237809811403299,
+      "total_goal_error": 5,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "CD Mirand\u00e9s",
+      "away": "CD Legan\u00e9s",
+      "date": "2026-12-02",
+      "correct_winner": true,
+      "brier": 0.5787859099130039,
+      "log_loss": 0.9696464180653849,
+      "total_goal_error": 8,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "CE Sabadell",
+      "away": "Sporting Gij\u00f3n",
+      "date": "2026-12-02",
+      "correct_winner": true,
+      "brier": 0.1774808260275096,
+      "log_loss": 0.41303529063906863,
+      "total_goal_error": 2,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Rayo Majadahonda",
+      "away": "RCD Mallorca",
+      "date": "2026-12-02",
+      "correct_winner": false,
+      "brier": 1.101266287683583,
+      "log_loss": 1.5799139849200687,
+      "total_goal_error": 1,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Sestao River Club",
+      "away": "Villarreal CF",
+      "date": "2026-12-02",
+      "correct_winner": true,
+      "brier": 0.15021923629652909,
+      "log_loss": 0.3766239171809181,
+      "total_goal_error": 2,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Arosa SC",
+      "away": "RC Celta de Vigo",
+      "date": "2026-12-02",
+      "correct_winner": false,
+      "brier": 0.7257422579638589,
+      "log_loss": 1.163029456119113,
+      "total_goal_error": 2,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "AD Ceuta FC",
+      "away": "C\u00e1diz CF",
+      "date": "2026-12-02",
+      "correct_winner": false,
+      "brier": 0.6833603493930536,
+      "log_loss": 1.123454756482393,
+      "total_goal_error": 2,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "UD Almer\u00eda",
+      "away": "Granada CF",
+      "date": "2026-12-02",
+      "correct_winner": false,
+      "brier": 0.9039481763378696,
+      "log_loss": 1.3934244706914445,
+      "total_goal_error": 3,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "CD Eldense",
+      "away": "CD Tenerife",
+      "date": "2026-12-02",
+      "correct_winner": false,
+      "brier": 0.778709943289855,
+      "log_loss": 1.2660219265628,
+      "total_goal_error": 2,
+      "xg_regime": "pre_xg"
     }
   ],
   "summary": {
-    "n_scored": 10,
-    "accuracy": 0.5,
-    "avg_brier": 0.6411255481216747,
-    "avg_log_loss": 1.078715223390441
+    "n_scored": 21,
+    "accuracy": 0.42857142857142855,
+    "avg_brier": 0.6280409284615756,
+    "avg_log_loss": 1.0413330765650348
   }
 }

@@ -974,7 +974,10 @@
     "date": "2026-12-02",
     "home": "Club Portugalete",
     "away": "RC Deportivo La Coru\u00f1a",
-    "score": null,
+    "score": [
+      2,
+      3
+    ],
     "pen_score": null
   },
   {
@@ -982,7 +985,10 @@
     "date": "2026-12-02",
     "home": "UE Sant Andreu",
     "away": "SD Eibar",
-    "score": null,
+    "score": [
+      3,
+      0
+    ],
     "pen_score": null
   },
   {
@@ -990,7 +996,10 @@
     "date": "2026-12-02",
     "home": "Cultural Leonesa",
     "away": "CD Castell\u00f3n",
-    "score": null,
+    "score": [
+      0,
+      4
+    ],
     "pen_score": null
   },
   {
@@ -1006,7 +1015,10 @@
     "date": "2026-12-02",
     "home": "CD Mirand\u00e9s",
     "away": "CD Legan\u00e9s",
-    "score": null,
+    "score": [
+      5,
+      4
+    ],
     "pen_score": null
   },
   {
@@ -1014,7 +1026,10 @@
     "date": "2026-12-02",
     "home": "CE Sabadell",
     "away": "Sporting Gij\u00f3n",
-    "score": null,
+    "score": [
+      0,
+      3
+    ],
     "pen_score": null
   },
   {
@@ -1022,15 +1037,24 @@
     "date": "2026-12-02",
     "home": "Rayo Majadahonda",
     "away": "RCD Mallorca",
-    "score": null,
-    "pen_score": null
+    "score": [
+      1,
+      1
+    ],
+    "pen_score": [
+      4,
+      3
+    ]
   },
   {
     "round": "Round 2",
     "date": "2026-12-02",
     "home": "Sestao River Club",
     "away": "Villarreal CF",
-    "score": null,
+    "score": [
+      1,
+      2
+    ],
     "pen_score": null
   },
   {
@@ -1038,7 +1062,10 @@
     "date": "2026-12-02",
     "home": "Arosa SC",
     "away": "RC Celta de Vigo",
-    "score": null,
+    "score": [
+      1,
+      0
+    ],
     "pen_score": null
   },
   {
@@ -1046,7 +1073,10 @@
     "date": "2026-12-02",
     "home": "AD Ceuta FC",
     "away": "C\u00e1diz CF",
-    "score": null,
+    "score": [
+      1,
+      2
+    ],
     "pen_score": null
   },
   {
@@ -1054,7 +1084,10 @@
     "date": "2026-12-02",
     "home": "UD Almer\u00eda",
     "away": "Granada CF",
-    "score": null,
+    "score": [
+      0,
+      2
+    ],
     "pen_score": null
   },
   {
@@ -1062,7 +1095,10 @@
     "date": "2026-12-02",
     "home": "CD Eldense",
     "away": "CD Tenerife",
-    "score": null,
+    "score": [
+      1,
+      2
+    ],
     "pen_score": null
   },
   {
