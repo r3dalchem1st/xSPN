@@ -221,6 +221,26 @@
       "xg_regime": "pre_xg"
     },
     {
+      "home": "SD Amorebieta",
+      "away": "CA Osasuna",
+      "date": "2026-12-03",
+      "correct_winner": true,
+      "brier": 0.14796315938269416,
+      "log_loss": 0.3737168178576802,
+      "total_goal_error": 2,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Real Zaragoza",
+      "away": "Burgos CF",
+      "date": "2026-12-03",
+      "correct_winner": false,
+      "brier": 0.7145234274668805,
+      "log_loss": 1.1601737180070262,
+      "total_goal_error": 6,
+      "xg_regime": "pre_xg"
+    },
+    {
       "home": "CD Atl\u00e9tico Paso",
       "away": "Sevilla FC",
       "date": "2026-12-03",
@@ -229,12 +249,32 @@
       "log_loss": 0.759895639425547,
       "total_goal_error": 6,
       "xg_regime": "pre_xg"
+    },
+    {
+      "home": "CD Coria",
+      "away": "M\u00e1laga CF",
+      "date": "2026-12-03",
+      "correct_winner": true,
+      "brier": 0.34566203675457874,
+      "log_loss": 0.65216888070608,
+      "total_goal_error": 1,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Real Ja\u00e9n",
+      "away": "Valencia CF",
+      "date": "2026-12-03",
+      "correct_winner": true,
+      "brier": 0.03474062615310298,
+      "log_loss": 0.1625734048649047,
+      "total_goal_error": 2,
+      "xg_regime": "pre_xg"
     }
   ],
   "summary": {
-    "n_scored": 23,
-    "accuracy": 0.43478260869565216,
-    "avg_brier": 0.6397969377016003,
-    "avg_log_loss": 1.0648171968133255
+    "n_scored": 27,
+    "accuracy": 0.48148148148148145,
+    "avg_brier": 0.5910451413664469,
+    "avg_log_loss": 0.9940529017830435
   }
 }

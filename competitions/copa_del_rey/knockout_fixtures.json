@@ -1117,7 +1117,10 @@
     "date": "2026-12-03",
     "home": "SD Amorebieta",
     "away": "CA Osasuna",
-    "score": null,
+    "score": [
+      0,
+      3
+    ],
     "pen_score": null
   },
   {
@@ -1125,7 +1128,10 @@
     "date": "2026-12-03",
     "home": "Real Zaragoza",
     "away": "Burgos CF",
-    "score": null,
+    "score": [
+      5,
+      0
+    ],
     "pen_score": null
   },
   {
@@ -1144,7 +1150,10 @@
     "date": "2026-12-03",
     "home": "CD Coria",
     "away": "M\u00e1laga CF",
-    "score": null,
+    "score": [
+      0,
+      2
+    ],
     "pen_score": null
   },
   {
@@ -1152,7 +1161,10 @@
     "date": "2026-12-03",
     "home": "Real Ja\u00e9n",
     "away": "Valencia CF",
-    "score": null,
+    "score": [
+      0,
+      2
+    ],
     "pen_score": null
   }
 ]
