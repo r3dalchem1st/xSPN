@@ -97,5 +97,104 @@
     "predicted_winner": "A",
     "predicted_score": "1-2",
     "snapped_at": "2026-12-03"
+  },
+  "Real Betis Balompi\u00e9|Como 1907": {
+    "home": "Real Betis Balompi\u00e9",
+    "away": "Como 1907",
+    "date": "2026-12-09",
+    "ph": 0.38224680053941984,
+    "pd": 0.2004210737125057,
+    "pa": 0.4173321257480747,
+    "predicted_winner": "A",
+    "predicted_score": "0-1",
+    "snapped_at": "2026-12-04"
+  },
+  "\u0160K Slovan Bratislava|FK Shakhtar Donetsk": {
+    "home": "\u0160K Slovan Bratislava",
+    "away": "FK Shakhtar Donetsk",
+    "date": "2026-12-09",
+    "ph": 0.17535070668340344,
+    "pd": 0.28345370657931085,
+    "pa": 0.5411955867372857,
+    "predicted_winner": "A",
+    "predicted_score": "0-1",
+    "snapped_at": "2026-12-04"
+  },
+  "Arsenal FC|Real Madrid CF": {
+    "home": "Arsenal FC",
+    "away": "Real Madrid CF",
+    "date": "2026-12-09",
+    "ph": 0.6750640087870678,
+    "pd": 0.1907239088104912,
+    "pa": 0.13421208240244115,
+    "predicted_winner": "H",
+    "predicted_score": "2-1",
+    "snapped_at": "2026-12-04"
+  },
+  "Borussia Dortmund|FC Internazionale Milano": {
+    "home": "Borussia Dortmund",
+    "away": "FC Internazionale Milano",
+    "date": "2026-12-09",
+    "ph": 0.423898905415107,
+    "pd": 0.2394952722682159,
+    "pa": 0.3366058223166771,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-04"
+  },
+  "PSV|Club Atl\u00e9tico de Madrid": {
+    "home": "PSV",
+    "away": "Club Atl\u00e9tico de Madrid",
+    "date": "2026-12-09",
+    "ph": 0.3247614878172675,
+    "pd": 0.21369800816212697,
+    "pa": 0.46154050402060565,
+    "predicted_winner": "A",
+    "predicted_score": "1-2",
+    "snapped_at": "2026-12-04"
+  },
+  "Liverpool FC|FC Porto": {
+    "home": "Liverpool FC",
+    "away": "FC Porto",
+    "date": "2026-12-09",
+    "ph": 0.7138272751544417,
+    "pd": 0.1782047034032698,
+    "pa": 0.10796802144228826,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-04"
+  },
+  "Racing Club de Lens|FK Bod\u00f8/Glimt": {
+    "home": "Racing Club de Lens",
+    "away": "FK Bod\u00f8/Glimt",
+    "date": "2026-12-09",
+    "ph": 0.12850878393208273,
+    "pd": 0.1404271373421496,
+    "pa": 0.7310640787257682,
+    "predicted_winner": "A",
+    "predicted_score": "0-3",
+    "snapped_at": "2026-12-04"
+  },
+  "LASK Linz|Fenerbah\u00e7e SK": {
+    "home": "LASK Linz",
+    "away": "Fenerbah\u00e7e SK",
+    "date": "2026-12-09",
+    "ph": 0.6120374909041738,
+    "pd": 0.16110081597051185,
+    "pa": 0.22686169312531432,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-04"
+  },
+  "VfB Stuttgart|Lille OSC": {
+    "home": "VfB Stuttgart",
+    "away": "Lille OSC",
+    "date": "2026-12-09",
+    "ph": 0.36097526226386195,
+    "pd": 0.24891343241457503,
+    "pa": 0.39011130532156285,
+    "predicted_winner": "A",
+    "predicted_score": "1-2",
+    "snapped_at": "2026-12-04"
   }
 }
