@@ -955,10 +955,10 @@
   },
   "FC Bayern M\u00fcnchen|SC Paderborn 07": {
     "date": "2026-12-04",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "FC Bayern M\u00fcnchen": null,
-      "SC Paderborn 07": null
+      "FC Bayern M\u00fcnchen": 1,
+      "SC Paderborn 07": 0
     },
     "round": "Matchday 12"
   },
