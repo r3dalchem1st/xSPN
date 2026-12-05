@@ -1207,10 +1207,10 @@
   },
   "Chelsea FC|Liverpool FC": {
     "date": "2026-12-05",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Chelsea FC": null,
-      "Liverpool FC": null
+      "Chelsea FC": 3,
+      "Liverpool FC": 0
     },
     "round": "Matchday 14"
   },
