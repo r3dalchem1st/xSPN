@@ -1297,10 +1297,10 @@
   },
   "Real Racing Club de Santander|RC Deportivo La Coru\u00f1a": {
     "date": "2026-12-05",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Real Racing Club de Santander": null,
-      "RC Deportivo La Coru\u00f1a": null
+      "Real Racing Club de Santander": 1,
+      "RC Deportivo La Coru\u00f1a": 2
     },
     "round": "Matchday 15"
   },
