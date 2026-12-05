@@ -268,7 +268,7 @@
         "score": "1\u20131",
         "ph": 0.332,
         "pd": 0.393,
-        "pa": 0.276,
+        "pa": 0.275,
         "likely_winner": "Draw"
       }
     ],
@@ -1124,7 +1124,7 @@
       "win_pct": 67.4,
       "ph": 0.533,
       "pd": 0.239,
-      "pa": 0.228,
+      "pa": 0.227,
       "reg_winner": "Germany",
       "lam": 1.72,
       "mu": 1.02
@@ -1148,7 +1148,7 @@
       "score": "2\u20130",
       "winner": "Mexico",
       "win_pct": 62.6,
-      "ph": 0.527,
+      "ph": 0.528,
       "pd": 0.275,
       "pa": 0.197,
       "reg_winner": "Mexico",
@@ -1436,12 +1436,12 @@
     "mu": 1.8
   },
   "champion": "Spain",
-  "champion_pct": 92.6,
+  "champion_pct": 92.5,
   "reach_final": {
     "Spain": 97.5,
-    "Argentina": 84.1,
+    "Argentina": 83.9,
     "England": 9.2,
-    "Colombia": 5.9,
+    "Colombia": 6.1,
     "France": 2.0,
     "Senegal": 0.8,
     "USA": 0.4,
