@@ -1279,10 +1279,10 @@
   },
   "Deportivo Alav\u00e9s|RCD Espanyol de Barcelona": {
     "date": "2026-12-04",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Deportivo Alav\u00e9s": null,
-      "RCD Espanyol de Barcelona": null
+      "Deportivo Alav\u00e9s": 2,
+      "RCD Espanyol de Barcelona": 2
     },
     "round": "Matchday 15"
   },
