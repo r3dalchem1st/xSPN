@@ -1169,87 +1169,7 @@
   },
   {
     "round": "Round 3",
-    "date": "2026-12-17",
-    "home": "Arosa SC",
-    "away": "Club Atl\u00e9tico de Madrid",
-    "score": null,
-    "pen_score": null
-  },
-  {
-    "round": "Round 3",
-    "date": "2026-12-17",
-    "home": "Reus FC Reddis",
-    "away": "Real Sociedad de F\u00fatbol",
-    "score": null,
-    "pen_score": null
-  },
-  {
-    "round": "Round 3",
-    "date": "2026-12-17",
-    "home": "Real \u00c1vila",
-    "away": "Real Madrid CF",
-    "score": null,
-    "pen_score": null
-  },
-  {
-    "round": "Round 3",
-    "date": "2026-12-17",
-    "home": "Real Zaragoza",
-    "away": "FC Barcelona",
-    "score": null,
-    "pen_score": null
-  },
-  {
-    "round": "Round 3",
-    "date": "2026-12-17",
-    "home": "UE Sant Andreu",
-    "away": "Valencia CF",
-    "score": null,
-    "pen_score": null
-  },
-  {
-    "round": "Round 3",
-    "date": "2026-12-17",
-    "home": "CD Mirand\u00e9s",
-    "away": "RC Deportivo La Coru\u00f1a",
-    "score": null,
-    "pen_score": null
-  },
-  {
-    "round": "Round 3",
-    "date": "2026-12-17",
-    "home": "Rayo Majadahonda",
-    "away": "CA Osasuna",
-    "score": null,
-    "pen_score": null
-  },
-  {
-    "round": "Round 3",
-    "date": "2026-12-17",
-    "home": "FC Cartagena",
-    "away": "Sevilla FC",
-    "score": null,
-    "pen_score": null
-  },
-  {
-    "round": "Round 3",
-    "date": "2026-12-17",
-    "home": "Antequera CF",
-    "away": "Villarreal CF",
-    "score": null,
-    "pen_score": null
-  },
-  {
-    "round": "Round 3",
-    "date": "2026-12-17",
-    "home": "CE Europa",
-    "away": "M\u00e1laga CF",
-    "score": null,
-    "pen_score": null
-  },
-  {
-    "round": "Round 3",
-    "date": "2026-12-17",
+    "date": "2026-12-15",
     "home": "Zamora CF",
     "away": "Real Betis Balompi\u00e9",
     "score": null,
@@ -1257,17 +1177,89 @@
   },
   {
     "round": "Round 3",
-    "date": "2026-12-17",
-    "home": "Granada CF",
-    "away": "Athletic Club",
+    "date": "2026-12-15",
+    "home": "CE Europa",
+    "away": "M\u00e1laga CF",
     "score": null,
     "pen_score": null
   },
   {
     "round": "Round 3",
-    "date": "2026-12-17",
+    "date": "2026-12-15",
+    "home": "Antequera CF",
+    "away": "Villarreal CF",
+    "score": null,
+    "pen_score": null
+  },
+  {
+    "round": "Round 3",
+    "date": "2026-12-15",
+    "home": "Real Zaragoza",
+    "away": "FC Barcelona",
+    "score": null,
+    "pen_score": null
+  },
+  {
+    "round": "Round 3",
+    "date": "2026-12-15",
+    "home": "FC Cartagena",
+    "away": "Sevilla FC",
+    "score": null,
+    "pen_score": null
+  },
+  {
+    "round": "Round 3",
+    "date": "2026-12-16",
     "home": "Girona FC",
     "away": "Deportivo Alav\u00e9s",
+    "score": null,
+    "pen_score": null
+  },
+  {
+    "round": "Round 3",
+    "date": "2026-12-16",
+    "home": "CD Castell\u00f3n",
+    "away": "Albacete",
+    "score": null,
+    "pen_score": null
+  },
+  {
+    "round": "Round 3",
+    "date": "2026-12-16",
+    "home": "Reus FC Reddis",
+    "away": "Real Sociedad de F\u00fatbol",
+    "score": null,
+    "pen_score": null
+  },
+  {
+    "round": "Round 3",
+    "date": "2026-12-16",
+    "home": "Rayo Majadahonda",
+    "away": "CA Osasuna",
+    "score": null,
+    "pen_score": null
+  },
+  {
+    "round": "Round 3",
+    "date": "2026-12-16",
+    "home": "CD Mirand\u00e9s",
+    "away": "RC Deportivo La Coru\u00f1a",
+    "score": null,
+    "pen_score": null
+  },
+  {
+    "round": "Round 3",
+    "date": "2026-12-16",
+    "home": "UE Sant Andreu",
+    "away": "Valencia CF",
+    "score": null,
+    "pen_score": null
+  },
+  {
+    "round": "Round 3",
+    "date": "2026-12-16",
+    "home": "Arosa SC",
+    "away": "Club Atl\u00e9tico de Madrid",
     "score": null,
     "pen_score": null
   },
@@ -1282,16 +1274,24 @@
   {
     "round": "Round 3",
     "date": "2026-12-17",
-    "home": "FC Andorra",
-    "away": "CD Tenerife",
+    "home": "Real \u00c1vila",
+    "away": "Real Madrid CF",
     "score": null,
     "pen_score": null
   },
   {
     "round": "Round 3",
     "date": "2026-12-17",
-    "home": "CD Castell\u00f3n",
-    "away": "Albacete",
+    "home": "Granada CF",
+    "away": "Athletic Club",
+    "score": null,
+    "pen_score": null
+  },
+  {
+    "round": "Round 3",
+    "date": "2026-12-17",
+    "home": "FC Andorra",
+    "away": "CD Tenerife",
     "score": null,
     "pen_score": null
   }
