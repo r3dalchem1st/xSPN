@@ -1198,10 +1198,10 @@
   },
   "Newcastle United FC|Sunderland AFC": {
     "date": "2026-12-06",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Newcastle United FC": null,
-      "Sunderland AFC": null
+      "Newcastle United FC": 0,
+      "Sunderland AFC": 1
     },
     "round": "Matchday 14"
   },
@@ -1252,10 +1252,10 @@
   },
   "Everton FC|Fulham FC": {
     "date": "2026-12-06",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Everton FC": null,
-      "Fulham FC": null
+      "Everton FC": 2,
+      "Fulham FC": 2
     },
     "round": "Matchday 14"
   },

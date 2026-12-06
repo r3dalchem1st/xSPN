@@ -1609,6 +1609,20 @@
       "disagree": false
     },
     {
+      "home": "Newcastle United FC",
+      "away": "Sunderland AFC",
+      "date": "2026-12-06",
+      "correct_winner": false,
+      "brier": 0.9512538515259903,
+      "log_loss": 1.5193628938939174,
+      "total_goal_error": 3,
+      "xg_regime": "goals",
+      "market_winner": "H",
+      "market_correct_winner": false,
+      "market_brier": 0.9116483987316395,
+      "disagree": false
+    },
+    {
       "home": "Chelsea FC",
       "away": "Liverpool FC",
       "date": "2026-12-05",
@@ -1677,35 +1691,49 @@
       "market_correct_winner": false,
       "market_brier": 0.7968300929933956,
       "disagree": false
+    },
+    {
+      "home": "Everton FC",
+      "away": "Fulham FC",
+      "date": "2026-12-06",
+      "correct_winner": false,
+      "brier": 0.7445305943488693,
+      "log_loss": 1.212856024397205,
+      "total_goal_error": 3,
+      "xg_regime": "goals",
+      "market_winner": "H",
+      "market_correct_winner": false,
+      "market_brier": 0.7832303334381573,
+      "disagree": false
     }
   ],
   "summary": {
-    "n_scored": 137,
-    "accuracy": 0.4744525547445255,
-    "avg_brier": 0.6274740428307497,
-    "avg_log_loss": 1.0478622710660044,
-    "avg_goal_error": 2.021897810218978,
+    "n_scored": 139,
+    "accuracy": 0.4676258992805755,
+    "avg_brier": 0.6306455274366013,
+    "avg_log_loss": 1.052441367297365,
+    "avg_goal_error": 2.035971223021583,
     "baseline": {
       "base_rate": [
         0.41710526315789476,
         0.25921052631578945,
         0.3236842105263158
       ],
-      "avg_brier": 0.6557539630385992,
-      "skill": 0.04312580907144936,
-      "skill_lo": -0.025663116988232003,
-      "skill_hi": 0.11311428892344229
+      "avg_brier": 0.6572976992367326,
+      "skill": 0.04054809842036544,
+      "skill_lo": -0.0314128619170526,
+      "skill_hi": 0.10873702458131974
     },
     "vs_market": {
-      "n": 77,
-      "accuracy": 0.4675324675324675,
-      "market_accuracy": 0.4805194805194805,
-      "avg_brier": 0.6103046832197448,
-      "market_avg_brier": 0.6179586091342061,
+      "n": 79,
+      "accuracy": 0.45569620253164556,
+      "market_accuracy": 0.46835443037974683,
+      "avg_brier": 0.6163195576429774,
+      "market_avg_brier": 0.6237682485506792,
       "brier_gap": {
-        "mean": 0.007653925914460994,
-        "lo": -0.02445561164026408,
-        "hi": 0.04319213865112781
+        "mean": 0.007448690907701693,
+        "lo": -0.024861927489104048,
+        "hi": 0.04032756998219828
       },
       "disagree_n": 10,
       "we_right": 3,
@@ -1713,18 +1741,18 @@
     },
     "by_xg_regime": {
       "goals": {
-        "n": 46,
-        "avg_brier": 0.6039596863749793,
+        "n": 48,
+        "avg_brier": 0.6141235420650814,
         "vs_market": {
-          "n": 46,
-          "accuracy": 0.45652173913043476,
-          "market_accuracy": 0.43478260869565216,
-          "avg_brier": 0.6039596863749793,
-          "market_avg_brier": 0.6560790842895914,
+          "n": 48,
+          "accuracy": 0.4375,
+          "market_accuracy": 0.4166666666666667,
+          "avg_brier": 0.6141235420650814,
+          "market_avg_brier": 0.6640524293643959,
           "brier_gap": {
-            "mean": 0.052119397914612266,
-            "lo": 0.013354536789698557,
-            "hi": 0.09214763984670185
+            "mean": 0.04992888729931461,
+            "lo": 0.013780300204215046,
+            "hi": 0.09039923481644448
           },
           "disagree_n": 6,
           "we_right": 3,

@@ -1188,6 +1188,15 @@
     false
   ],
   [
+    "2026-12-06",
+    "Newcastle United FC",
+    "Sunderland AFC",
+    0,
+    1,
+    "Premier League",
+    false
+  ],
+  [
     "2026-12-05",
     "Chelsea FC",
     "Liverpool FC",
@@ -1229,6 +1238,15 @@
     "Brighton & Hove Albion FC",
     0,
     0,
+    "Premier League",
+    false
+  ],
+  [
+    "2026-12-06",
+    "Everton FC",
+    "Fulham FC",
+    2,
+    2,
     "Premier League",
     false
   ],
