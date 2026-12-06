@@ -1953,5 +1953,33 @@
       "pd": 0.22320965281417174,
       "pa": 0.513853575894687
     }
+  },
+  "Hamburger SV|FC Schalke 04": {
+    "home": "Hamburger SV",
+    "away": "FC Schalke 04",
+    "date": "2026-12-11",
+    "ph": 0.5559325418193777,
+    "pd": 0.2834691804847999,
+    "pa": 0.1605982776958223,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-06",
+    "model": {
+      "sha": "07a7f5d",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.42146963337078036,
+      "pd": 0.26893316152853064,
+      "pa": 0.3095972051006889
+    }
   }
 }
