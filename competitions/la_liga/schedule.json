@@ -1261,10 +1261,10 @@
   },
   "CA Osasuna|Elche CF": {
     "date": "2026-12-06",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "CA Osasuna": null,
-      "Elche CF": null
+      "CA Osasuna": 2,
+      "Elche CF": 0
     },
     "round": "Matchday 15"
   },
