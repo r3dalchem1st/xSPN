@@ -892,10 +892,10 @@
   },
   "1. FC Union Berlin|Hamburger SV": {
     "date": "2026-12-05",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "1. FC Union Berlin": null,
-      "Hamburger SV": null
+      "1. FC Union Berlin": 1,
+      "Hamburger SV": 2
     },
     "round": "Matchday 12"
   },
@@ -910,28 +910,28 @@
   },
   "Bayer 04 Leverkusen|Borussia M\u00f6nchengladbach": {
     "date": "2026-12-05",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Bayer 04 Leverkusen": null,
-      "Borussia M\u00f6nchengladbach": null
+      "Bayer 04 Leverkusen": 3,
+      "Borussia M\u00f6nchengladbach": 1
     },
     "round": "Matchday 12"
   },
   "Eintracht Frankfurt|SV Werder Bremen": {
     "date": "2026-12-05",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Eintracht Frankfurt": null,
-      "SV Werder Bremen": null
+      "Eintracht Frankfurt": 2,
+      "SV Werder Bremen": 1
     },
     "round": "Matchday 12"
   },
   "RB Leipzig|1. FSV Mainz 05": {
     "date": "2026-12-05",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "RB Leipzig": null,
-      "1. FSV Mainz 05": null
+      "RB Leipzig": 1,
+      "1. FSV Mainz 05": 3
     },
     "round": "Matchday 12"
   },
@@ -946,10 +946,10 @@
   },
   "SC Freiburg|TSG 1899 Hoffenheim": {
     "date": "2026-12-05",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "SC Freiburg": null,
-      "TSG 1899 Hoffenheim": null
+      "SC Freiburg": 1,
+      "TSG 1899 Hoffenheim": 1
     },
     "round": "Matchday 12"
   },
@@ -964,10 +964,10 @@
   },
   "FC Augsburg|1. FC K\u00f6ln": {
     "date": "2026-12-05",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "FC Augsburg": null,
-      "1. FC K\u00f6ln": null
+      "FC Augsburg": 2,
+      "1. FC K\u00f6ln": 0
     },
     "round": "Matchday 12"
   },
