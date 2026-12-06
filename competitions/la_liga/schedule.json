@@ -1306,10 +1306,10 @@
   },
   "FC Barcelona|RC Celta de Vigo": {
     "date": "2026-12-05",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "FC Barcelona": null,
-      "RC Celta de Vigo": null
+      "FC Barcelona": 4,
+      "RC Celta de Vigo": 1
     },
     "round": "Matchday 15"
   },
@@ -1333,19 +1333,19 @@
   },
   "Villarreal CF|Real Sociedad de F\u00fatbol": {
     "date": "2026-12-05",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Villarreal CF": null,
-      "Real Sociedad de F\u00fatbol": null
+      "Villarreal CF": 3,
+      "Real Sociedad de F\u00fatbol": 1
     },
     "round": "Matchday 15"
   },
   "Rayo Vallecano de Madrid|Levante UD": {
     "date": "2026-12-05",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Rayo Vallecano de Madrid": null,
-      "Levante UD": null
+      "Rayo Vallecano de Madrid": 2,
+      "Levante UD": 1
     },
     "round": "Matchday 15"
   },
@@ -1539,7 +1539,7 @@
     "round": "Matchday 18"
   },
   "Real Sociedad de F\u00fatbol|CA Osasuna": {
-    "date": "2027-01-03",
+    "date": "2027-01-02",
     "status": "SCHEDULED",
     "goals": {
       "Real Sociedad de F\u00fatbol": null,
@@ -1548,7 +1548,7 @@
     "round": "Matchday 18"
   },
   "Levante UD|Valencia CF": {
-    "date": "2027-01-03",
+    "date": "2027-01-02",
     "status": "SCHEDULED",
     "goals": {
       "Levante UD": null,
@@ -1575,7 +1575,7 @@
     "round": "Matchday 18"
   },
   "Real Betis Balompi\u00e9|Deportivo Alav\u00e9s": {
-    "date": "2027-01-03",
+    "date": "2027-01-04",
     "status": "SCHEDULED",
     "goals": {
       "Real Betis Balompi\u00e9": null,
@@ -1593,7 +1593,7 @@
     "round": "Matchday 18"
   },
   "RCD Espanyol de Barcelona|FC Barcelona": {
-    "date": "2027-01-03",
+    "date": "2027-01-02",
     "status": "SCHEDULED",
     "goals": {
       "RCD Espanyol de Barcelona": null,
@@ -1611,7 +1611,7 @@
     "round": "Matchday 18"
   },
   "Rayo Vallecano de Madrid|Club Atl\u00e9tico de Madrid": {
-    "date": "2027-01-03",
+    "date": "2027-01-02",
     "status": "SCHEDULED",
     "goals": {
       "Rayo Vallecano de Madrid": null,

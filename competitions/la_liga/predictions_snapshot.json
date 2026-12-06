@@ -2586,5 +2586,33 @@
       "pd": 0.20828890537374664,
       "pa": 0.13441311087334157
     }
+  },
+  "Elche CF|Sevilla FC": {
+    "home": "Elche CF",
+    "away": "Sevilla FC",
+    "date": "2026-12-11",
+    "ph": 0.46222264985993033,
+    "pd": 0.24221621743351263,
+    "pa": 0.29556113270655704,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-06",
+    "model": {
+      "sha": "07a7f5d",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.2892170402634654,
+      "pd": 0.28224795495591204,
+      "pa": 0.4285350047806225
+    }
   }
 }
