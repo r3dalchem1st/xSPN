@@ -1171,9 +1171,63 @@
   ],
   [
     "2026-12-05",
+    "Manchester United FC",
+    "Coventry City FC",
+    3,
+    1,
+    "Premier League",
+    false
+  ],
+  [
+    "2026-12-05",
+    "Leeds United FC",
+    "Ipswich Town FC",
+    2,
+    1,
+    "Premier League",
+    false
+  ],
+  [
+    "2026-12-05",
     "Chelsea FC",
     "Liverpool FC",
     3,
+    0,
+    "Premier League",
+    false
+  ],
+  [
+    "2026-12-05",
+    "Brentford FC",
+    "Manchester City FC",
+    1,
+    1,
+    "Premier League",
+    false
+  ],
+  [
+    "2026-12-05",
+    "AFC Bournemouth",
+    "Hull City AFC",
+    0,
+    2,
+    "Premier League",
+    false
+  ],
+  [
+    "2026-12-05",
+    "Aston Villa FC",
+    "Crystal Palace FC",
+    3,
+    3,
+    "Premier League",
+    false
+  ],
+  [
+    "2026-12-05",
+    "Nottingham Forest FC",
+    "Brighton & Hove Albion FC",
+    0,
     0,
     "Premier League",
     false

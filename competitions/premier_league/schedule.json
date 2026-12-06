@@ -1180,19 +1180,19 @@
   },
   "Manchester United FC|Coventry City FC": {
     "date": "2026-12-05",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Manchester United FC": null,
-      "Coventry City FC": null
+      "Manchester United FC": 3,
+      "Coventry City FC": 1
     },
     "round": "Matchday 14"
   },
   "Leeds United FC|Ipswich Town FC": {
     "date": "2026-12-05",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Leeds United FC": null,
-      "Ipswich Town FC": null
+      "Leeds United FC": 2,
+      "Ipswich Town FC": 1
     },
     "round": "Matchday 14"
   },
@@ -1216,37 +1216,37 @@
   },
   "Brentford FC|Manchester City FC": {
     "date": "2026-12-05",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Brentford FC": null,
-      "Manchester City FC": null
+      "Brentford FC": 1,
+      "Manchester City FC": 1
     },
     "round": "Matchday 14"
   },
   "AFC Bournemouth|Hull City AFC": {
     "date": "2026-12-05",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "AFC Bournemouth": null,
-      "Hull City AFC": null
+      "AFC Bournemouth": 0,
+      "Hull City AFC": 2
     },
     "round": "Matchday 14"
   },
   "Aston Villa FC|Crystal Palace FC": {
     "date": "2026-12-05",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Aston Villa FC": null,
-      "Crystal Palace FC": null
+      "Aston Villa FC": 3,
+      "Crystal Palace FC": 3
     },
     "round": "Matchday 14"
   },
   "Nottingham Forest FC|Brighton & Hove Albion FC": {
     "date": "2026-12-05",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Nottingham Forest FC": null,
-      "Brighton & Hove Albion FC": null
+      "Nottingham Forest FC": 0,
+      "Brighton & Hove Albion FC": 0
     },
     "round": "Matchday 14"
   },
