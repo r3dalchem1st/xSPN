@@ -1269,6 +1269,15 @@
     false
   ],
   [
+    "2026-12-06",
+    "Club Atl\u00e9tico de Madrid",
+    "Real Betis Balompi\u00e9",
+    5,
+    6,
+    "La Liga",
+    false
+  ],
+  [
     "2026-12-05",
     "Real Racing Club de Santander",
     "RC Deportivo La Coru\u00f1a",
@@ -1282,6 +1291,24 @@
     "FC Barcelona",
     "RC Celta de Vigo",
     4,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2026-12-06",
+    "Getafe CF",
+    "Valencia CF",
+    0,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2026-12-06",
+    "Athletic Club",
+    "Real Madrid CF",
+    1,
     1,
     "La Liga",
     false

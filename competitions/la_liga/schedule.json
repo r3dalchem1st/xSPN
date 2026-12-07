@@ -1288,10 +1288,10 @@
   },
   "Club Atl\u00e9tico de Madrid|Real Betis Balompi\u00e9": {
     "date": "2026-12-06",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Club Atl\u00e9tico de Madrid": null,
-      "Real Betis Balompi\u00e9": null
+      "Club Atl\u00e9tico de Madrid": 5,
+      "Real Betis Balompi\u00e9": 6
     },
     "round": "Matchday 15"
   },
@@ -1315,19 +1315,19 @@
   },
   "Getafe CF|Valencia CF": {
     "date": "2026-12-06",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Getafe CF": null,
-      "Valencia CF": null
+      "Getafe CF": 0,
+      "Valencia CF": 3
     },
     "round": "Matchday 15"
   },
   "Athletic Club|Real Madrid CF": {
     "date": "2026-12-06",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Athletic Club": null,
-      "Real Madrid CF": null
+      "Athletic Club": 1,
+      "Real Madrid CF": 1
     },
     "round": "Matchday 15"
   },

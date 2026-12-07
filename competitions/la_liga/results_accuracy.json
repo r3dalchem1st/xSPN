@@ -1659,6 +1659,20 @@
       "disagree": false
     },
     {
+      "home": "Club Atl\u00e9tico de Madrid",
+      "away": "Real Betis Balompi\u00e9",
+      "date": "2026-12-06",
+      "correct_winner": false,
+      "brier": 1.0309709573435637,
+      "log_loss": 1.621846128182232,
+      "total_goal_error": 10,
+      "xg_regime": "goals",
+      "market_winner": "H",
+      "market_correct_winner": false,
+      "market_brier": 1.050405210736769,
+      "disagree": false
+    },
+    {
       "home": "Real Racing Club de Santander",
       "away": "RC Deportivo La Coru\u00f1a",
       "date": "2026-12-05",
@@ -1684,6 +1698,34 @@
       "market_winner": "H",
       "market_correct_winner": true,
       "market_brier": 0.030718245953968434,
+      "disagree": false
+    },
+    {
+      "home": "Getafe CF",
+      "away": "Valencia CF",
+      "date": "2026-12-06",
+      "correct_winner": false,
+      "brier": 0.7481358683448316,
+      "log_loss": 1.2247437328074402,
+      "total_goal_error": 4,
+      "xg_regime": "goals",
+      "market_winner": "H",
+      "market_correct_winner": false,
+      "market_brier": 0.7433943483340296,
+      "disagree": false
+    },
+    {
+      "home": "Athletic Club",
+      "away": "Real Madrid CF",
+      "date": "2026-12-06",
+      "correct_winner": false,
+      "brier": 0.8861806639479759,
+      "log_loss": 1.4024242599122632,
+      "total_goal_error": 1,
+      "xg_regime": "goals",
+      "market_winner": "A",
+      "market_correct_winner": false,
+      "market_brier": 0.9941195704473671,
       "disagree": false
     },
     {
@@ -1744,32 +1786,32 @@
     }
   ],
   "summary": {
-    "n_scored": 147,
-    "accuracy": 0.564625850340136,
-    "avg_brier": 0.5660954693867839,
-    "avg_log_loss": 0.9587581027749582,
-    "avg_goal_error": 2.0340136054421767,
+    "n_scored": 150,
+    "accuracy": 0.5533333333333333,
+    "avg_brier": 0.5725421432632908,
+    "avg_log_loss": 0.967909701525472,
+    "avg_goal_error": 2.0933333333333333,
     "baseline": {
       "base_rate": [
         0.46710526315789475,
         0.25,
         0.28289473684210525
       ],
-      "avg_brier": 0.6556505219816459,
-      "skill": 0.13658961533987568,
-      "skill_lo": 0.0677402232714262,
-      "skill_hi": 0.20131029390328317
+      "avg_brier": 0.6588746537396122,
+      "skill": 0.13103024981507316,
+      "skill_lo": 0.06749948536093892,
+      "skill_hi": 0.19889670695415956
     },
     "vs_market": {
-      "n": 68,
-      "accuracy": 0.5588235294117647,
-      "market_accuracy": 0.5735294117647058,
-      "avg_brier": 0.5509663104314959,
-      "market_avg_brier": 0.5347583014693545,
+      "n": 71,
+      "accuracy": 0.5352112676056338,
+      "market_accuracy": 0.5492957746478874,
+      "avg_brier": 0.5652253042109591,
+      "market_avg_brier": 0.5514293468934405,
       "brier_gap": {
-        "mean": -0.016208008962140977,
-        "lo": -0.03822525103237854,
-        "hi": 0.007469387543396104
+        "mean": -0.013795957317518199,
+        "lo": -0.03554984514382766,
+        "hi": 0.008925872156427324
       },
       "disagree_n": 6,
       "we_right": 1,
@@ -1777,18 +1819,18 @@
     },
     "by_xg_regime": {
       "goals": {
-        "n": 37,
-        "avg_brier": 0.5742141805226841,
+        "n": 40,
+        "avg_brier": 0.5977803042243921,
         "vs_market": {
-          "n": 37,
-          "accuracy": 0.5135135135135135,
-          "market_accuracy": 0.5405405405405406,
-          "avg_brier": 0.5742141805226841,
-          "market_avg_brier": 0.5432083549418265,
+          "n": 40,
+          "accuracy": 0.475,
+          "market_accuracy": 0.5,
+          "avg_brier": 0.5977803042243921,
+          "market_avg_brier": 0.5721657065591437,
           "brier_gap": {
-            "mean": -0.03100582558085761,
-            "lo": -0.062189655254846175,
-            "hi": 0.0008872182210406217
+            "mean": -0.02561459766524842,
+            "lo": -0.055552763488226624,
+            "hi": 0.004793542697521002
           },
           "disagree_n": 2,
           "we_right": 0,

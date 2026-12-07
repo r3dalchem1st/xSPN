@@ -2614,5 +2614,117 @@
       "pd": 0.28224795495591204,
       "pa": 0.4285350047806225
     }
+  },
+  "M\u00e1laga CF|FC Barcelona": {
+    "home": "M\u00e1laga CF",
+    "away": "FC Barcelona",
+    "date": "2026-12-12",
+    "ph": 0.044614891848499524,
+    "pd": 0.08728732011531037,
+    "pa": 0.8680977880361903,
+    "predicted_winner": "A",
+    "predicted_score": "0-3",
+    "snapped_at": "2026-12-07",
+    "model": {
+      "sha": "691034f",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.07013379327181694,
+      "pd": 0.10957794985902908,
+      "pa": 0.8202882568691539
+    }
+  },
+  "Levante UD|Deportivo Alav\u00e9s": {
+    "home": "Levante UD",
+    "away": "Deportivo Alav\u00e9s",
+    "date": "2026-12-12",
+    "ph": 0.41723956537166623,
+    "pd": 0.2551763451109102,
+    "pa": 0.32758408951742357,
+    "predicted_winner": "H",
+    "predicted_score": "2-1",
+    "snapped_at": "2026-12-07",
+    "model": {
+      "sha": "691034f",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.36441751416810875,
+      "pd": 0.2819696192972152,
+      "pa": 0.3536128665346762
+    }
+  },
+  "Villarreal CF|Rayo Vallecano de Madrid": {
+    "home": "Villarreal CF",
+    "away": "Rayo Vallecano de Madrid",
+    "date": "2026-12-12",
+    "ph": 0.5892917076208306,
+    "pd": 0.2262711459605723,
+    "pa": 0.18443714641859707,
+    "predicted_winner": "H",
+    "predicted_score": "2-0",
+    "snapped_at": "2026-12-07",
+    "model": {
+      "sha": "691034f",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.5789408257111079,
+      "pd": 0.22479781165604545,
+      "pa": 0.19626136263284663
+    }
+  },
+  "Real Betis Balompi\u00e9|Real Racing Club de Santander": {
+    "home": "Real Betis Balompi\u00e9",
+    "away": "Real Racing Club de Santander",
+    "date": "2026-12-12",
+    "ph": 0.7073041854841637,
+    "pd": 0.1492949716099265,
+    "pa": 0.14340084290590976,
+    "predicted_winner": "H",
+    "predicted_score": "2-1",
+    "snapped_at": "2026-12-07",
+    "model": {
+      "sha": "691034f",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.6864923064557764,
+      "pd": 0.1713728059954768,
+      "pa": 0.1421348875487468
+    }
   }
 }
