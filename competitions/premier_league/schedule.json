@@ -1171,10 +1171,10 @@
   },
   "Tottenham Hotspur FC|Arsenal FC": {
     "date": "2026-12-06",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Tottenham Hotspur FC": null,
-      "Arsenal FC": null
+      "Tottenham Hotspur FC": 1,
+      "Arsenal FC": 1
     },
     "round": "Matchday 14"
   },
