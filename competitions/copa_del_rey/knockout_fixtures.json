@@ -1266,6 +1266,14 @@
   {
     "round": "Round 3",
     "date": "2026-12-17",
+    "home": "FC Andorra",
+    "away": "CD Tenerife",
+    "score": null,
+    "pen_score": null
+  },
+  {
+    "round": "Round 3",
+    "date": "2026-12-17",
     "home": "C\u00e1diz CF",
     "away": "Sporting Gij\u00f3n",
     "score": null,
@@ -1284,14 +1292,6 @@
     "date": "2026-12-17",
     "home": "Granada CF",
     "away": "Athletic Club",
-    "score": null,
-    "pen_score": null
-  },
-  {
-    "round": "Round 3",
-    "date": "2026-12-17",
-    "home": "FC Andorra",
-    "away": "CD Tenerife",
     "score": null,
     "pen_score": null
   }
