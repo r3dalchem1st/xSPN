@@ -901,10 +901,10 @@
   },
   "FC Schalke 04|Borussia Dortmund": {
     "date": "2026-12-06",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "FC Schalke 04": null,
-      "Borussia Dortmund": null
+      "FC Schalke 04": 0,
+      "Borussia Dortmund": 1
     },
     "round": "Matchday 12"
   },
@@ -937,10 +937,10 @@
   },
   "SV 07 Elversberg|VfB Stuttgart": {
     "date": "2026-12-06",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "SV 07 Elversberg": null,
-      "VfB Stuttgart": null
+      "SV 07 Elversberg": 5,
+      "VfB Stuttgart": 2
     },
     "round": "Matchday 12"
   },
