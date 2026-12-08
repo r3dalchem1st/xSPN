@@ -428,7 +428,7 @@
         "score": "1\u20130",
         "ph": 0.493,
         "pd": 0.325,
-        "pa": 0.182,
+        "pa": 0.181,
         "likely_winner": "Belgium"
       },
       {
@@ -1046,7 +1046,7 @@
       "win_pct": 50.9,
       "ph": 0.372,
       "pd": 0.268,
-      "pa": 0.361,
+      "pa": 0.36,
       "reg_winner": "Netherlands",
       "lam": 1.28,
       "mu": 1.25
@@ -1333,7 +1333,7 @@
       "away": "France",
       "score": "0\u20132",
       "winner": "France",
-      "win_pct": 61.8,
+      "win_pct": 61.7,
       "ph": 0.253,
       "pd": 0.254,
       "pa": 0.493,
@@ -1436,15 +1436,15 @@
     "mu": 1.8
   },
   "champion": "Spain",
-  "champion_pct": 92.6,
+  "champion_pct": 92.8,
   "reach_final": {
-    "Spain": 97.6,
+    "Spain": 97.7,
     "Argentina": 83.9,
-    "England": 9.0,
-    "Colombia": 6.3,
+    "England": 9.2,
+    "Colombia": 6.2,
     "France": 1.9,
-    "Senegal": 0.8,
+    "Senegal": 0.7,
     "USA": 0.3,
-    "Algeria": 0.1
+    "Algeria": 0.2
   }
 }
