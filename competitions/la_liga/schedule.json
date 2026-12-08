@@ -1270,10 +1270,10 @@
   },
   "Sevilla FC|M\u00e1laga CF": {
     "date": "2026-12-07",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Sevilla FC": null,
-      "M\u00e1laga CF": null
+      "Sevilla FC": 6,
+      "M\u00e1laga CF": 1
     },
     "round": "Matchday 15"
   },
