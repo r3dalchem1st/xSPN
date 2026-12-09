@@ -89,12 +89,102 @@
       "log_loss": 1.461582759357695,
       "total_goal_error": 3,
       "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Real Betis Balompi\u00e9",
+      "away": "Como 1907",
+      "date": "2026-12-09",
+      "correct_winner": false,
+      "brier": 0.9596051790670921,
+      "log_loss": 1.6073347570541316,
+      "total_goal_error": 1,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "\u0160K Slovan Bratislava",
+      "away": "FK Shakhtar Donetsk",
+      "date": "2026-12-09",
+      "correct_winner": true,
+      "brier": 0.32159536373726255,
+      "log_loss": 0.6139745373061777,
+      "total_goal_error": 2,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Real Madrid CF",
+      "date": "2026-12-09",
+      "correct_winner": false,
+      "brier": 1.2416757436095365,
+      "log_loss": 2.0083340256921898,
+      "total_goal_error": 3,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Borussia Dortmund",
+      "away": "FC Internazionale Milano",
+      "date": "2026-12-09",
+      "correct_winner": true,
+      "brier": 0.5025539362382251,
+      "log_loss": 0.8582602828040273,
+      "total_goal_error": 2,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "PSV",
+      "away": "Club Atl\u00e9tico de Madrid",
+      "date": "2026-12-09",
+      "correct_winner": false,
+      "brier": 0.9367604831890866,
+      "log_loss": 1.5431914374205156,
+      "total_goal_error": 1,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "FC Porto",
+      "date": "2026-12-09",
+      "correct_winner": false,
+      "brier": 1.3370273458390485,
+      "log_loss": 2.2259201934601034,
+      "total_goal_error": 2,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Racing Club de Lens",
+      "away": "FK Bod\u00f8/Glimt",
+      "date": "2026-12-09",
+      "correct_winner": false,
+      "brier": 1.3136714077888043,
+      "log_loss": 2.051758019535012,
+      "total_goal_error": 7,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "LASK Linz",
+      "away": "Fenerbah\u00e7e SK",
+      "date": "2026-12-09",
+      "correct_winner": false,
+      "brier": 1.1298079590453018,
+      "log_loss": 1.8257249238181692,
+      "total_goal_error": 3,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "VfB Stuttgart",
+      "away": "Lille OSC",
+      "date": "2026-12-09",
+      "correct_winner": true,
+      "brier": 0.5642252566994371,
+      "log_loss": 0.9413231823163638,
+      "total_goal_error": 2,
+      "xg_regime": "pre_xg"
     }
   ],
   "summary": {
-    "n_scored": 9,
+    "n_scored": 18,
     "accuracy": 0.3333333333333333,
-    "avg_brier": 0.8059348091562,
-    "avg_log_loss": 1.4957973026000164
+    "avg_brier": 0.8644631087566442,
+    "avg_log_loss": 1.5076665046003799
   }
 }

@@ -892,82 +892,82 @@
   },
   "Real Betis Balompi\u00e9|Como 1907": {
     "date": "2026-12-09",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Real Betis Balompi\u00e9": null,
-      "Como 1907": null
+      "Real Betis Balompi\u00e9": 0,
+      "Como 1907": 0
     },
     "round": "League, Matchday 6"
   },
   "\u0160K Slovan Bratislava|FK Shakhtar Donetsk": {
     "date": "2026-12-09",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "\u0160K Slovan Bratislava": null,
-      "FK Shakhtar Donetsk": null
+      "\u0160K Slovan Bratislava": 0,
+      "FK Shakhtar Donetsk": 3
     },
     "round": "League, Matchday 6"
   },
   "Arsenal FC|Real Madrid CF": {
     "date": "2026-12-09",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Arsenal FC": null,
-      "Real Madrid CF": null
+      "Arsenal FC": 2,
+      "Real Madrid CF": 4
     },
     "round": "League, Matchday 6"
   },
   "Borussia Dortmund|FC Internazionale Milano": {
     "date": "2026-12-09",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Borussia Dortmund": null,
-      "FC Internazionale Milano": null
+      "Borussia Dortmund": 2,
+      "FC Internazionale Milano": 1
     },
     "round": "League, Matchday 6"
   },
   "PSV|Club Atl\u00e9tico de Madrid": {
     "date": "2026-12-09",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "PSV": null,
-      "Club Atl\u00e9tico de Madrid": null
+      "PSV": 1,
+      "Club Atl\u00e9tico de Madrid": 1
     },
     "round": "League, Matchday 6"
   },
   "Liverpool FC|FC Porto": {
     "date": "2026-12-09",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Liverpool FC": null,
-      "FC Porto": null
+      "Liverpool FC": 1,
+      "FC Porto": 2
     },
     "round": "League, Matchday 6"
   },
   "Racing Club de Lens|FK Bod\u00f8/Glimt": {
     "date": "2026-12-09",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Racing Club de Lens": null,
-      "FK Bod\u00f8/Glimt": null
+      "Racing Club de Lens": 4,
+      "FK Bod\u00f8/Glimt": 0
     },
     "round": "League, Matchday 6"
   },
   "LASK Linz|Fenerbah\u00e7e SK": {
     "date": "2026-12-09",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "LASK Linz": null,
-      "Fenerbah\u00e7e SK": null
+      "LASK Linz": 2,
+      "Fenerbah\u00e7e SK": 2
     },
     "round": "League, Matchday 6"
   },
   "VfB Stuttgart|Lille OSC": {
     "date": "2026-12-09",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "VfB Stuttgart": null,
-      "Lille OSC": null
+      "VfB Stuttgart": 0,
+      "Lille OSC": 1
     },
     "round": "League, Matchday 6"
   },
