@@ -701,6 +701,16 @@
       "xg_regime": "pre_xg"
     },
     {
+      "home": "Rayo Vallecano de Madrid",
+      "away": "Athletic Club",
+      "date": "2026-12-09",
+      "correct_winner": true,
+      "brier": 0.558506621253481,
+      "log_loss": 0.9400395770694864,
+      "total_goal_error": 4,
+      "xg_regime": "pre_xg"
+    },
+    {
       "home": "Deportivo Alav\u00e9s",
       "away": "Club Atl\u00e9tico de Madrid",
       "date": "2026-10-10",
@@ -1800,21 +1810,21 @@
     }
   ],
   "summary": {
-    "n_scored": 151,
-    "accuracy": 0.5562913907284768,
-    "avg_brier": 0.5698980712198377,
-    "avg_log_loss": 0.9642385897265331,
-    "avg_goal_error": 2.119205298013245,
+    "n_scored": 152,
+    "accuracy": 0.5592105263157895,
+    "avg_brier": 0.5698231274700591,
+    "avg_log_loss": 0.9640793856958944,
+    "avg_goal_error": 2.1315789473684212,
     "baseline": {
       "base_rate": [
         0.46710526315789475,
         0.25,
         0.28289473684210525
       ],
-      "avg_brier": 0.6573357900240319,
-      "skill": 0.13301834485689135,
-      "skill_lo": 0.0689817458011554,
-      "skill_hi": 0.1971937516873277
+      "avg_brier": 0.6582409972299169,
+      "skill": 0.13432446494816863,
+      "skill_lo": 0.06795985946611817,
+      "skill_hi": 0.19740989081632376
     },
     "vs_market": {
       "n": 72,
@@ -1852,8 +1862,8 @@
         }
       },
       "pre_xg": {
-        "n": 108,
-        "avg_brier": 0.5624494583848773,
+        "n": 109,
+        "avg_brier": 0.5624132855671581,
         "vs_market": {
           "n": 29,
           "accuracy": 0.6206896551724138,
