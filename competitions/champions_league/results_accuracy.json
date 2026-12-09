@@ -1,9 +1,100 @@
 {
-  "matches": [],
+  "matches": [
+    {
+      "home": "Villarreal CF",
+      "away": "Sabah FK",
+      "date": "2026-12-08",
+      "correct_winner": true,
+      "brier": 0.3495149645558131,
+      "log_loss": 0.6586378817762336,
+      "total_goal_error": 3,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Viking FK",
+      "away": "Feyenoord Rotterdam",
+      "date": "2026-12-08",
+      "correct_winner": true,
+      "brier": 0.21027775688156883,
+      "log_loss": 0.46833995440780646,
+      "total_goal_error": 2,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "FC Barcelona",
+      "away": "Manchester City FC",
+      "date": "2026-12-08",
+      "correct_winner": true,
+      "brier": 0.12670766521045473,
+      "log_loss": 0.3432140733678804,
+      "total_goal_error": 1,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "Paris Saint-Germain FC",
+      "date": "2026-12-08",
+      "correct_winner": false,
+      "brier": 0.8976155136782882,
+      "log_loss": 1.475744342577841,
+      "total_goal_error": 1,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "FC Bayern M\u00fcnchen",
+      "away": "SK Slavia Praha",
+      "date": "2026-12-08",
+      "correct_winner": false,
+      "brier": 1.9021939206066678,
+      "log_loss": 4.610101761101226,
+      "total_goal_error": 5,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "SSC Napoli",
+      "away": "Club Brugge KV",
+      "date": "2026-12-08",
+      "correct_winner": false,
+      "brier": 0.7276800241940596,
+      "log_loss": 1.1342322238372295,
+      "total_goal_error": 2,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "AS Roma",
+      "away": "Sporting Clube de Portugal",
+      "date": "2026-12-08",
+      "correct_winner": false,
+      "brier": 0.9442172785502649,
+      "log_loss": 1.5280880837264705,
+      "total_goal_error": 1,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "RB Leipzig",
+      "date": "2026-12-08",
+      "correct_winner": false,
+      "brier": 1.1799016844287886,
+      "log_loss": 1.7822346432477667,
+      "total_goal_error": 1,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "PAE AEK",
+      "away": "Galatasaray SK",
+      "date": "2026-12-08",
+      "correct_winner": false,
+      "brier": 0.9153044742998937,
+      "log_loss": 1.461582759357695,
+      "total_goal_error": 3,
+      "xg_regime": "pre_xg"
+    }
+  ],
   "summary": {
-    "n_scored": 0,
-    "accuracy": null,
-    "avg_brier": null,
-    "avg_log_loss": null
+    "n_scored": 9,
+    "accuracy": 0.3333333333333333,
+    "avg_brier": 0.8059348091562,
+    "avg_log_loss": 1.4957973026000164
   }
 }

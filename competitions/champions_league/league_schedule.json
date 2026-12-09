@@ -811,82 +811,82 @@
   },
   "Villarreal CF|Sabah FK": {
     "date": "2026-12-08",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Villarreal CF": null,
-      "Sabah FK": null
+      "Villarreal CF": 4,
+      "Sabah FK": 2
     },
     "round": "League, Matchday 6"
   },
   "Viking FK|Feyenoord Rotterdam": {
     "date": "2026-12-08",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Viking FK": null,
-      "Feyenoord Rotterdam": null
+      "Viking FK": 3,
+      "Feyenoord Rotterdam": 2
     },
     "round": "League, Matchday 6"
   },
   "FC Barcelona|Manchester City FC": {
     "date": "2026-12-08",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "FC Barcelona": null,
-      "Manchester City FC": null
+      "FC Barcelona": 2,
+      "Manchester City FC": 1
     },
     "round": "League, Matchday 6"
   },
   "Aston Villa FC|Paris Saint-Germain FC": {
     "date": "2026-12-08",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Aston Villa FC": null,
-      "Paris Saint-Germain FC": null
+      "Aston Villa FC": 1,
+      "Paris Saint-Germain FC": 1
     },
     "round": "League, Matchday 6"
   },
   "FC Bayern M\u00fcnchen|SK Slavia Praha": {
     "date": "2026-12-08",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "FC Bayern M\u00fcnchen": null,
-      "SK Slavia Praha": null
+      "FC Bayern M\u00fcnchen": 3,
+      "SK Slavia Praha": 5
     },
     "round": "League, Matchday 6"
   },
   "SSC Napoli|Club Brugge KV": {
     "date": "2026-12-08",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "SSC Napoli": null,
-      "Club Brugge KV": null
+      "SSC Napoli": 2,
+      "Club Brugge KV": 1
     },
     "round": "League, Matchday 6"
   },
   "AS Roma|Sporting Clube de Portugal": {
     "date": "2026-12-08",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "AS Roma": null,
-      "Sporting Clube de Portugal": null
+      "AS Roma": 0,
+      "Sporting Clube de Portugal": 0
     },
     "round": "League, Matchday 6"
   },
   "Manchester United FC|RB Leipzig": {
     "date": "2026-12-08",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Manchester United FC": null,
-      "RB Leipzig": null
+      "Manchester United FC": 1,
+      "RB Leipzig": 1
     },
     "round": "League, Matchday 6"
   },
   "PAE AEK|Galatasaray SK": {
     "date": "2026-12-08",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "PAE AEK": null,
-      "Galatasaray SK": null
+      "PAE AEK": 3,
+      "Galatasaray SK": 3
     },
     "round": "League, Matchday 6"
   },
