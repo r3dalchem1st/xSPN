@@ -2838,5 +2838,33 @@
       "pd": 0.1768546605742678,
       "pa": 0.10243898998406524
     }
+  },
+  "RCD Espanyol de Barcelona|RC Celta de Vigo": {
+    "home": "RCD Espanyol de Barcelona",
+    "away": "RC Celta de Vigo",
+    "date": "2026-12-14",
+    "ph": 0.3617794841020816,
+    "pd": 0.28745900186467027,
+    "pa": 0.35076151403324823,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-09",
+    "model": {
+      "sha": "06d99a7",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.3689858182685993,
+      "pd": 0.2962485570600322,
+      "pa": 0.3347656246713686
+    }
   }
 }
