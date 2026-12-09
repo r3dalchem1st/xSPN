@@ -483,7 +483,7 @@
         "lam": 2.35,
         "mu": 0.66,
         "score": "2\u20130",
-        "ph": 0.668,
+        "ph": 0.669,
         "pd": 0.24,
         "pa": 0.091,
         "likely_winner": "Spain"
@@ -755,7 +755,7 @@
         "lam": 3.2,
         "mu": 1.31,
         "score": "3\u20131",
-        "ph": 0.695,
+        "ph": 0.694,
         "pd": 0.191,
         "pa": 0.115,
         "likely_winner": "England"
@@ -1436,15 +1436,15 @@
     "mu": 1.8
   },
   "champion": "Spain",
-  "champion_pct": 92.8,
+  "champion_pct": 92.5,
   "reach_final": {
-    "Spain": 97.7,
-    "Argentina": 83.9,
-    "England": 9.2,
+    "Spain": 97.6,
+    "Argentina": 84.0,
+    "England": 9.1,
     "Colombia": 6.2,
     "France": 1.9,
     "Senegal": 0.7,
     "USA": 0.3,
-    "Algeria": 0.2
+    "Algeria": 0.1
   }
 }
