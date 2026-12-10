@@ -306,5 +306,60 @@
     "predicted_winner": "A",
     "predicted_score": "0-4",
     "snapped_at": "2026-11-28"
+  },
+  "Round 3|Zamora CF|Real Betis Balompi\u00e9": {
+    "home": "Zamora CF",
+    "away": "Real Betis Balompi\u00e9",
+    "date": "2026-12-15",
+    "ph": 0.19028375496878452,
+    "pd": 0.27728113478273536,
+    "pa": 0.5324351102484798,
+    "predicted_winner": "A",
+    "predicted_score": "0-1",
+    "snapped_at": "2026-12-10"
+  },
+  "Round 3|CE Europa|M\u00e1laga CF": {
+    "home": "CE Europa",
+    "away": "M\u00e1laga CF",
+    "date": "2026-12-15",
+    "ph": 0.5637742149225357,
+    "pd": 0.19498513154453043,
+    "pa": 0.24124065353293392,
+    "predicted_winner": "H",
+    "predicted_score": "2-1",
+    "snapped_at": "2026-12-10"
+  },
+  "Round 3|Antequera CF|Villarreal CF": {
+    "home": "Antequera CF",
+    "away": "Villarreal CF",
+    "date": "2026-12-15",
+    "ph": 0.33549185808428117,
+    "pd": 0.25886218948259176,
+    "pa": 0.405645952433127,
+    "predicted_winner": "A",
+    "predicted_score": "0-2",
+    "snapped_at": "2026-12-10"
+  },
+  "Round 3|Real Zaragoza|FC Barcelona": {
+    "home": "Real Zaragoza",
+    "away": "FC Barcelona",
+    "date": "2026-12-15",
+    "ph": 0.034193330912488225,
+    "pd": 0.06776377108978825,
+    "pa": 0.8980428979977234,
+    "predicted_winner": "A",
+    "predicted_score": "0-3",
+    "snapped_at": "2026-12-10"
+  },
+  "Round 3|FC Cartagena|Sevilla FC": {
+    "home": "FC Cartagena",
+    "away": "Sevilla FC",
+    "date": "2026-12-15",
+    "ph": 0.15693162541468514,
+    "pd": 0.20596004147597957,
+    "pa": 0.6371083331093351,
+    "predicted_winner": "A",
+    "predicted_score": "0-1",
+    "snapped_at": "2026-12-10"
   }
 }
