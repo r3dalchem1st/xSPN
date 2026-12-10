@@ -459,7 +459,7 @@
         "lam": 3.18,
         "mu": 1.17,
         "score": "3\u20131",
-        "ph": 0.718,
+        "ph": 0.717,
         "pd": 0.184,
         "pa": 0.099,
         "likely_winner": "Egypt"
@@ -472,7 +472,7 @@
         "score": "2\u20131",
         "ph": 0.568,
         "pd": 0.266,
-        "pa": 0.165,
+        "pa": 0.166,
         "likely_winner": "Iran"
       }
     ],
@@ -505,7 +505,7 @@
         "lam": 1.97,
         "mu": 0.66,
         "score": "1\u20130",
-        "ph": 0.618,
+        "ph": 0.617,
         "pd": 0.276,
         "pa": 0.106,
         "likely_winner": "Spain"
@@ -603,7 +603,7 @@
       {
         "home": "Norway",
         "away": "Iraq",
-        "lam": 3.95,
+        "lam": 3.96,
         "mu": 0.75,
         "score": "3\u20130",
         "ph": 0.871,
@@ -688,7 +688,7 @@
         "mu": 0.82,
         "score": "1\u20130",
         "ph": 0.451,
-        "pd": 0.358,
+        "pd": 0.357,
         "pa": 0.192,
         "likely_winner": "Portugal"
       },
@@ -1436,14 +1436,14 @@
     "mu": 1.8
   },
   "champion": "Spain",
-  "champion_pct": 92.5,
+  "champion_pct": 92.4,
   "reach_final": {
-    "Spain": 97.6,
-    "Argentina": 84.0,
-    "England": 9.1,
-    "Colombia": 6.2,
-    "France": 1.9,
-    "Senegal": 0.7,
+    "Spain": 97.5,
+    "Argentina": 83.8,
+    "England": 9.3,
+    "Colombia": 6.1,
+    "France": 2.1,
+    "Senegal": 0.8,
     "USA": 0.3,
     "Algeria": 0.1
   }
