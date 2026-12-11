@@ -361,5 +361,82 @@
     "predicted_winner": "A",
     "predicted_score": "0-1",
     "snapped_at": "2026-12-10"
+  },
+  "Round 3|Girona FC|Deportivo Alav\u00e9s": {
+    "home": "Girona FC",
+    "away": "Deportivo Alav\u00e9s",
+    "date": "2026-12-16",
+    "ph": 0.37521932508367056,
+    "pd": 0.28242928526055666,
+    "pa": 0.3423513896557731,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-11"
+  },
+  "Round 3|CD Castell\u00f3n|Albacete": {
+    "home": "CD Castell\u00f3n",
+    "away": "Albacete",
+    "date": "2026-12-16",
+    "ph": 0.49721467374469,
+    "pd": 0.2235998120718321,
+    "pa": 0.27918551418347803,
+    "predicted_winner": "H",
+    "predicted_score": "2-1",
+    "snapped_at": "2026-12-11"
+  },
+  "Round 3|Reus FC Reddis|Real Sociedad de F\u00fatbol": {
+    "home": "Reus FC Reddis",
+    "away": "Real Sociedad de F\u00fatbol",
+    "date": "2026-12-16",
+    "ph": 0.23665385172551628,
+    "pd": 0.23283267441376784,
+    "pa": 0.530513473860716,
+    "predicted_winner": "A",
+    "predicted_score": "1-2",
+    "snapped_at": "2026-12-11"
+  },
+  "Round 3|Rayo Majadahonda|CA Osasuna": {
+    "home": "Rayo Majadahonda",
+    "away": "CA Osasuna",
+    "date": "2026-12-16",
+    "ph": 0.19223900480695003,
+    "pd": 0.24430925796056646,
+    "pa": 0.5634517372324838,
+    "predicted_winner": "A",
+    "predicted_score": "0-1",
+    "snapped_at": "2026-12-11"
+  },
+  "Round 3|CD Mirand\u00e9s|RC Deportivo La Coru\u00f1a": {
+    "home": "CD Mirand\u00e9s",
+    "away": "RC Deportivo La Coru\u00f1a",
+    "date": "2026-12-16",
+    "ph": 0.3655944612438408,
+    "pd": 0.2617297400947908,
+    "pa": 0.3726757986613683,
+    "predicted_winner": "A",
+    "predicted_score": "0-1",
+    "snapped_at": "2026-12-11"
+  },
+  "Round 3|UE Sant Andreu|Valencia CF": {
+    "home": "UE Sant Andreu",
+    "away": "Valencia CF",
+    "date": "2026-12-16",
+    "ph": 0.4145951761844236,
+    "pd": 0.23756001130255786,
+    "pa": 0.3478448125130185,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-11"
+  },
+  "Round 3|Arosa SC|Club Atl\u00e9tico de Madrid": {
+    "home": "Arosa SC",
+    "away": "Club Atl\u00e9tico de Madrid",
+    "date": "2026-12-16",
+    "ph": 0.28342818889118426,
+    "pd": 0.333380486436652,
+    "pa": 0.38319132467216377,
+    "predicted_winner": "A",
+    "predicted_score": "0-1",
+    "snapped_at": "2026-12-11"
   }
 }
