@@ -631,10 +631,10 @@
   },
   "Rayo Vallecano de Madrid|Athletic Club": {
     "date": "2026-12-09",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Rayo Vallecano de Madrid": null,
-      "Athletic Club": null
+      "Rayo Vallecano de Madrid": 0,
+      "Athletic Club": 5
     },
     "round": "Matchday 8"
   },
