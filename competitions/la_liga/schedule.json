@@ -1396,10 +1396,10 @@
   },
   "Elche CF|Sevilla FC": {
     "date": "2026-12-11",
-    "status": "FINISHED",
+    "status": "SCHEDULED",
     "goals": {
-      "Elche CF": 0,
-      "Sevilla FC": 0
+      "Elche CF": null,
+      "Sevilla FC": null
     },
     "round": "Matchday 16"
   },
