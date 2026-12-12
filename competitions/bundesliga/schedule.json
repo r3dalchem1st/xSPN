@@ -973,10 +973,10 @@
   },
   "SC Paderborn 07|SV 07 Elversberg": {
     "date": "2026-12-12",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "SC Paderborn 07": null,
-      "SV 07 Elversberg": null
+      "SC Paderborn 07": 1,
+      "SV 07 Elversberg": 4
     },
     "round": "Matchday 13"
   },
@@ -991,19 +991,19 @@
   },
   "VfB Stuttgart|1. FC Union Berlin": {
     "date": "2026-12-12",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "VfB Stuttgart": null,
-      "1. FC Union Berlin": null
+      "VfB Stuttgart": 2,
+      "1. FC Union Berlin": 1
     },
     "round": "Matchday 13"
   },
   "Borussia Dortmund|FC Augsburg": {
     "date": "2026-12-12",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Borussia Dortmund": null,
-      "FC Augsburg": null
+      "Borussia Dortmund": 4,
+      "FC Augsburg": 2
     },
     "round": "Matchday 13"
   },
@@ -1027,10 +1027,10 @@
   },
   "1. FC K\u00f6ln|RB Leipzig": {
     "date": "2026-12-12",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "1. FC K\u00f6ln": null,
-      "RB Leipzig": null
+      "1. FC K\u00f6ln": 4,
+      "RB Leipzig": 1
     },
     "round": "Matchday 13"
   },
@@ -1045,10 +1045,10 @@
   },
   "Borussia M\u00f6nchengladbach|Eintracht Frankfurt": {
     "date": "2026-12-12",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Borussia M\u00f6nchengladbach": null,
-      "Eintracht Frankfurt": null
+      "Borussia M\u00f6nchengladbach": 2,
+      "Eintracht Frankfurt": 2
     },
     "round": "Matchday 13"
   },
