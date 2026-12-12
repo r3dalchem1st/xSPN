@@ -1360,10 +1360,10 @@
   },
   "M\u00e1laga CF|FC Barcelona": {
     "date": "2026-12-12",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "M\u00e1laga CF": null,
-      "FC Barcelona": null
+      "M\u00e1laga CF": 0,
+      "FC Barcelona": 6
     },
     "round": "Matchday 16"
   },
@@ -1387,10 +1387,10 @@
   },
   "Levante UD|Deportivo Alav\u00e9s": {
     "date": "2026-12-12",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Levante UD": null,
-      "Deportivo Alav\u00e9s": null
+      "Levante UD": 3,
+      "Deportivo Alav\u00e9s": 3
     },
     "round": "Matchday 16"
   },
@@ -1405,19 +1405,19 @@
   },
   "Villarreal CF|Rayo Vallecano de Madrid": {
     "date": "2026-12-12",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Villarreal CF": null,
-      "Rayo Vallecano de Madrid": null
+      "Villarreal CF": 2,
+      "Rayo Vallecano de Madrid": 0
     },
     "round": "Matchday 16"
   },
   "Real Betis Balompi\u00e9|Real Racing Club de Santander": {
     "date": "2026-12-12",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Real Betis Balompi\u00e9": null,
-      "Real Racing Club de Santander": null
+      "Real Betis Balompi\u00e9": 1,
+      "Real Racing Club de Santander": 1
     },
     "round": "Matchday 16"
   },

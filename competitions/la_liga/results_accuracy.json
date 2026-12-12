@@ -1781,6 +1781,62 @@
       "disagree": false
     },
     {
+      "home": "M\u00e1laga CF",
+      "away": "FC Barcelona",
+      "date": "2026-12-12",
+      "correct_winner": true,
+      "brier": 0.027007758348511754,
+      "log_loss": 0.14145091163946955,
+      "total_goal_error": 3,
+      "xg_regime": "goals",
+      "market_winner": "A",
+      "market_correct_winner": true,
+      "market_brier": 0.04922238667312907,
+      "disagree": false
+    },
+    {
+      "home": "Levante UD",
+      "away": "Deportivo Alav\u00e9s",
+      "date": "2026-12-12",
+      "correct_winner": false,
+      "brier": 0.8361624674988384,
+      "log_loss": 1.3658004233793,
+      "total_goal_error": 3,
+      "xg_regime": "goals",
+      "market_winner": "H",
+      "market_correct_winner": false,
+      "market_brier": 0.7734098116235205,
+      "disagree": false
+    },
+    {
+      "home": "Villarreal CF",
+      "away": "Rayo Vallecano de Madrid",
+      "date": "2026-12-12",
+      "correct_winner": true,
+      "brier": 0.2538969939023589,
+      "log_loss": 0.5288339588123121,
+      "total_goal_error": 0,
+      "xg_regime": "goals",
+      "market_winner": "H",
+      "market_correct_winner": true,
+      "market_brier": 0.26634340684069224,
+      "disagree": false
+    },
+    {
+      "home": "Real Betis Balompi\u00e9",
+      "away": "Real Racing Club de Santander",
+      "date": "2026-12-12",
+      "correct_winner": false,
+      "brier": 1.2445420578776973,
+      "log_loss": 1.9018312547769316,
+      "total_goal_error": 1,
+      "xg_regime": "goals",
+      "market_winner": "H",
+      "market_correct_winner": false,
+      "market_brier": 1.1780970397252764,
+      "disagree": false
+    },
+    {
       "home": "Real Sociedad de F\u00fatbol",
       "away": "Real Madrid CF",
       "date": "2026-12-02",
@@ -1810,32 +1866,32 @@
     }
   ],
   "summary": {
-    "n_scored": 152,
-    "accuracy": 0.5592105263157895,
-    "avg_brier": 0.5698231274700591,
-    "avg_log_loss": 0.9640793856958944,
-    "avg_goal_error": 2.1315789473684212,
+    "n_scored": 156,
+    "accuracy": 0.5576923076923077,
+    "avg_brier": 0.570350799058182,
+    "avg_log_loss": 0.9646024562460511,
+    "avg_goal_error": 2.121794871794872,
     "baseline": {
       "base_rate": [
         0.46710526315789475,
         0.25,
         0.28289473684210525
       ],
-      "avg_brier": 0.6582409972299169,
-      "skill": 0.13432446494816863,
-      "skill_lo": 0.06795985946611817,
-      "skill_hi": 0.19740989081632376
+      "avg_brier": 0.6602275552240926,
+      "skill": 0.13612996830373825,
+      "skill_lo": 0.07520183229717588,
+      "skill_hi": 0.19919469244510013
     },
     "vs_market": {
-      "n": 72,
-      "accuracy": 0.5416666666666666,
-      "market_accuracy": 0.5555555555555556,
-      "avg_brier": 0.5597817203288886,
-      "market_avg_brier": 0.5462552701923686,
+      "n": 76,
+      "accuracy": 0.5394736842105263,
+      "market_accuracy": 0.5526315789473685,
+      "avg_brier": 0.5613933308066761,
+      "market_avg_brier": 0.5473348960356994,
       "brier_gap": {
-        "mean": -0.013526450136519711,
-        "lo": -0.03527363541401603,
-        "hi": 0.007619773639612529
+        "mean": -0.014058434770976411,
+        "lo": -0.034988176330205574,
+        "hi": 0.006478457963788411
       },
       "disagree_n": 6,
       "we_right": 1,
@@ -1843,18 +1899,18 @@
     },
     "by_xg_regime": {
       "goals": {
-        "n": 41,
-        "avg_brier": 0.5874268154555506,
+        "n": 45,
+        "avg_brier": 0.5876913046956662,
         "vs_market": {
-          "n": 41,
-          "accuracy": 0.4878048780487805,
-          "market_accuracy": 0.5121951219512195,
-          "avg_brier": 0.5874268154555506,
-          "market_avg_brier": 0.5625737582141953,
+          "n": 45,
+          "accuracy": 0.4888888888888889,
+          "market_accuracy": 0.5111111111111111,
+          "avg_brier": 0.5876913046956662,
+          "market_avg_brier": 0.5629465940365473,
           "brier_gap": {
-            "mean": -0.02485305724135522,
-            "lo": -0.05405252555397608,
-            "hi": 0.0036296194476247282
+            "mean": -0.02474471065911894,
+            "lo": -0.051847567070617696,
+            "hi": 0.001976861965596621
           },
           "disagree_n": 2,
           "we_right": 0,
