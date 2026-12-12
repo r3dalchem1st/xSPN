@@ -438,5 +438,49 @@
     "predicted_winner": "A",
     "predicted_score": "0-1",
     "snapped_at": "2026-12-11"
+  },
+  "Round 3|FC Andorra|CD Tenerife": {
+    "home": "FC Andorra",
+    "away": "CD Tenerife",
+    "date": "2026-12-17",
+    "ph": 0.43072184655262985,
+    "pd": 0.28049032960372866,
+    "pa": 0.28878782384364143,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-12"
+  },
+  "Round 3|C\u00e1diz CF|Sporting Gij\u00f3n": {
+    "home": "C\u00e1diz CF",
+    "away": "Sporting Gij\u00f3n",
+    "date": "2026-12-17",
+    "ph": 0.4392066054943271,
+    "pd": 0.2757801683077278,
+    "pa": 0.2850132261979451,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-12"
+  },
+  "Round 3|Real \u00c1vila|Real Madrid CF": {
+    "home": "Real \u00c1vila",
+    "away": "Real Madrid CF",
+    "date": "2026-12-17",
+    "ph": 0.022533923182021524,
+    "pd": 0.060382528573801726,
+    "pa": 0.9170835482441769,
+    "predicted_winner": "A",
+    "predicted_score": "0-3",
+    "snapped_at": "2026-12-12"
+  },
+  "Round 3|Granada CF|Athletic Club": {
+    "home": "Granada CF",
+    "away": "Athletic Club",
+    "date": "2026-12-17",
+    "ph": 0.2611219056553354,
+    "pd": 0.2621360398712444,
+    "pa": 0.4767420544734202,
+    "predicted_winner": "A",
+    "predicted_score": "0-1",
+    "snapped_at": "2026-12-12"
   }
 }
