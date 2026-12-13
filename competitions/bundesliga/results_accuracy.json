@@ -1347,6 +1347,20 @@
       "disagree": false
     },
     {
+      "home": "SV Werder Bremen",
+      "away": "Bayer 04 Leverkusen",
+      "date": "2026-12-13",
+      "correct_winner": true,
+      "brier": 0.3839072585400094,
+      "log_loss": 0.7020180235368811,
+      "total_goal_error": 2,
+      "xg_regime": "goals",
+      "market_winner": "A",
+      "market_correct_winner": true,
+      "market_brier": 0.3628812904961084,
+      "disagree": false
+    },
+    {
       "home": "VfB Stuttgart",
       "away": "1. FC Union Berlin",
       "date": "2026-12-12",
@@ -1389,6 +1403,20 @@
       "disagree": false
     },
     {
+      "home": "1. FSV Mainz 05",
+      "away": "SC Freiburg",
+      "date": "2026-12-13",
+      "correct_winner": false,
+      "brier": 0.6781412278539583,
+      "log_loss": 1.091453632664176,
+      "total_goal_error": 4,
+      "xg_regime": "goals",
+      "market_winner": "H",
+      "market_correct_winner": false,
+      "market_brier": 0.6539656646555447,
+      "disagree": false
+    },
+    {
       "home": "1. FC K\u00f6ln",
       "away": "RB Leipzig",
       "date": "2026-12-12",
@@ -1400,6 +1428,20 @@
       "market_winner": "A",
       "market_correct_winner": false,
       "market_brier": 0.8727609905635105,
+      "disagree": false
+    },
+    {
+      "home": "TSG 1899 Hoffenheim",
+      "away": "FC Bayern M\u00fcnchen",
+      "date": "2026-12-13",
+      "correct_winner": false,
+      "brier": 1.3252666054517896,
+      "log_loss": 2.08873170448277,
+      "total_goal_error": 4,
+      "xg_regime": "goals",
+      "market_winner": "A",
+      "market_correct_winner": false,
+      "market_brier": 1.1031163003981612,
       "disagree": false
     },
     {
@@ -1418,32 +1460,32 @@
     }
   ],
   "summary": {
-    "n_scored": 114,
-    "accuracy": 0.5175438596491229,
-    "avg_brier": 0.6190320954200744,
-    "avg_log_loss": 1.0289398663712468,
-    "avg_goal_error": 2.482456140350877,
+    "n_scored": 117,
+    "accuracy": 0.5128205128205128,
+    "avg_brier": 0.6235638800831986,
+    "avg_log_loss": 1.0357380181795381,
+    "avg_goal_error": 2.5042735042735043,
     "baseline": {
       "base_rate": [
         0.41243862520458263,
         0.24877250409165302,
         0.33878887070376434
       ],
-      "avg_brier": 0.6363167448623892,
-      "skill": 0.027163593574852207,
-      "skill_lo": -0.06322347997523065,
-      "skill_hi": 0.10984897133510119
+      "avg_brier": 0.6359007693408922,
+      "skill": 0.019400651567823557,
+      "skill_lo": -0.06363214043378172,
+      "skill_hi": 0.10413930460977484
     },
     "vs_market": {
-      "n": 69,
-      "accuracy": 0.5217391304347826,
-      "market_accuracy": 0.5362318840579711,
-      "avg_brier": 0.6027602852644338,
-      "market_avg_brier": 0.5816384192638387,
+      "n": 72,
+      "accuracy": 0.5138888888888888,
+      "market_accuracy": 0.5277777777777778,
+      "avg_brier": 0.6108024274318289,
+      "market_avg_brier": 0.5868474192327039,
       "brier_gap": {
-        "mean": -0.021121866000594833,
-        "lo": -0.04759064389646047,
-        "hi": 0.005732728155352324
+        "mean": -0.02395500819912481,
+        "lo": -0.04958768393127032,
+        "hi": 0.0020605233372675983
       },
       "disagree_n": 5,
       "we_right": 2,
@@ -1451,18 +1493,18 @@
     },
     "by_xg_regime": {
       "goals": {
-        "n": 41,
-        "avg_brier": 0.5867126963351463,
+        "n": 44,
+        "avg_brier": 0.6009667191269717,
         "vs_market": {
-          "n": 41,
-          "accuracy": 0.5365853658536586,
-          "market_accuracy": 0.5609756097560976,
-          "avg_brier": 0.5867126963351463,
-          "market_avg_brier": 0.5496830653369371,
+          "n": 44,
+          "accuracy": 0.5227272727272727,
+          "market_accuracy": 0.5454545454545454,
+          "avg_brier": 0.6009667191269717,
+          "market_avg_brier": 0.5603856575991871,
           "brier_gap": {
-            "mean": -0.03702963099820928,
-            "lo": -0.06966886555990599,
-            "hi": -0.004571004809391312
+            "mean": -0.04058106152778463,
+            "lo": -0.07288902401539644,
+            "hi": -0.01043520908895178
           },
           "disagree_n": 3,
           "we_right": 1,

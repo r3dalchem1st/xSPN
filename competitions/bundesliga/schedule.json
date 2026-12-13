@@ -982,10 +982,10 @@
   },
   "SV Werder Bremen|Bayer 04 Leverkusen": {
     "date": "2026-12-13",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "SV Werder Bremen": null,
-      "Bayer 04 Leverkusen": null
+      "SV Werder Bremen": 0,
+      "Bayer 04 Leverkusen": 3
     },
     "round": "Matchday 13"
   },
@@ -1018,10 +1018,10 @@
   },
   "1. FSV Mainz 05|SC Freiburg": {
     "date": "2026-12-13",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "1. FSV Mainz 05": null,
-      "SC Freiburg": null
+      "1. FSV Mainz 05": 1,
+      "SC Freiburg": 4
     },
     "round": "Matchday 13"
   },
@@ -1036,10 +1036,10 @@
   },
   "TSG 1899 Hoffenheim|FC Bayern M\u00fcnchen": {
     "date": "2026-12-13",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "TSG 1899 Hoffenheim": null,
-      "FC Bayern M\u00fcnchen": null
+      "TSG 1899 Hoffenheim": 3,
+      "FC Bayern M\u00fcnchen": 1
     },
     "round": "Matchday 13"
   },
