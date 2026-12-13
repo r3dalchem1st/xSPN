@@ -1795,6 +1795,34 @@
       "disagree": false
     },
     {
+      "home": "Real Madrid CF",
+      "away": "CA Osasuna",
+      "date": "2026-12-13",
+      "correct_winner": true,
+      "brier": 0.08878324087073954,
+      "log_loss": 0.27465681093484007,
+      "total_goal_error": 3,
+      "xg_regime": "goals",
+      "market_winner": "H",
+      "market_correct_winner": true,
+      "market_brier": 0.04188520746009039,
+      "disagree": false
+    },
+    {
+      "home": "RC Deportivo La Coru\u00f1a",
+      "away": "Athletic Club",
+      "date": "2026-12-13",
+      "correct_winner": false,
+      "brier": 0.7829288675062158,
+      "log_loss": 1.2816019379047232,
+      "total_goal_error": 1,
+      "xg_regime": "goals",
+      "market_winner": "A",
+      "market_correct_winner": false,
+      "market_brier": 0.7865529028750253,
+      "disagree": false
+    },
+    {
       "home": "Levante UD",
       "away": "Deportivo Alav\u00e9s",
       "date": "2026-12-12",
@@ -1852,6 +1880,34 @@
     },
     {
       "home": "Real Sociedad de F\u00fatbol",
+      "away": "Getafe CF",
+      "date": "2026-12-13",
+      "correct_winner": true,
+      "brier": 0.3803538140230867,
+      "log_loss": 0.6975261728157676,
+      "total_goal_error": 1,
+      "xg_regime": "goals",
+      "market_winner": "H",
+      "market_correct_winner": true,
+      "market_brier": 0.24067487403607507,
+      "disagree": false
+    },
+    {
+      "home": "Club Atl\u00e9tico de Madrid",
+      "away": "Valencia CF",
+      "date": "2026-12-13",
+      "correct_winner": false,
+      "brier": 1.1132021023586591,
+      "log_loss": 1.634680744567477,
+      "total_goal_error": 3,
+      "xg_regime": "goals",
+      "market_winner": "H",
+      "market_correct_winner": false,
+      "market_brier": 1.2074796386127935,
+      "disagree": false
+    },
+    {
+      "home": "Real Sociedad de F\u00fatbol",
       "away": "Real Madrid CF",
       "date": "2026-12-02",
       "correct_winner": true,
@@ -1880,32 +1936,32 @@
     }
   ],
   "summary": {
-    "n_scored": 157,
-    "accuracy": 0.554140127388535,
-    "avg_brier": 0.572292783919793,
-    "avg_log_loss": 0.967489857742921,
-    "avg_goal_error": 2.1146496815286624,
+    "n_scored": 161,
+    "accuracy": 0.5527950310559007,
+    "avg_brier": 0.5727654354047589,
+    "avg_log_loss": 0.9676048033034869,
+    "avg_goal_error": 2.111801242236025,
     "baseline": {
       "base_rate": [
         0.46710526315789475,
         0.25,
         0.28289473684210525
       ],
-      "avg_brier": 0.661504556522046,
-      "skill": 0.13486191700824623,
-      "skill_lo": 0.07263933868571638,
-      "skill_hi": 0.19635112624818798
+      "avg_brier": 0.6610600084306877,
+      "skill": 0.13356514068296765,
+      "skill_lo": 0.07182251503968212,
+      "skill_hi": 0.19596414573715906
     },
     "vs_market": {
-      "n": 77,
-      "accuracy": 0.5324675324675324,
-      "market_accuracy": 0.5454545454545454,
-      "avg_brier": 0.565469293034266,
-      "market_avg_brier": 0.5503884265399898,
+      "n": 81,
+      "accuracy": 0.5308641975308642,
+      "market_accuracy": 0.5432098765432098,
+      "avg_brier": 0.5667457233135453,
+      "market_avg_brier": 0.5513148329205333,
       "brier_gap": {
-        "mean": -0.015080866494275872,
-        "lo": -0.035011780886388226,
-        "hi": 0.004622110121977407
+        "mean": -0.01543089039301184,
+        "lo": -0.034858338636683514,
+        "hi": 0.005562944238562562
       },
       "disagree_n": 7,
       "we_right": 1,
@@ -1913,18 +1969,18 @@
     },
     "by_xg_regime": {
       "goals": {
-        "n": 46,
-        "avg_brier": 0.5939424159486102,
+        "n": 50,
+        "avg_brier": 0.5937323831678954,
         "vs_market": {
-          "n": 46,
-          "accuracy": 0.4782608695652174,
+          "n": 50,
+          "accuracy": 0.48,
           "market_accuracy": 0.5,
-          "avg_brier": 0.5939424159486102,
-          "market_avg_brier": 0.5677185538371888,
+          "avg_brier": 0.5937323831678954,
+          "market_avg_brier": 0.5678329219898933,
           "brier_gap": {
-            "mean": -0.02622386211142146,
-            "lo": -0.053666920227571246,
-            "hi": -6.673924470294003e-05
+            "mean": -0.02589946117800208,
+            "lo": -0.051395185563307605,
+            "hi": -0.0011838610584588628
           },
           "disagree_n": 3,
           "we_right": 0,
