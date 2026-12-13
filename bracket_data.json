@@ -309,7 +309,7 @@
       {
         "home": "Curacao",
         "away": "Ivory Coast",
-        "lam": 0.71,
+        "lam": 0.72,
         "mu": 2.28,
         "score": "0\u20132",
         "ph": 0.095,
@@ -1436,14 +1436,14 @@
     "mu": 1.8
   },
   "champion": "Spain",
-  "champion_pct": 92.6,
+  "champion_pct": 92.5,
   "reach_final": {
     "Spain": 97.6,
-    "Argentina": 84.1,
-    "England": 9.0,
-    "Colombia": 6.1,
-    "France": 1.9,
-    "Senegal": 0.8,
+    "Argentina": 83.6,
+    "England": 9.3,
+    "Colombia": 6.2,
+    "France": 2.0,
+    "Senegal": 0.9,
     "USA": 0.3,
     "Algeria": 0.1
   }
