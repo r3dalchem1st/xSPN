@@ -1297,10 +1297,10 @@
   },
   "Ipswich Town FC|Newcastle United FC": {
     "date": "2026-12-12",
-    "status": "FINISHED",
+    "status": "SCHEDULED",
     "goals": {
-      "Ipswich Town FC": 0,
-      "Newcastle United FC": 3
+      "Ipswich Town FC": null,
+      "Newcastle United FC": null
     },
     "round": "Matchday 15"
   },
@@ -1324,28 +1324,28 @@
   },
   "Manchester City FC|Chelsea FC": {
     "date": "2026-12-12",
-    "status": "FINISHED",
+    "status": "SCHEDULED",
     "goals": {
-      "Manchester City FC": 3,
-      "Chelsea FC": 3
+      "Manchester City FC": null,
+      "Chelsea FC": null
     },
     "round": "Matchday 15"
   },
   "Liverpool FC|Leeds United FC": {
     "date": "2026-12-12",
-    "status": "FINISHED",
+    "status": "SCHEDULED",
     "goals": {
-      "Liverpool FC": 0,
-      "Leeds United FC": 0
+      "Liverpool FC": null,
+      "Leeds United FC": null
     },
     "round": "Matchday 15"
   },
   "Fulham FC|Brentford FC": {
     "date": "2026-12-12",
-    "status": "FINISHED",
+    "status": "SCHEDULED",
     "goals": {
-      "Fulham FC": 0,
-      "Brentford FC": 2
+      "Fulham FC": null,
+      "Brentford FC": null
     },
     "round": "Matchday 15"
   },
