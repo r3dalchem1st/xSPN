@@ -325,7 +325,7 @@
         "score": "0\u20131",
         "ph": 0.184,
         "pd": 0.387,
-        "pa": 0.43,
+        "pa": 0.429,
         "likely_winner": "Ecuador"
       },
       {
@@ -621,7 +621,7 @@
         "score": "3\u20130",
         "ph": 0.765,
         "pd": 0.168,
-        "pa": 0.068,
+        "pa": 0.067,
         "likely_winner": "Argentina"
       },
       {
@@ -663,7 +663,7 @@
         "lam": 1.79,
         "mu": 1.05,
         "score": "1\u20130",
-        "ph": 0.489,
+        "ph": 0.488,
         "pd": 0.312,
         "pa": 0.2,
         "likely_winner": "Algeria"
@@ -1057,7 +1057,7 @@
       "score": "1\u20132",
       "winner": "Norway",
       "win_pct": 65.6,
-      "ph": 0.241,
+      "ph": 0.24,
       "pd": 0.236,
       "pa": 0.523,
       "reg_winner": "Norway",
@@ -1436,14 +1436,14 @@
     "mu": 1.8
   },
   "champion": "Spain",
-  "champion_pct": 92.5,
+  "champion_pct": 92.6,
   "reach_final": {
-    "Spain": 97.6,
-    "Argentina": 83.6,
-    "England": 9.3,
+    "Spain": 97.7,
+    "Argentina": 83.9,
+    "England": 9.2,
     "Colombia": 6.2,
-    "France": 2.0,
-    "Senegal": 0.9,
+    "France": 1.9,
+    "Senegal": 0.8,
     "USA": 0.3,
     "Algeria": 0.1
   }
