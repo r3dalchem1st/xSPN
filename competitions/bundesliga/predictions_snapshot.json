@@ -2233,5 +2233,145 @@
       "pd": 0.14786006383908418,
       "pa": 0.11665500380352682
     }
+  },
+  "SV 07 Elversberg|Hamburger SV": {
+    "home": "SV 07 Elversberg",
+    "away": "Hamburger SV",
+    "date": "2026-12-19",
+    "ph": 0.6455063750310962,
+    "pd": 0.1735412099737363,
+    "pa": 0.18095241499516745,
+    "predicted_winner": "H",
+    "predicted_score": "2-1",
+    "snapped_at": "2026-12-14",
+    "model": {
+      "sha": "643ff7a",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.5116896213199292,
+      "pd": 0.2393520421354428,
+      "pa": 0.2489583365446279
+    }
+  },
+  "Bayer 04 Leverkusen|Eintracht Frankfurt": {
+    "home": "Bayer 04 Leverkusen",
+    "away": "Eintracht Frankfurt",
+    "date": "2026-12-19",
+    "ph": 0.6361763325813372,
+    "pd": 0.1778761739188043,
+    "pa": 0.18594749349985853,
+    "predicted_winner": "H",
+    "predicted_score": "2-1",
+    "snapped_at": "2026-12-14",
+    "model": {
+      "sha": "643ff7a",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.6465932751462505,
+      "pd": 0.17922974313674642,
+      "pa": 0.17417698171700313
+    }
+  },
+  "RB Leipzig|Borussia Dortmund": {
+    "home": "RB Leipzig",
+    "away": "Borussia Dortmund",
+    "date": "2026-12-19",
+    "ph": 0.3646763618320376,
+    "pd": 0.23183326811326038,
+    "pa": 0.40349037005470206,
+    "predicted_winner": "A",
+    "predicted_score": "1-2",
+    "snapped_at": "2026-12-14",
+    "model": {
+      "sha": "643ff7a",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.4265104420114945,
+      "pd": 0.2351287949592591,
+      "pa": 0.33836076302924645
+    }
+  },
+  "1. FSV Mainz 05|1. FC K\u00f6ln": {
+    "home": "1. FSV Mainz 05",
+    "away": "1. FC K\u00f6ln",
+    "date": "2026-12-19",
+    "ph": 0.48919867541213596,
+    "pd": 0.23102552207486396,
+    "pa": 0.27977580251300016,
+    "predicted_winner": "H",
+    "predicted_score": "2-1",
+    "snapped_at": "2026-12-14",
+    "model": {
+      "sha": "643ff7a",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.48755905065990707,
+      "pd": 0.24513690451375972,
+      "pa": 0.26730404482633324
+    }
+  },
+  "FC Augsburg|SC Paderborn 07": {
+    "home": "FC Augsburg",
+    "away": "SC Paderborn 07",
+    "date": "2026-12-19",
+    "ph": 0.4497343077737253,
+    "pd": 0.24788240749497764,
+    "pa": 0.302383284731297,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-14",
+    "model": {
+      "sha": "643ff7a",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.5762778002411996,
+      "pd": 0.21160154569884357,
+      "pa": 0.21212065405995703
+    }
   }
 }
