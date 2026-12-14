@@ -2866,5 +2866,117 @@
       "pd": 0.2962485570600322,
       "pa": 0.3347656246713686
     }
+  },
+  "Valencia CF|RCD Espanyol de Barcelona": {
+    "home": "Valencia CF",
+    "away": "RCD Espanyol de Barcelona",
+    "date": "2026-12-19",
+    "ph": 0.41320005368769086,
+    "pd": 0.2916300918134111,
+    "pa": 0.2951698544988979,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-14",
+    "model": {
+      "sha": "643ff7a",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.4332967742289765,
+      "pd": 0.2856275294548733,
+      "pa": 0.2810756963161502
+    }
+  },
+  "CA Osasuna|Villarreal CF": {
+    "home": "CA Osasuna",
+    "away": "Villarreal CF",
+    "date": "2026-12-19",
+    "ph": 0.2610885439545696,
+    "pd": 0.2376581123064913,
+    "pa": 0.5012533437389389,
+    "predicted_winner": "A",
+    "predicted_score": "0-1",
+    "snapped_at": "2026-12-14",
+    "model": {
+      "sha": "643ff7a",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.3332061859369075,
+      "pd": 0.2660257074506395,
+      "pa": 0.4007681066124528
+    }
+  },
+  "FC Barcelona|Real Sociedad de F\u00fatbol": {
+    "home": "FC Barcelona",
+    "away": "Real Sociedad de F\u00fatbol",
+    "date": "2026-12-19",
+    "ph": 0.8669239584972994,
+    "pd": 0.0827994865334905,
+    "pa": 0.05027655496921022,
+    "predicted_winner": "H",
+    "predicted_score": "4-0",
+    "snapped_at": "2026-12-14",
+    "model": {
+      "sha": "643ff7a",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.8447300330774065,
+      "pd": 0.09649830289314731,
+      "pa": 0.05877166402944619
+    }
+  },
+  "Sevilla FC|Real Racing Club de Santander": {
+    "home": "Sevilla FC",
+    "away": "Real Racing Club de Santander",
+    "date": "2026-12-19",
+    "ph": 0.5892466213412048,
+    "pd": 0.18844123475138938,
+    "pa": 0.2223121439074061,
+    "predicted_winner": "H",
+    "predicted_score": "2-1",
+    "snapped_at": "2026-12-14",
+    "model": {
+      "sha": "643ff7a",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.625694863322604,
+      "pd": 0.20664671489333503,
+      "pa": 0.16765842178406087
+    }
   }
 }
