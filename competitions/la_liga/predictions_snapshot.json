@@ -2978,5 +2978,145 @@
       "pd": 0.20664671489333503,
       "pa": 0.16765842178406087
     }
+  },
+  "Getafe CF|Levante UD": {
+    "home": "Getafe CF",
+    "away": "Levante UD",
+    "date": "2026-12-20",
+    "ph": 0.38370593477178333,
+    "pd": 0.3054229577953016,
+    "pa": 0.31087110743291485,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-15",
+    "model": {
+      "sha": "4a5fb3a",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.3943008402995057,
+      "pd": 0.2983737418143257,
+      "pa": 0.30732541788616846
+    }
+  },
+  "Deportivo Alav\u00e9s|Elche CF": {
+    "home": "Deportivo Alav\u00e9s",
+    "away": "Elche CF",
+    "date": "2026-12-20",
+    "ph": 0.46097594696688776,
+    "pd": 0.2576090021898387,
+    "pa": 0.2814150508432738,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-15",
+    "model": {
+      "sha": "4a5fb3a",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.5329669219030103,
+      "pd": 0.25856880104885016,
+      "pa": 0.20846427704813955
+    }
+  },
+  "RC Celta de Vigo|Club Atl\u00e9tico de Madrid": {
+    "home": "RC Celta de Vigo",
+    "away": "Club Atl\u00e9tico de Madrid",
+    "date": "2026-12-20",
+    "ph": 0.2936148403890698,
+    "pd": 0.25064912018296226,
+    "pa": 0.45573603942796803,
+    "predicted_winner": "A",
+    "predicted_score": "1-2",
+    "snapped_at": "2026-12-15",
+    "model": {
+      "sha": "4a5fb3a",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.23470032790638526,
+      "pd": 0.26895606131318117,
+      "pa": 0.4963436107804336
+    }
+  },
+  "Rayo Vallecano de Madrid|M\u00e1laga CF": {
+    "home": "Rayo Vallecano de Madrid",
+    "away": "M\u00e1laga CF",
+    "date": "2026-12-20",
+    "ph": 0.7035831221740537,
+    "pd": 0.1840139703852481,
+    "pa": 0.11240290744069827,
+    "predicted_winner": "H",
+    "predicted_score": "2-0",
+    "snapped_at": "2026-12-15",
+    "model": {
+      "sha": "4a5fb3a",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.5844288137475254,
+      "pd": 0.2321091868421355,
+      "pa": 0.18346199941033897
+    }
+  },
+  "RC Deportivo La Coru\u00f1a|Real Madrid CF": {
+    "home": "RC Deportivo La Coru\u00f1a",
+    "away": "Real Madrid CF",
+    "date": "2026-12-20",
+    "ph": 0.16189534604358974,
+    "pd": 0.2063613928139283,
+    "pa": 0.6317432611424822,
+    "predicted_winner": "A",
+    "predicted_score": "0-2",
+    "snapped_at": "2026-12-15",
+    "model": {
+      "sha": "4a5fb3a",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.1056188259669783,
+      "pd": 0.15678278590182634,
+      "pa": 0.7375983881311954
+    }
   }
 }
