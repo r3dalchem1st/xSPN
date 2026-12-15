@@ -506,7 +506,7 @@
         "mu": 0.66,
         "score": "1\u20130",
         "ph": 0.617,
-        "pd": 0.276,
+        "pd": 0.277,
         "pa": 0.106,
         "likely_winner": "Spain"
       },
@@ -529,7 +529,7 @@
         "score": "1\u20131",
         "ph": 0.292,
         "pd": 0.373,
-        "pa": 0.335,
+        "pa": 0.336,
         "likely_winner": "Draw"
       },
       {
@@ -800,7 +800,7 @@
         "mu": 0.74,
         "score": "2\u20130",
         "ph": 0.613,
-        "pd": 0.273,
+        "pd": 0.272,
         "pa": 0.114,
         "likely_winner": "Croatia"
       },
@@ -1082,7 +1082,7 @@
       "away": "Cape Verde",
       "score": "3\u20132",
       "winner": "Argentina",
-      "win_pct": 80.1,
+      "win_pct": 80.2,
       "ph": 0.691,
       "pd": 0.181,
       "pa": 0.128,
@@ -1436,13 +1436,13 @@
     "mu": 1.8
   },
   "champion": "Spain",
-  "champion_pct": 92.6,
+  "champion_pct": 92.5,
   "reach_final": {
-    "Spain": 97.7,
+    "Spain": 97.6,
     "Argentina": 83.9,
     "England": 9.2,
     "Colombia": 6.2,
-    "France": 1.9,
+    "France": 2.0,
     "Senegal": 0.8,
     "USA": 0.3,
     "Algeria": 0.1
