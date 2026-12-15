@@ -2980,5 +2980,117 @@
       "pd": 0.249176893446168,
       "pa": 0.2579463308123259
     }
+  },
+  "Brighton & Hove Albion FC|Ipswich Town FC": {
+    "home": "Brighton & Hove Albion FC",
+    "away": "Ipswich Town FC",
+    "date": "2026-12-20",
+    "ph": 0.7650366775628135,
+    "pd": 0.14422689910521072,
+    "pa": 0.09073642333197621,
+    "predicted_winner": "H",
+    "predicted_score": "2-0",
+    "snapped_at": "2026-12-15",
+    "model": {
+      "sha": "4a5fb3a",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.7182867442095475,
+      "pd": 0.1738304465870437,
+      "pa": 0.10788280920340874
+    }
+  },
+  "Nottingham Forest FC|Everton FC": {
+    "home": "Nottingham Forest FC",
+    "away": "Everton FC",
+    "date": "2026-12-20",
+    "ph": 0.42882338586544955,
+    "pd": 0.28350399486186273,
+    "pa": 0.28767261927268784,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-15",
+    "model": {
+      "sha": "4a5fb3a",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.44833302675554887,
+      "pd": 0.282358219142508,
+      "pa": 0.26930875410194305
+    }
+  },
+  "Sunderland AFC|Crystal Palace FC": {
+    "home": "Sunderland AFC",
+    "away": "Crystal Palace FC",
+    "date": "2026-12-20",
+    "ph": 0.4197568320492139,
+    "pd": 0.27848858763771367,
+    "pa": 0.3017545803130724,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-15",
+    "model": {
+      "sha": "4a5fb3a",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.4101090337018589,
+      "pd": 0.2824900151106808,
+      "pa": 0.3074009511874603
+    }
+  },
+  "Arsenal FC|Manchester United FC": {
+    "home": "Arsenal FC",
+    "away": "Manchester United FC",
+    "date": "2026-12-20",
+    "ph": 0.6861438058670096,
+    "pd": 0.19043812828822768,
+    "pa": 0.12341806584476257,
+    "predicted_winner": "H",
+    "predicted_score": "2-0",
+    "snapped_at": "2026-12-15",
+    "model": {
+      "sha": "4a5fb3a",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.7013870054481004,
+      "pd": 0.176632645778317,
+      "pa": 0.12198034877358263
+    }
   }
 }
