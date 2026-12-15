@@ -2373,5 +2373,89 @@
       "pd": 0.21160154569884357,
       "pa": 0.21212065405995703
     }
+  },
+  "FC Schalke 04|Borussia M\u00f6nchengladbach": {
+    "home": "FC Schalke 04",
+    "away": "Borussia M\u00f6nchengladbach",
+    "date": "2026-12-20",
+    "ph": 0.3111583973566201,
+    "pd": 0.2785194388940054,
+    "pa": 0.4103221637493746,
+    "predicted_winner": "A",
+    "predicted_score": "0-1",
+    "snapped_at": "2026-12-15",
+    "model": {
+      "sha": "4a5fb3a",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.4398235372143444,
+      "pd": 0.2506515514983319,
+      "pa": 0.3095249112873235
+    }
+  },
+  "SC Freiburg|VfB Stuttgart": {
+    "home": "SC Freiburg",
+    "away": "VfB Stuttgart",
+    "date": "2026-12-20",
+    "ph": 0.42629911692509914,
+    "pd": 0.22778389432874474,
+    "pa": 0.34591698874615606,
+    "predicted_winner": "H",
+    "predicted_score": "2-1",
+    "snapped_at": "2026-12-15",
+    "model": {
+      "sha": "4a5fb3a",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.4729535877378001,
+      "pd": 0.2469079352293546,
+      "pa": 0.2801384770328454
+    }
+  },
+  "1. FC Union Berlin|TSG 1899 Hoffenheim": {
+    "home": "1. FC Union Berlin",
+    "away": "TSG 1899 Hoffenheim",
+    "date": "2026-12-20",
+    "ph": 0.33310462594185125,
+    "pd": 0.24074463166339832,
+    "pa": 0.4261507423947507,
+    "predicted_winner": "A",
+    "predicted_score": "1-2",
+    "snapped_at": "2026-12-15",
+    "model": {
+      "sha": "4a5fb3a",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.2462815530564332,
+      "pd": 0.2243264276052369,
+      "pa": 0.52939201933833
+    }
   }
 }
