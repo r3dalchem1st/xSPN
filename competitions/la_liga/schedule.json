@@ -1351,10 +1351,10 @@
   },
   "RCD Espanyol de Barcelona|RC Celta de Vigo": {
     "date": "2026-12-14",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "RCD Espanyol de Barcelona": null,
-      "RC Celta de Vigo": null
+      "RCD Espanyol de Barcelona": 1,
+      "RC Celta de Vigo": 1
     },
     "round": "Matchday 16"
   },
