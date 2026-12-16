@@ -3118,5 +3118,33 @@
       "pd": 0.15678278590182634,
       "pa": 0.7375983881311954
     }
+  },
+  "Athletic Club|Real Betis Balompi\u00e9": {
+    "home": "Athletic Club",
+    "away": "Real Betis Balompi\u00e9",
+    "date": "2026-12-21",
+    "ph": 0.4272697786882144,
+    "pd": 0.252737176643841,
+    "pa": 0.3199930446679446,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-16",
+    "model": {
+      "sha": "a940a9e",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.46995772688190113,
+      "pd": 0.25689557219005466,
+      "pa": 0.2731467009280443
+    }
   }
 }
