@@ -1279,10 +1279,10 @@
   },
   "Hull City AFC|Tottenham Hotspur FC": {
     "date": "2026-12-14",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Hull City AFC": null,
-      "Tottenham Hotspur FC": null
+      "Hull City AFC": 2,
+      "Tottenham Hotspur FC": 0
     },
     "round": "Matchday 15"
   },
