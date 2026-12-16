@@ -269,12 +269,62 @@
       "log_loss": 0.1625734048649047,
       "total_goal_error": 2,
       "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Zamora CF",
+      "away": "Real Betis Balompi\u00e9",
+      "date": "2026-12-15",
+      "correct_winner": true,
+      "brier": 0.33170966123977313,
+      "log_loss": 0.630294247512231,
+      "total_goal_error": 2,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "CE Europa",
+      "away": "M\u00e1laga CF",
+      "date": "2026-12-15",
+      "correct_winner": true,
+      "brier": 0.286509190006885,
+      "log_loss": 0.5731014357883174,
+      "total_goal_error": 2,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Antequera CF",
+      "away": "Villarreal CF",
+      "date": "2026-12-15",
+      "correct_winner": false,
+      "brier": 0.8263886797447598,
+      "log_loss": 1.3514594458308895,
+      "total_goal_error": 2,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Real Zaragoza",
+      "away": "FC Barcelona",
+      "date": "2026-12-15",
+      "correct_winner": true,
+      "brier": 0.01615636319990278,
+      "log_loss": 0.10753744122211505,
+      "total_goal_error": 0,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "FC Cartagena",
+      "away": "Sevilla FC",
+      "date": "2026-12-15",
+      "correct_winner": false,
+      "brier": 1.0610340189054785,
+      "log_loss": 1.5800731024254073,
+      "total_goal_error": 1,
+      "xg_regime": "pre_xg"
     }
   ],
   "summary": {
-    "n_scored": 27,
-    "accuracy": 0.48148148148148145,
-    "avg_brier": 0.5910451413664469,
-    "avg_log_loss": 0.9940529017830435
+    "n_scored": 32,
+    "accuracy": 0.5,
+    "avg_brier": 0.5775005228122145,
+    "avg_log_loss": 0.9713091881537854
   }
 }
