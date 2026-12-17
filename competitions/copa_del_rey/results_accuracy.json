@@ -319,12 +319,82 @@
       "log_loss": 1.5800731024254073,
       "total_goal_error": 1,
       "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Girona FC",
+      "away": "Deportivo Alav\u00e9s",
+      "date": "2026-12-16",
+      "correct_winner": false,
+      "brier": 0.6530575377767269,
+      "log_loss": 1.0719176142564477,
+      "total_goal_error": 4,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "CD Castell\u00f3n",
+      "away": "Albacete",
+      "date": "2026-12-16",
+      "correct_winner": true,
+      "brier": 0.3807345115861102,
+      "log_loss": 0.6987334070202333,
+      "total_goal_error": 1,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Reus FC Reddis",
+      "away": "Real Sociedad de F\u00fatbol",
+      "date": "2026-12-16",
+      "correct_winner": true,
+      "brier": 0.33063369803752285,
+      "log_loss": 0.6339099228326958,
+      "total_goal_error": 0,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Rayo Majadahonda",
+      "away": "CA Osasuna",
+      "date": "2026-12-16",
+      "correct_winner": false,
+      "brier": 1.0296426990708132,
+      "log_loss": 1.649015864393426,
+      "total_goal_error": 2,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "CD Mirand\u00e9s",
+      "away": "RC Deportivo La Coru\u00f1a",
+      "date": "2026-12-16",
+      "correct_winner": true,
+      "brier": 0.5956974205274131,
+      "log_loss": 0.9870464097773771,
+      "total_goal_error": 2,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "UE Sant Andreu",
+      "away": "Valencia CF",
+      "date": "2026-12-16",
+      "correct_winner": false,
+      "brier": 0.6536303076516446,
+      "log_loss": 1.0559988397234896,
+      "total_goal_error": 2,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Arosa SC",
+      "away": "Club Atl\u00e9tico de Madrid",
+      "date": "2026-12-16",
+      "correct_winner": true,
+      "brier": 0.5719270289545557,
+      "log_loss": 0.9592208723062009,
+      "total_goal_error": 4,
+      "xg_regime": "pre_xg"
     }
   ],
   "summary": {
-    "n_scored": 32,
-    "accuracy": 0.5,
-    "avg_brier": 0.5775005228122145,
-    "avg_log_loss": 0.9713091881537854
+    "n_scored": 39,
+    "accuracy": 0.5128205128205128,
+    "avg_brier": 0.5819317931691192,
+    "avg_log_loss": 0.9778906910572053
   }
 }

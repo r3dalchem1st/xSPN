@@ -1233,7 +1233,10 @@
     "date": "2026-12-16",
     "home": "Girona FC",
     "away": "Deportivo Alav\u00e9s",
-    "score": null,
+    "score": [
+      0,
+      3
+    ],
     "pen_score": null
   },
   {
@@ -1241,7 +1244,10 @@
     "date": "2026-12-16",
     "home": "CD Castell\u00f3n",
     "away": "Albacete",
-    "score": null,
+    "score": [
+      3,
+      1
+    ],
     "pen_score": null
   },
   {
@@ -1249,7 +1255,10 @@
     "date": "2026-12-16",
     "home": "Reus FC Reddis",
     "away": "Real Sociedad de F\u00fatbol",
-    "score": null,
+    "score": [
+      1,
+      2
+    ],
     "pen_score": null
   },
   {
@@ -1257,7 +1266,10 @@
     "date": "2026-12-16",
     "home": "Rayo Majadahonda",
     "away": "CA Osasuna",
-    "score": null,
+    "score": [
+      2,
+      1
+    ],
     "pen_score": null
   },
   {
@@ -1265,7 +1277,10 @@
     "date": "2026-12-16",
     "home": "CD Mirand\u00e9s",
     "away": "RC Deportivo La Coru\u00f1a",
-    "score": null,
+    "score": [
+      1,
+      2
+    ],
     "pen_score": null
   },
   {
@@ -1273,7 +1288,10 @@
     "date": "2026-12-16",
     "home": "UE Sant Andreu",
     "away": "Valencia CF",
-    "score": null,
+    "score": [
+      1,
+      2
+    ],
     "pen_score": null
   },
   {
@@ -1281,7 +1299,10 @@
     "date": "2026-12-16",
     "home": "Arosa SC",
     "away": "Club Atl\u00e9tico de Madrid",
-    "score": null,
+    "score": [
+      0,
+      5
+    ],
     "pen_score": null
   },
   {
