@@ -111,9 +111,9 @@
     "win": 0.0007,
     "final": 0.0029,
     "sf": 0.0152,
-    "qf": 0.1471,
+    "qf": 0.1472,
     "win_lo": 0.0,
-    "win_hi": 0.0016,
+    "win_hi": 0.0017,
     "win_delta": 0.0
   },
   "Paraguay": {
@@ -219,7 +219,7 @@
     "win": 0.0,
     "final": 0.0,
     "sf": 0.0,
-    "qf": 0.7808,
+    "qf": 0.7809,
     "win_lo": 0.0,
     "win_hi": 0.0,
     "win_delta": 0.0
@@ -252,12 +252,12 @@
     "win_delta": 0.0
   },
   "Spain": {
-    "win": 0.9263,
-    "final": 0.9757,
-    "sf": 0.9757,
+    "win": 0.9264,
+    "final": 0.9758,
+    "sf": 0.9758,
     "qf": 1.0,
-    "win_lo": 0.9086,
-    "win_hi": 0.944,
+    "win_lo": 0.9084,
+    "win_hi": 0.9443,
     "win_delta": 0.0001
   },
   "Cape Verde": {
@@ -288,13 +288,13 @@
     "win_delta": 0.0
   },
   "France": {
-    "win": 0.0081,
-    "final": 0.02,
+    "win": 0.008,
+    "final": 0.0199,
     "sf": 1.0,
     "qf": 1.0,
     "win_lo": 0.0039,
     "win_hi": 0.0113,
-    "win_delta": -0.0
+    "win_delta": -0.0001
   },
   "Senegal": {
     "win": 0.0015,
@@ -303,7 +303,7 @@
     "qf": 0.1747,
     "win_lo": 0.0,
     "win_hi": 0.0033,
-    "win_delta": -0.0
+    "win_delta": 0.0
   },
   "Norway": {
     "win": 0.0,
@@ -324,19 +324,19 @@
     "win_delta": 0.0
   },
   "Argentina": {
-    "win": 0.0123,
-    "final": 0.8389,
-    "sf": 0.8389,
+    "win": 0.0122,
+    "final": 0.839,
+    "sf": 0.839,
     "qf": 1.0,
-    "win_lo": 0.0063,
-    "win_hi": 0.0191,
-    "win_delta": -0.0
+    "win_lo": 0.0062,
+    "win_hi": 0.0192,
+    "win_delta": -0.0001
   },
   "Algeria": {
     "win": 0.0002,
     "final": 0.0014,
-    "sf": 0.0091,
-    "qf": 0.0721,
+    "sf": 0.009,
+    "qf": 0.0719,
     "win_lo": 0.0,
     "win_hi": 0.0008,
     "win_delta": 0.0
@@ -388,21 +388,21 @@
   },
   "Colombia": {
     "win": 0.0243,
-    "final": 0.0614,
+    "final": 0.0613,
     "sf": 0.1261,
-    "qf": 0.3041,
+    "qf": 0.3039,
     "win_lo": 0.0105,
-    "win_hi": 0.0367,
-    "win_delta": 0.0
+    "win_hi": 0.0369,
+    "win_delta": -0.0
   },
   "England": {
     "win": 0.0267,
     "final": 0.0922,
     "sf": 1.0,
     "qf": 1.0,
-    "win_lo": 0.0168,
-    "win_hi": 0.0358,
-    "win_delta": 0.0001
+    "win_lo": 0.0169,
+    "win_hi": 0.0359,
+    "win_delta": -0.0
   },
   "Croatia": {
     "win": 0.0,
