@@ -151,16 +151,6 @@
       "xg_regime": "pre_xg"
     },
     {
-      "home": "Rayo Majadahonda",
-      "away": "RCD Mallorca",
-      "date": "2026-12-02",
-      "correct_winner": false,
-      "brier": 1.101266287683583,
-      "log_loss": 1.5799139849200687,
-      "total_goal_error": 1,
-      "xg_regime": "pre_xg"
-    },
-    {
       "home": "Sestao River Club",
       "away": "Villarreal CF",
       "date": "2026-12-02",
@@ -351,16 +341,6 @@
       "xg_regime": "pre_xg"
     },
     {
-      "home": "Rayo Majadahonda",
-      "away": "CA Osasuna",
-      "date": "2026-12-16",
-      "correct_winner": false,
-      "brier": 1.0296426990708132,
-      "log_loss": 1.649015864393426,
-      "total_goal_error": 2,
-      "xg_regime": "pre_xg"
-    },
-    {
       "home": "CD Mirand\u00e9s",
       "away": "RC Deportivo La Coru\u00f1a",
       "date": "2026-12-16",
@@ -389,12 +369,52 @@
       "log_loss": 0.9592208723062009,
       "total_goal_error": 4,
       "xg_regime": "pre_xg"
+    },
+    {
+      "home": "FC Andorra",
+      "away": "CD Tenerife",
+      "date": "2026-12-17",
+      "correct_winner": false,
+      "brier": 0.7866138820918044,
+      "log_loss": 1.2712160301797117,
+      "total_goal_error": 1,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "C\u00e1diz CF",
+      "away": "Sporting Gij\u00f3n",
+      "date": "2026-12-17",
+      "correct_winner": false,
+      "brier": 0.780163230253559,
+      "log_loss": 1.255219692078203,
+      "total_goal_error": 5,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Real \u00c1vila",
+      "away": "Real Madrid CF",
+      "date": "2026-12-17",
+      "correct_winner": true,
+      "brier": 0.011028965422714965,
+      "log_loss": 0.08655670046792871,
+      "total_goal_error": 1,
+      "xg_regime": "pre_xg"
+    },
+    {
+      "home": "Granada CF",
+      "away": "Athletic Club",
+      "date": "2026-12-17",
+      "correct_winner": true,
+      "brier": 0.41069883056914963,
+      "log_loss": 0.7407797006637286,
+      "total_goal_error": 5,
+      "xg_regime": "pre_xg"
     }
   ],
   "summary": {
-    "n_scored": 39,
-    "accuracy": 0.5128205128205128,
-    "avg_brier": 0.5819317931691192,
-    "avg_log_loss": 0.9778906910572053
+    "n_scored": 41,
+    "accuracy": 0.5365853658536586,
+    "avg_brier": 0.5500716062238654,
+    "avg_log_loss": 0.9332336396416364
   }
 }

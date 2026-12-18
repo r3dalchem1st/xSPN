@@ -820,7 +820,7 @@
   ],
   [
     "2026-12-02",
-    "Rayo Majadahonda",
+    "CF Rayo Majadahonda",
     "RCD Mallorca",
     1,
     1,
@@ -1000,7 +1000,7 @@
   ],
   [
     "2026-12-16",
-    "Rayo Majadahonda",
+    "CF Rayo Majadahonda",
     "CA Osasuna",
     2,
     1,
@@ -1031,6 +1031,42 @@
     "Club Atl\u00e9tico de Madrid",
     0,
     5,
+    "Copa del Rey",
+    false
+  ],
+  [
+    "2026-12-17",
+    "FC Andorra",
+    "CD Tenerife",
+    1,
+    1,
+    "Copa del Rey",
+    false
+  ],
+  [
+    "2026-12-17",
+    "C\u00e1diz CF",
+    "Sporting Gij\u00f3n",
+    2,
+    4,
+    "Copa del Rey",
+    false
+  ],
+  [
+    "2026-12-17",
+    "Real \u00c1vila",
+    "Real Madrid CF",
+    1,
+    3,
+    "Copa del Rey",
+    false
+  ],
+  [
+    "2026-12-17",
+    "Granada CF",
+    "Athletic Club",
+    0,
+    6,
     "Copa del Rey",
     false
   ],
