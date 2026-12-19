@@ -1072,19 +1072,19 @@
   },
   "SV 07 Elversberg|Hamburger SV": {
     "date": "2026-12-19",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "SV 07 Elversberg": null,
-      "Hamburger SV": null
+      "SV 07 Elversberg": 1,
+      "Hamburger SV": 1
     },
     "round": "Matchday 14"
   },
   "Bayer 04 Leverkusen|Eintracht Frankfurt": {
     "date": "2026-12-19",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Bayer 04 Leverkusen": null,
-      "Eintracht Frankfurt": null
+      "Bayer 04 Leverkusen": 4,
+      "Eintracht Frankfurt": 1
     },
     "round": "Matchday 14"
   },
@@ -1099,19 +1099,19 @@
   },
   "RB Leipzig|Borussia Dortmund": {
     "date": "2026-12-19",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "RB Leipzig": null,
-      "Borussia Dortmund": null
+      "RB Leipzig": 2,
+      "Borussia Dortmund": 0
     },
     "round": "Matchday 14"
   },
   "1. FSV Mainz 05|1. FC K\u00f6ln": {
     "date": "2026-12-19",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "1. FSV Mainz 05": null,
-      "1. FC K\u00f6ln": null
+      "1. FSV Mainz 05": 2,
+      "1. FC K\u00f6ln": 2
     },
     "round": "Matchday 14"
   },
@@ -1126,10 +1126,10 @@
   },
   "FC Augsburg|SC Paderborn 07": {
     "date": "2026-12-19",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "FC Augsburg": null,
-      "SC Paderborn 07": null
+      "FC Augsburg": 3,
+      "SC Paderborn 07": 2
     },
     "round": "Matchday 14"
   },
