@@ -1468,28 +1468,28 @@
   },
   "Valencia CF|RCD Espanyol de Barcelona": {
     "date": "2026-12-19",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Valencia CF": null,
-      "RCD Espanyol de Barcelona": null
+      "Valencia CF": 0,
+      "RCD Espanyol de Barcelona": 2
     },
     "round": "Matchday 17"
   },
   "CA Osasuna|Villarreal CF": {
     "date": "2026-12-19",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "CA Osasuna": null,
-      "Villarreal CF": null
+      "CA Osasuna": 1,
+      "Villarreal CF": 3
     },
     "round": "Matchday 17"
   },
   "FC Barcelona|Real Sociedad de F\u00fatbol": {
     "date": "2026-12-19",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "FC Barcelona": null,
-      "Real Sociedad de F\u00fatbol": null
+      "FC Barcelona": 3,
+      "Real Sociedad de F\u00fatbol": 0
     },
     "round": "Matchday 17"
   },
@@ -1522,10 +1522,10 @@
   },
   "Sevilla FC|Real Racing Club de Santander": {
     "date": "2026-12-19",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Sevilla FC": null,
-      "Real Racing Club de Santander": null
+      "Sevilla FC": 4,
+      "Real Racing Club de Santander": 0
     },
     "round": "Matchday 17"
   },
