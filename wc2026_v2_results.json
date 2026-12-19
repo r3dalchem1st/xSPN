@@ -48,7 +48,7 @@
     "win": 0.0,
     "final": 0.0,
     "sf": 0.0,
-    "qf": 0.5213,
+    "qf": 0.5215,
     "win_lo": 0.0,
     "win_hi": 0.0,
     "win_delta": 0.0
@@ -111,7 +111,7 @@
     "win": 0.0007,
     "final": 0.0029,
     "sf": 0.0152,
-    "qf": 0.1472,
+    "qf": 0.147,
     "win_lo": 0.0,
     "win_hi": 0.0017,
     "win_delta": 0.0
@@ -252,13 +252,13 @@
     "win_delta": 0.0
   },
   "Spain": {
-    "win": 0.9264,
+    "win": 0.9263,
     "final": 0.9758,
     "sf": 0.9758,
     "qf": 1.0,
-    "win_lo": 0.9084,
-    "win_hi": 0.9443,
-    "win_delta": 0.0001
+    "win_lo": 0.9087,
+    "win_hi": 0.9442,
+    "win_delta": -0.0001
   },
   "Cape Verde": {
     "win": 0.0,
@@ -292,18 +292,18 @@
     "final": 0.0199,
     "sf": 1.0,
     "qf": 1.0,
-    "win_lo": 0.0039,
+    "win_lo": 0.004,
     "win_hi": 0.0113,
-    "win_delta": -0.0001
+    "win_delta": 0.0
   },
   "Senegal": {
     "win": 0.0015,
     "final": 0.0075,
-    "sf": 0.0349,
-    "qf": 0.1747,
+    "sf": 0.035,
+    "qf": 0.1746,
     "win_lo": 0.0,
-    "win_hi": 0.0033,
-    "win_delta": 0.0
+    "win_hi": 0.0034,
+    "win_delta": -0.0
   },
   "Norway": {
     "win": 0.0,
@@ -325,18 +325,18 @@
   },
   "Argentina": {
     "win": 0.0122,
-    "final": 0.839,
-    "sf": 0.839,
+    "final": 0.8391,
+    "sf": 0.8391,
     "qf": 1.0,
     "win_lo": 0.0062,
-    "win_hi": 0.0192,
-    "win_delta": -0.0001
+    "win_hi": 0.0183,
+    "win_delta": 0.0
   },
   "Algeria": {
     "win": 0.0002,
     "final": 0.0014,
     "sf": 0.009,
-    "qf": 0.0719,
+    "qf": 0.0721,
     "win_lo": 0.0,
     "win_hi": 0.0008,
     "win_delta": 0.0
@@ -389,18 +389,18 @@
   "Colombia": {
     "win": 0.0243,
     "final": 0.0613,
-    "sf": 0.1261,
+    "sf": 0.1259,
     "qf": 0.3039,
     "win_lo": 0.0105,
-    "win_hi": 0.0369,
+    "win_hi": 0.0364,
     "win_delta": -0.0
   },
   "England": {
     "win": 0.0267,
-    "final": 0.0922,
+    "final": 0.0921,
     "sf": 1.0,
     "qf": 1.0,
-    "win_lo": 0.0169,
+    "win_lo": 0.0168,
     "win_hi": 0.0359,
     "win_delta": -0.0
   },
