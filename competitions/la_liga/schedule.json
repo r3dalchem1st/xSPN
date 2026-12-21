@@ -1450,19 +1450,19 @@
   },
   "Getafe CF|Levante UD": {
     "date": "2026-12-20",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Getafe CF": null,
-      "Levante UD": null
+      "Getafe CF": 1,
+      "Levante UD": 0
     },
     "round": "Matchday 17"
   },
   "Deportivo Alav\u00e9s|Elche CF": {
     "date": "2026-12-20",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Deportivo Alav\u00e9s": null,
-      "Elche CF": null
+      "Deportivo Alav\u00e9s": 2,
+      "Elche CF": 0
     },
     "round": "Matchday 17"
   },
@@ -1495,28 +1495,28 @@
   },
   "RC Celta de Vigo|Club Atl\u00e9tico de Madrid": {
     "date": "2026-12-20",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "RC Celta de Vigo": null,
-      "Club Atl\u00e9tico de Madrid": null
+      "RC Celta de Vigo": 0,
+      "Club Atl\u00e9tico de Madrid": 2
     },
     "round": "Matchday 17"
   },
   "Rayo Vallecano de Madrid|M\u00e1laga CF": {
     "date": "2026-12-20",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Rayo Vallecano de Madrid": null,
-      "M\u00e1laga CF": null
+      "Rayo Vallecano de Madrid": 3,
+      "M\u00e1laga CF": 2
     },
     "round": "Matchday 17"
   },
   "RC Deportivo La Coru\u00f1a|Real Madrid CF": {
     "date": "2026-12-20",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "RC Deportivo La Coru\u00f1a": null,
-      "Real Madrid CF": null
+      "RC Deportivo La Coru\u00f1a": 0,
+      "Real Madrid CF": 3
     },
     "round": "Matchday 17"
   },
