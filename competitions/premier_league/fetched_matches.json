@@ -1359,6 +1359,24 @@
     false
   ],
   [
+    "2026-12-20",
+    "Brighton & Hove Albion FC",
+    "Ipswich Town FC",
+    4,
+    0,
+    "Premier League",
+    false
+  ],
+  [
+    "2026-12-20",
+    "Nottingham Forest FC",
+    "Everton FC",
+    2,
+    1,
+    "Premier League",
+    false
+  ],
+  [
     "2026-12-19",
     "Brentford FC",
     "Newcastle United FC",
@@ -1377,11 +1395,29 @@
     false
   ],
   [
+    "2026-12-20",
+    "Sunderland AFC",
+    "Crystal Palace FC",
+    2,
+    2,
+    "Premier League",
+    false
+  ],
+  [
     "2026-12-19",
     "AFC Bournemouth",
     "Coventry City FC",
     1,
     1,
+    "Premier League",
+    false
+  ],
+  [
+    "2026-12-20",
+    "Arsenal FC",
+    "Manchester United FC",
+    3,
+    2,
     "Premier League",
     false
   ],
