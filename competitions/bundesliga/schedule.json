@@ -1054,10 +1054,10 @@
   },
   "FC Schalke 04|Borussia M\u00f6nchengladbach": {
     "date": "2026-12-20",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "FC Schalke 04": null,
-      "Borussia M\u00f6nchengladbach": null
+      "FC Schalke 04": 2,
+      "Borussia M\u00f6nchengladbach": 1
     },
     "round": "Matchday 14"
   },
@@ -1090,10 +1090,10 @@
   },
   "SC Freiburg|VfB Stuttgart": {
     "date": "2026-12-20",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "SC Freiburg": null,
-      "VfB Stuttgart": null
+      "SC Freiburg": 2,
+      "VfB Stuttgart": 1
     },
     "round": "Matchday 14"
   },
@@ -1117,10 +1117,10 @@
   },
   "1. FC Union Berlin|TSG 1899 Hoffenheim": {
     "date": "2026-12-20",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "1. FC Union Berlin": null,
-      "TSG 1899 Hoffenheim": null
+      "1. FC Union Berlin": 1,
+      "TSG 1899 Hoffenheim": 5
     },
     "round": "Matchday 14"
   },

@@ -1053,6 +1053,15 @@
     false
   ],
   [
+    "2026-12-20",
+    "FC Schalke 04",
+    "Borussia M\u00f6nchengladbach",
+    2,
+    1,
+    "Bundesliga",
+    false
+  ],
+  [
     "2026-12-18",
     "FC Bayern M\u00fcnchen",
     "SV Werder Bremen",
@@ -1080,6 +1089,15 @@
     false
   ],
   [
+    "2026-12-20",
+    "SC Freiburg",
+    "VfB Stuttgart",
+    2,
+    1,
+    "Bundesliga",
+    false
+  ],
+  [
     "2026-12-19",
     "RB Leipzig",
     "Borussia Dortmund",
@@ -1094,6 +1112,15 @@
     "1. FC K\u00f6ln",
     2,
     2,
+    "Bundesliga",
+    false
+  ],
+  [
+    "2026-12-20",
+    "1. FC Union Berlin",
+    "TSG 1899 Hoffenheim",
+    1,
+    5,
     "Bundesliga",
     false
   ],
