@@ -1354,7 +1354,7 @@
   },
   {
     "round": "Round of 16",
-    "date": "2027-01-07",
+    "date": "2027-01-05",
     "home": "CF Rayo Majadahonda",
     "away": "Club Atl\u00e9tico de Madrid",
     "score": null,
@@ -1362,15 +1362,7 @@
   },
   {
     "round": "Round of 16",
-    "date": "2027-01-07",
-    "home": "CE Europa",
-    "away": "Real Madrid CF",
-    "score": null,
-    "pen_score": null
-  },
-  {
-    "round": "Round of 16",
-    "date": "2027-01-07",
+    "date": "2027-01-06",
     "home": "Antequera CF",
     "away": "Real Sociedad de F\u00fatbol",
     "score": null,
@@ -1378,17 +1370,17 @@
   },
   {
     "round": "Round of 16",
-    "date": "2027-01-07",
-    "home": "Sporting Gij\u00f3n",
-    "away": "FC Barcelona",
+    "date": "2027-01-06",
+    "home": "Athletic Club",
+    "away": "RC Deportivo La Coru\u00f1a",
     "score": null,
     "pen_score": null
   },
   {
     "round": "Round of 16",
-    "date": "2027-01-07",
-    "home": "CD Tenerife",
-    "away": "Sevilla FC",
+    "date": "2027-01-06",
+    "home": "CE Europa",
+    "away": "Real Madrid CF",
     "score": null,
     "pen_score": null
   },
@@ -1403,16 +1395,24 @@
   {
     "round": "Round of 16",
     "date": "2027-01-07",
-    "home": "Valencia CF",
-    "away": "Deportivo Alav\u00e9s",
+    "home": "CD Tenerife",
+    "away": "Sevilla FC",
     "score": null,
     "pen_score": null
   },
   {
     "round": "Round of 16",
     "date": "2027-01-07",
-    "home": "Athletic Club",
-    "away": "RC Deportivo La Coru\u00f1a",
+    "home": "Sporting Gij\u00f3n",
+    "away": "FC Barcelona",
+    "score": null,
+    "pen_score": null
+  },
+  {
+    "round": "Round of 16",
+    "date": "2027-01-07",
+    "home": "Valencia CF",
+    "away": "Deportivo Alav\u00e9s",
     "score": null,
     "pen_score": null
   }
