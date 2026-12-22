@@ -3316,5 +3316,89 @@
       "pd": 0.23489954336979166,
       "pa": 0.5184379970039544
     }
+  },
+  "Coventry City FC|Chelsea FC": {
+    "home": "Coventry City FC",
+    "away": "Chelsea FC",
+    "date": "2026-12-27",
+    "ph": 0.202923490752197,
+    "pd": 0.19105977391337728,
+    "pa": 0.6060167353344259,
+    "predicted_winner": "A",
+    "predicted_score": "0-1",
+    "snapped_at": "2026-12-22",
+    "model": {
+      "sha": "5d06a94",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.2017753382570281,
+      "pd": 0.21950909652425826,
+      "pa": 0.5787155652187137
+    }
+  },
+  "Manchester United FC|Nottingham Forest FC": {
+    "home": "Manchester United FC",
+    "away": "Nottingham Forest FC",
+    "date": "2026-12-27",
+    "ph": 0.4136778062017222,
+    "pd": 0.25110939061851084,
+    "pa": 0.33521280317976704,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-22",
+    "model": {
+      "sha": "5d06a94",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.44831882187725364,
+      "pd": 0.25686403765134547,
+      "pa": 0.2948171404714009
+    }
+  },
+  "Crystal Palace FC|Arsenal FC": {
+    "home": "Crystal Palace FC",
+    "away": "Arsenal FC",
+    "date": "2026-12-27",
+    "ph": 0.14556925021639874,
+    "pd": 0.21286496112443706,
+    "pa": 0.6415657886591645,
+    "predicted_winner": "A",
+    "predicted_score": "0-2",
+    "snapped_at": "2026-12-22",
+    "model": {
+      "sha": "5d06a94",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.14127473694559112,
+      "pd": 0.20071342515070872,
+      "pa": 0.6580118379037
+    }
   }
 }

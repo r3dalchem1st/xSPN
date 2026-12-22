@@ -1432,10 +1432,10 @@
   },
   "Chelsea FC|Aston Villa FC": {
     "date": "2026-12-21",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Chelsea FC": null,
-      "Aston Villa FC": null
+      "Chelsea FC": 0,
+      "Aston Villa FC": 2
     },
     "round": "Matchday 16"
   },
