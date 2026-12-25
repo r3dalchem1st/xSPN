@@ -49,10 +49,10 @@
     "round_2": 1.0,
     "round_3": 1.0,
     "round_of_16": 1.0,
-    "quarterfinal": 0.5799,
-    "semifinal": 0.2908,
-    "final": 0.1291,
-    "champion": 0.0538
+    "quarterfinal": 0.5253,
+    "semifinal": 0.225,
+    "final": 0.076,
+    "champion": 0.0263
   },
   "Arosa SC": {
     "preliminary": 0.0,
@@ -71,10 +71,10 @@
     "round_2": 1.0,
     "round_3": 1.0,
     "round_of_16": 1.0,
-    "quarterfinal": 0.7128,
-    "semifinal": 0.343,
-    "final": 0.1319,
-    "champion": 0.0459
+    "quarterfinal": 0.8053,
+    "semifinal": 0.4621,
+    "final": 0.2512,
+    "champion": 0.1195
   },
   "Atl\u00e9tico Calatayud": {
     "preliminary": 1.0,
@@ -225,10 +225,10 @@
     "round_2": 1.0,
     "round_3": 1.0,
     "round_of_16": 1.0,
-    "quarterfinal": 0.3521,
-    "semifinal": 0.105,
-    "final": 0.0201,
-    "champion": 0.0035
+    "quarterfinal": 0.367,
+    "semifinal": 0.0863,
+    "final": 0.01,
+    "champion": 0.0013
   },
   "CD Ceuta 6 de Junio": {
     "preliminary": 1.0,
@@ -445,10 +445,10 @@
     "round_2": 1.0,
     "round_3": 1.0,
     "round_of_16": 1.0,
-    "quarterfinal": 0.3676,
-    "semifinal": 0.0827,
-    "final": 0.0073,
-    "champion": 0.001
+    "quarterfinal": 0.2507,
+    "semifinal": 0.0482,
+    "final": 0.0039,
+    "champion": 0.0005
   },
   "CD Tudelano": {
     "preliminary": 0.0,
@@ -489,10 +489,10 @@
     "round_2": 1.0,
     "round_3": 1.0,
     "round_of_16": 1.0,
-    "quarterfinal": 0.1726,
-    "semifinal": 0.0554,
-    "final": 0.0106,
-    "champion": 0.0017
+    "quarterfinal": 0.2717,
+    "semifinal": 0.084,
+    "final": 0.0141,
+    "champion": 0.0022
   },
   "CE Manacor": {
     "preliminary": 0.0,
@@ -555,10 +555,10 @@
     "round_2": 1.0,
     "round_3": 1.0,
     "round_of_16": 1.0,
-    "quarterfinal": 0.1756,
-    "semifinal": 0.0502,
-    "final": 0.0107,
-    "champion": 0.0029
+    "quarterfinal": 0.1108,
+    "semifinal": 0.0293,
+    "final": 0.0044,
+    "champion": 0.0008
   },
   "CF Sant Rafel": {
     "preliminary": 1.0,
@@ -632,10 +632,10 @@
     "round_2": 0.0,
     "round_3": 1.0,
     "round_of_16": 1.0,
-    "quarterfinal": 0.8244,
-    "semifinal": 0.5331,
-    "final": 0.3456,
-    "champion": 0.1807
+    "quarterfinal": 0.8892,
+    "semifinal": 0.6175,
+    "final": 0.4287,
+    "champion": 0.2523
   },
   "Club Portugalete": {
     "preliminary": 0.0,
@@ -698,10 +698,10 @@
     "round_2": 1.0,
     "round_3": 1.0,
     "round_of_16": 1.0,
-    "quarterfinal": 0.4635,
-    "semifinal": 0.2079,
-    "final": 0.0689,
-    "champion": 0.0214
+    "quarterfinal": 0.6351,
+    "semifinal": 0.3532,
+    "final": 0.1773,
+    "champion": 0.0773
   },
   "EMF Atl\u00e9tico Uni\u00f3n G\u00fc\u00edmar": {
     "preliminary": 1.0,
@@ -742,10 +742,10 @@
     "round_2": 0.0,
     "round_3": 1.0,
     "round_of_16": 1.0,
-    "quarterfinal": 0.8844,
-    "semifinal": 0.6781,
-    "final": 0.5544,
-    "champion": 0.3915
+    "quarterfinal": 0.9177,
+    "semifinal": 0.6882,
+    "final": 0.5307,
+    "champion": 0.3447
   },
   "FC Cartagena": {
     "preliminary": 0.0,
@@ -874,10 +874,10 @@
     "round_2": 1.0,
     "round_3": 1.0,
     "round_of_16": 1.0,
-    "quarterfinal": 0.2872,
-    "semifinal": 0.1054,
-    "final": 0.0253,
-    "champion": 0.0057
+    "quarterfinal": 0.1947,
+    "semifinal": 0.0572,
+    "final": 0.0125,
+    "champion": 0.002
   },
   "RCD Espanyol de Barcelona": {
     "preliminary": 0.0,
@@ -929,10 +929,10 @@
     "round_2": 1.0,
     "round_3": 1.0,
     "round_of_16": 1.0,
-    "quarterfinal": 0.6479,
-    "semifinal": 0.3202,
-    "final": 0.1351,
-    "champion": 0.0508
+    "quarterfinal": 0.633,
+    "semifinal": 0.2624,
+    "final": 0.0823,
+    "champion": 0.0269
   },
   "Real Ja\u00e9n": {
     "preliminary": 0.0,
@@ -951,10 +951,10 @@
     "round_2": 0.0,
     "round_3": 1.0,
     "round_of_16": 1.0,
-    "quarterfinal": 0.8274,
-    "semifinal": 0.5458,
-    "final": 0.3498,
-    "champion": 0.183
+    "quarterfinal": 0.7283,
+    "semifinal": 0.3776,
+    "final": 0.1665,
+    "champion": 0.0673
   },
   "Real Oviedo": {
     "preliminary": 0.0,
@@ -984,9 +984,9 @@
     "round_2": 0.0,
     "round_3": 1.0,
     "round_of_16": 1.0,
-    "quarterfinal": 0.4201,
-    "semifinal": 0.1894,
-    "final": 0.0687,
+    "quarterfinal": 0.4747,
+    "semifinal": 0.2054,
+    "final": 0.064,
     "champion": 0.0202
   },
   "Real Uni\u00f3n": {
@@ -1160,10 +1160,10 @@
     "round_2": 1.0,
     "round_3": 1.0,
     "round_of_16": 1.0,
-    "quarterfinal": 0.6324,
-    "semifinal": 0.2423,
-    "final": 0.0747,
-    "champion": 0.021
+    "quarterfinal": 0.7493,
+    "semifinal": 0.3493,
+    "final": 0.1392,
+    "champion": 0.0488
   },
   "Sporting Gij\u00f3n": {
     "preliminary": 0.0,
@@ -1171,10 +1171,10 @@
     "round_2": 1.0,
     "round_3": 1.0,
     "round_of_16": 1.0,
-    "quarterfinal": 0.1156,
-    "semifinal": 0.0359,
-    "final": 0.0071,
-    "champion": 0.0013
+    "quarterfinal": 0.0823,
+    "semifinal": 0.0229,
+    "final": 0.0046,
+    "champion": 0.0009
   },
   "Sporting de Alc\u00e1zar CF": {
     "preliminary": 1.0,
@@ -1358,10 +1358,10 @@
     "round_2": 1.0,
     "round_3": 1.0,
     "round_of_16": 1.0,
-    "quarterfinal": 0.5365,
-    "semifinal": 0.2148,
-    "final": 0.0607,
-    "champion": 0.0156
+    "quarterfinal": 0.3649,
+    "semifinal": 0.1314,
+    "final": 0.0346,
+    "champion": 0.009
   },
   "Villarreal CF": {
     "preliminary": 0.0,
