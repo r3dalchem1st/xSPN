@@ -1504,28 +1504,28 @@
   },
   "Coventry City FC|Chelsea FC": {
     "date": "2026-12-27",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Coventry City FC": null,
-      "Chelsea FC": null
+      "Coventry City FC": 1,
+      "Chelsea FC": 3
     },
     "round": "Matchday 17"
   },
   "Manchester United FC|Nottingham Forest FC": {
     "date": "2026-12-27",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Manchester United FC": null,
-      "Nottingham Forest FC": null
+      "Manchester United FC": 2,
+      "Nottingham Forest FC": 0
     },
     "round": "Matchday 17"
   },
   "Crystal Palace FC|Arsenal FC": {
     "date": "2026-12-27",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Crystal Palace FC": null,
-      "Arsenal FC": null
+      "Crystal Palace FC": 1,
+      "Arsenal FC": 1
     },
     "round": "Matchday 17"
   },
