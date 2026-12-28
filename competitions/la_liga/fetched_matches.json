@@ -4966,5 +4966,3425 @@
     1,
     "La Liga",
     false
+  ],
+  [
+    "2024-08-15",
+    "Athletic Club",
+    "Getafe CF",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-15",
+    "Real Betis Balompi\u00e9",
+    "Girona FC",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-16",
+    "RC Celta de Vigo",
+    "Deportivo Alav\u00e9s",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-16",
+    "UD Las Palmas",
+    "Sevilla FC",
+    2,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-17",
+    "CA Osasuna",
+    "CD Legan\u00e9s",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-17",
+    "Valencia CF",
+    "FC Barcelona",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-18",
+    "Real Sociedad de F\u00fatbol",
+    "Rayo Vallecano de Madrid",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-18",
+    "RCD Mallorca",
+    "Real Madrid CF",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-19",
+    "Real Valladolid CF",
+    "RCD Espanyol de Barcelona",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-19",
+    "Villarreal CF",
+    "Club Atl\u00e9tico de Madrid",
+    2,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-23",
+    "RC Celta de Vigo",
+    "Valencia CF",
+    3,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-23",
+    "Sevilla FC",
+    "Villarreal CF",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-24",
+    "CA Osasuna",
+    "RCD Mallorca",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-24",
+    "FC Barcelona",
+    "Athletic Club",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-24",
+    "Getafe CF",
+    "Rayo Vallecano de Madrid",
+    0,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-24",
+    "RCD Espanyol de Barcelona",
+    "Real Sociedad de F\u00fatbol",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-25",
+    "Real Madrid CF",
+    "Real Valladolid CF",
+    3,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-25",
+    "CD Legan\u00e9s",
+    "UD Las Palmas",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-25",
+    "Deportivo Alav\u00e9s",
+    "Real Betis Balompi\u00e9",
+    0,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-25",
+    "Club Atl\u00e9tico de Madrid",
+    "Girona FC",
+    3,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-26",
+    "Villarreal CF",
+    "RC Celta de Vigo",
+    4,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-27",
+    "RCD Mallorca",
+    "Sevilla FC",
+    0,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-27",
+    "Rayo Vallecano de Madrid",
+    "FC Barcelona",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-28",
+    "Athletic Club",
+    "Valencia CF",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-28",
+    "Real Valladolid CF",
+    "CD Legan\u00e9s",
+    0,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-28",
+    "Real Sociedad de F\u00fatbol",
+    "Deportivo Alav\u00e9s",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-28",
+    "Club Atl\u00e9tico de Madrid",
+    "RCD Espanyol de Barcelona",
+    0,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-29",
+    "Girona FC",
+    "CA Osasuna",
+    4,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-29",
+    "UD Las Palmas",
+    "Real Madrid CF",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-31",
+    "FC Barcelona",
+    "Real Valladolid CF",
+    7,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-31",
+    "Athletic Club",
+    "Club Atl\u00e9tico de Madrid",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-31",
+    "RCD Espanyol de Barcelona",
+    "Rayo Vallecano de Madrid",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-31",
+    "CD Legan\u00e9s",
+    "RCD Mallorca",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-08-31",
+    "Valencia CF",
+    "Villarreal CF",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-01",
+    "CA Osasuna",
+    "RC Celta de Vigo",
+    3,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-01",
+    "Deportivo Alav\u00e9s",
+    "UD Las Palmas",
+    2,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-01",
+    "Sevilla FC",
+    "Girona FC",
+    0,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-01",
+    "Getafe CF",
+    "Real Sociedad de F\u00fatbol",
+    0,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-01",
+    "Real Madrid CF",
+    "Real Betis Balompi\u00e9",
+    2,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-13",
+    "Real Betis Balompi\u00e9",
+    "CD Legan\u00e9s",
+    2,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-14",
+    "RCD Mallorca",
+    "Villarreal CF",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-14",
+    "RCD Espanyol de Barcelona",
+    "Deportivo Alav\u00e9s",
+    3,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-14",
+    "Sevilla FC",
+    "Getafe CF",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-14",
+    "Real Sociedad de F\u00fatbol",
+    "Real Madrid CF",
+    0,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-15",
+    "RC Celta de Vigo",
+    "Real Valladolid CF",
+    3,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-15",
+    "Girona FC",
+    "FC Barcelona",
+    1,
+    4,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-15",
+    "UD Las Palmas",
+    "Athletic Club",
+    2,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-15",
+    "Club Atl\u00e9tico de Madrid",
+    "Valencia CF",
+    3,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-16",
+    "Rayo Vallecano de Madrid",
+    "CA Osasuna",
+    3,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-17",
+    "RCD Mallorca",
+    "Real Sociedad de F\u00fatbol",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-18",
+    "Real Betis Balompi\u00e9",
+    "Getafe CF",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-19",
+    "CD Legan\u00e9s",
+    "Athletic Club",
+    0,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-20",
+    "Deportivo Alav\u00e9s",
+    "Sevilla FC",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-21",
+    "Real Valladolid CF",
+    "Real Sociedad de F\u00fatbol",
+    0,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-21",
+    "CA Osasuna",
+    "UD Las Palmas",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-21",
+    "Valencia CF",
+    "Girona FC",
+    2,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-21",
+    "Real Madrid CF",
+    "RCD Espanyol de Barcelona",
+    4,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-22",
+    "Getafe CF",
+    "CD Legan\u00e9s",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-22",
+    "Athletic Club",
+    "RC Celta de Vigo",
+    3,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-22",
+    "Villarreal CF",
+    "FC Barcelona",
+    1,
+    5,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-22",
+    "Rayo Vallecano de Madrid",
+    "Club Atl\u00e9tico de Madrid",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-23",
+    "Real Betis Balompi\u00e9",
+    "RCD Mallorca",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-24",
+    "Sevilla FC",
+    "Real Valladolid CF",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-24",
+    "Valencia CF",
+    "CA Osasuna",
+    0,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-24",
+    "Real Madrid CF",
+    "Deportivo Alav\u00e9s",
+    3,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-25",
+    "Girona FC",
+    "Rayo Vallecano de Madrid",
+    0,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-25",
+    "FC Barcelona",
+    "Getafe CF",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-26",
+    "UD Las Palmas",
+    "Real Betis Balompi\u00e9",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-26",
+    "RCD Espanyol de Barcelona",
+    "Villarreal CF",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-26",
+    "RC Celta de Vigo",
+    "Club Atl\u00e9tico de Madrid",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-27",
+    "Real Valladolid CF",
+    "RCD Mallorca",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-28",
+    "Getafe CF",
+    "Deportivo Alav\u00e9s",
+    2,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-28",
+    "Rayo Vallecano de Madrid",
+    "CD Legan\u00e9s",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-28",
+    "Real Sociedad de F\u00fatbol",
+    "Valencia CF",
+    3,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-28",
+    "CA Osasuna",
+    "FC Barcelona",
+    4,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-29",
+    "RC Celta de Vigo",
+    "Girona FC",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-29",
+    "Athletic Club",
+    "Sevilla FC",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-29",
+    "Real Betis Balompi\u00e9",
+    "RCD Espanyol de Barcelona",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-29",
+    "Club Atl\u00e9tico de Madrid",
+    "Real Madrid CF",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-09-30",
+    "Villarreal CF",
+    "UD Las Palmas",
+    3,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-04",
+    "CD Legan\u00e9s",
+    "Valencia CF",
+    0,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-05",
+    "RCD Espanyol de Barcelona",
+    "RCD Mallorca",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-05",
+    "Getafe CF",
+    "CA Osasuna",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-05",
+    "Real Valladolid CF",
+    "Rayo Vallecano de Madrid",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-05",
+    "UD Las Palmas",
+    "RC Celta de Vigo",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-05",
+    "Real Madrid CF",
+    "Villarreal CF",
+    2,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-06",
+    "Girona FC",
+    "Athletic Club",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-06",
+    "Deportivo Alav\u00e9s",
+    "FC Barcelona",
+    0,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-06",
+    "Sevilla FC",
+    "Real Betis Balompi\u00e9",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-06",
+    "Real Sociedad de F\u00fatbol",
+    "Club Atl\u00e9tico de Madrid",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-18",
+    "Deportivo Alav\u00e9s",
+    "Real Valladolid CF",
+    2,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-19",
+    "Athletic Club",
+    "RCD Espanyol de Barcelona",
+    4,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-19",
+    "CA Osasuna",
+    "Real Betis Balompi\u00e9",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-19",
+    "Girona FC",
+    "Real Sociedad de F\u00fatbol",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-19",
+    "RC Celta de Vigo",
+    "Real Madrid CF",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-20",
+    "RCD Mallorca",
+    "Rayo Vallecano de Madrid",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-20",
+    "Club Atl\u00e9tico de Madrid",
+    "CD Legan\u00e9s",
+    3,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-20",
+    "Villarreal CF",
+    "Getafe CF",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-20",
+    "FC Barcelona",
+    "Sevilla FC",
+    5,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-21",
+    "Valencia CF",
+    "UD Las Palmas",
+    2,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-25",
+    "RCD Espanyol de Barcelona",
+    "Sevilla FC",
+    0,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-26",
+    "Real Valladolid CF",
+    "Villarreal CF",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-26",
+    "Rayo Vallecano de Madrid",
+    "Deportivo Alav\u00e9s",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-26",
+    "UD Las Palmas",
+    "Girona FC",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-26",
+    "Real Madrid CF",
+    "FC Barcelona",
+    0,
+    4,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-27",
+    "CD Legan\u00e9s",
+    "RC Celta de Vigo",
+    3,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-27",
+    "Getafe CF",
+    "Valencia CF",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-27",
+    "Real Betis Balompi\u00e9",
+    "Club Atl\u00e9tico de Madrid",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-27",
+    "Real Sociedad de F\u00fatbol",
+    "CA Osasuna",
+    0,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-10-28",
+    "RCD Mallorca",
+    "Athletic Club",
+    0,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-01",
+    "Deportivo Alav\u00e9s",
+    "RCD Mallorca",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-02",
+    "CA Osasuna",
+    "Real Valladolid CF",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-02",
+    "Girona FC",
+    "CD Legan\u00e9s",
+    4,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-03",
+    "Club Atl\u00e9tico de Madrid",
+    "UD Las Palmas",
+    2,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-03",
+    "FC Barcelona",
+    "RCD Espanyol de Barcelona",
+    3,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-03",
+    "Sevilla FC",
+    "Real Sociedad de F\u00fatbol",
+    0,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-03",
+    "Athletic Club",
+    "Real Betis Balompi\u00e9",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-04",
+    "RC Celta de Vigo",
+    "Getafe CF",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-08",
+    "Rayo Vallecano de Madrid",
+    "UD Las Palmas",
+    1,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-09",
+    "Real Madrid CF",
+    "CA Osasuna",
+    4,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-09",
+    "Villarreal CF",
+    "Deportivo Alav\u00e9s",
+    3,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-09",
+    "CD Legan\u00e9s",
+    "Sevilla FC",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-10",
+    "Real Betis Balompi\u00e9",
+    "RC Celta de Vigo",
+    2,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-10",
+    "RCD Mallorca",
+    "Club Atl\u00e9tico de Madrid",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-10",
+    "Getafe CF",
+    "Girona FC",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-10",
+    "Real Valladolid CF",
+    "Athletic Club",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-10",
+    "Real Sociedad de F\u00fatbol",
+    "FC Barcelona",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-22",
+    "Getafe CF",
+    "Real Valladolid CF",
+    2,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-23",
+    "Valencia CF",
+    "Real Betis Balompi\u00e9",
+    4,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-23",
+    "Club Atl\u00e9tico de Madrid",
+    "Deportivo Alav\u00e9s",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-23",
+    "UD Las Palmas",
+    "RCD Mallorca",
+    2,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-23",
+    "Girona FC",
+    "RCD Espanyol de Barcelona",
+    4,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-23",
+    "RC Celta de Vigo",
+    "FC Barcelona",
+    2,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-24",
+    "CA Osasuna",
+    "Villarreal CF",
+    2,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-24",
+    "Sevilla FC",
+    "Rayo Vallecano de Madrid",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-24",
+    "CD Legan\u00e9s",
+    "Real Madrid CF",
+    0,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-24",
+    "Athletic Club",
+    "Real Sociedad de F\u00fatbol",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-29",
+    "RCD Mallorca",
+    "Valencia CF",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-30",
+    "FC Barcelona",
+    "UD Las Palmas",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-30",
+    "Deportivo Alav\u00e9s",
+    "CD Legan\u00e9s",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-30",
+    "RCD Espanyol de Barcelona",
+    "RC Celta de Vigo",
+    3,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-11-30",
+    "Real Valladolid CF",
+    "Club Atl\u00e9tico de Madrid",
+    0,
+    5,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-01",
+    "Villarreal CF",
+    "Girona FC",
+    2,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-01",
+    "Real Madrid CF",
+    "Getafe CF",
+    2,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-01",
+    "Rayo Vallecano de Madrid",
+    "Athletic Club",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-01",
+    "Real Sociedad de F\u00fatbol",
+    "Real Betis Balompi\u00e9",
+    2,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-02",
+    "Sevilla FC",
+    "CA Osasuna",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-03",
+    "RCD Mallorca",
+    "FC Barcelona",
+    1,
+    5,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-04",
+    "Athletic Club",
+    "Real Madrid CF",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-06",
+    "RC Celta de Vigo",
+    "RCD Mallorca",
+    2,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-07",
+    "UD Las Palmas",
+    "Real Valladolid CF",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-07",
+    "Real Betis Balompi\u00e9",
+    "FC Barcelona",
+    2,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-07",
+    "Valencia CF",
+    "Rayo Vallecano de Madrid",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-07",
+    "Girona FC",
+    "Real Madrid CF",
+    0,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-08",
+    "CD Legan\u00e9s",
+    "Real Sociedad de F\u00fatbol",
+    0,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-08",
+    "Athletic Club",
+    "Villarreal CF",
+    2,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-08",
+    "CA Osasuna",
+    "Deportivo Alav\u00e9s",
+    2,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-08",
+    "Club Atl\u00e9tico de Madrid",
+    "Sevilla FC",
+    4,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-09",
+    "Getafe CF",
+    "RCD Espanyol de Barcelona",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-13",
+    "Real Valladolid CF",
+    "Valencia CF",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-14",
+    "RCD Espanyol de Barcelona",
+    "CA Osasuna",
+    0,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-14",
+    "RCD Mallorca",
+    "Girona FC",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-14",
+    "Sevilla FC",
+    "RC Celta de Vigo",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-14",
+    "Rayo Vallecano de Madrid",
+    "Real Madrid CF",
+    3,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-15",
+    "Club Atl\u00e9tico de Madrid",
+    "Getafe CF",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-15",
+    "Deportivo Alav\u00e9s",
+    "Athletic Club",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-15",
+    "Villarreal CF",
+    "Real Betis Balompi\u00e9",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-15",
+    "Real Sociedad de F\u00fatbol",
+    "UD Las Palmas",
+    0,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-15",
+    "FC Barcelona",
+    "CD Legan\u00e9s",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-18",
+    "Villarreal CF",
+    "Rayo Vallecano de Madrid",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-18",
+    "RCD Espanyol de Barcelona",
+    "Valencia CF",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-20",
+    "Girona FC",
+    "Real Valladolid CF",
+    3,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-21",
+    "Getafe CF",
+    "RCD Mallorca",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-21",
+    "RC Celta de Vigo",
+    "Real Sociedad de F\u00fatbol",
+    2,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-21",
+    "CA Osasuna",
+    "Athletic Club",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-21",
+    "FC Barcelona",
+    "Club Atl\u00e9tico de Madrid",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-22",
+    "Valencia CF",
+    "Deportivo Alav\u00e9s",
+    2,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-22",
+    "Real Madrid CF",
+    "Sevilla FC",
+    4,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-22",
+    "CD Legan\u00e9s",
+    "Villarreal CF",
+    2,
+    5,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-22",
+    "UD Las Palmas",
+    "RCD Espanyol de Barcelona",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2024-12-22",
+    "Real Betis Balompi\u00e9",
+    "Rayo Vallecano de Madrid",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-03",
+    "Valencia CF",
+    "Real Madrid CF",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-10",
+    "Rayo Vallecano de Madrid",
+    "RC Celta de Vigo",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-11",
+    "Deportivo Alav\u00e9s",
+    "Girona FC",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-11",
+    "Real Valladolid CF",
+    "Real Betis Balompi\u00e9",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-11",
+    "RCD Espanyol de Barcelona",
+    "CD Legan\u00e9s",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-11",
+    "Sevilla FC",
+    "Valencia CF",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-12",
+    "UD Las Palmas",
+    "Getafe CF",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-12",
+    "Club Atl\u00e9tico de Madrid",
+    "CA Osasuna",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-13",
+    "Real Sociedad de F\u00fatbol",
+    "Villarreal CF",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-17",
+    "RCD Espanyol de Barcelona",
+    "Real Valladolid CF",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-18",
+    "Girona FC",
+    "Sevilla FC",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-18",
+    "CD Legan\u00e9s",
+    "Club Atl\u00e9tico de Madrid",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-18",
+    "Real Betis Balompi\u00e9",
+    "Deportivo Alav\u00e9s",
+    1,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-18",
+    "Getafe CF",
+    "FC Barcelona",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-19",
+    "RC Celta de Vigo",
+    "Athletic Club",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-19",
+    "Real Madrid CF",
+    "UD Las Palmas",
+    4,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-19",
+    "CA Osasuna",
+    "Rayo Vallecano de Madrid",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-19",
+    "Valencia CF",
+    "Real Sociedad de F\u00fatbol",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-20",
+    "Villarreal CF",
+    "RCD Mallorca",
+    4,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-24",
+    "UD Las Palmas",
+    "CA Osasuna",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-25",
+    "RCD Mallorca",
+    "Real Betis Balompi\u00e9",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-25",
+    "Club Atl\u00e9tico de Madrid",
+    "Villarreal CF",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-25",
+    "Sevilla FC",
+    "RCD Espanyol de Barcelona",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-25",
+    "Real Valladolid CF",
+    "Real Madrid CF",
+    0,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-26",
+    "Rayo Vallecano de Madrid",
+    "Girona FC",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-26",
+    "Real Sociedad de F\u00fatbol",
+    "Getafe CF",
+    0,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-26",
+    "Athletic Club",
+    "CD Legan\u00e9s",
+    0,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-26",
+    "FC Barcelona",
+    "Valencia CF",
+    7,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-27",
+    "Deportivo Alav\u00e9s",
+    "RC Celta de Vigo",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-01-31",
+    "CD Legan\u00e9s",
+    "Rayo Vallecano de Madrid",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-01",
+    "Getafe CF",
+    "Sevilla FC",
+    0,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-01",
+    "Villarreal CF",
+    "Real Valladolid CF",
+    5,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-01",
+    "Club Atl\u00e9tico de Madrid",
+    "RCD Mallorca",
+    2,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-01",
+    "RCD Espanyol de Barcelona",
+    "Real Madrid CF",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-02",
+    "FC Barcelona",
+    "Deportivo Alav\u00e9s",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-02",
+    "Valencia CF",
+    "RC Celta de Vigo",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-02",
+    "CA Osasuna",
+    "Real Sociedad de F\u00fatbol",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-02",
+    "Real Betis Balompi\u00e9",
+    "Athletic Club",
+    2,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-03",
+    "Girona FC",
+    "UD Las Palmas",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-07",
+    "Rayo Vallecano de Madrid",
+    "Real Valladolid CF",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-08",
+    "RC Celta de Vigo",
+    "Real Betis Balompi\u00e9",
+    3,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-08",
+    "Athletic Club",
+    "Girona FC",
+    3,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-08",
+    "UD Las Palmas",
+    "Villarreal CF",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-08",
+    "Real Madrid CF",
+    "Club Atl\u00e9tico de Madrid",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-09",
+    "Deportivo Alav\u00e9s",
+    "Getafe CF",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-09",
+    "Valencia CF",
+    "CD Legan\u00e9s",
+    2,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-09",
+    "Real Sociedad de F\u00fatbol",
+    "RCD Espanyol de Barcelona",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-09",
+    "Sevilla FC",
+    "FC Barcelona",
+    1,
+    4,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-10",
+    "RCD Mallorca",
+    "CA Osasuna",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-14",
+    "Girona FC",
+    "Getafe CF",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-15",
+    "CD Legan\u00e9s",
+    "Deportivo Alav\u00e9s",
+    3,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-15",
+    "CA Osasuna",
+    "Real Madrid CF",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-15",
+    "Club Atl\u00e9tico de Madrid",
+    "RC Celta de Vigo",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-15",
+    "Villarreal CF",
+    "Valencia CF",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-16",
+    "RCD Espanyol de Barcelona",
+    "Athletic Club",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-16",
+    "Real Valladolid CF",
+    "Sevilla FC",
+    0,
+    4,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-16",
+    "RCD Mallorca",
+    "UD Las Palmas",
+    3,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-16",
+    "Real Betis Balompi\u00e9",
+    "Real Sociedad de F\u00fatbol",
+    3,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-17",
+    "FC Barcelona",
+    "Rayo Vallecano de Madrid",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-21",
+    "RC Celta de Vigo",
+    "CA Osasuna",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-22",
+    "Deportivo Alav\u00e9s",
+    "RCD Espanyol de Barcelona",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-22",
+    "Rayo Vallecano de Madrid",
+    "Villarreal CF",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-22",
+    "Valencia CF",
+    "Club Atl\u00e9tico de Madrid",
+    0,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-22",
+    "UD Las Palmas",
+    "FC Barcelona",
+    0,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-23",
+    "Athletic Club",
+    "Real Valladolid CF",
+    7,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-23",
+    "Real Madrid CF",
+    "Girona FC",
+    2,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-23",
+    "Getafe CF",
+    "Real Betis Balompi\u00e9",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-23",
+    "Real Sociedad de F\u00fatbol",
+    "CD Legan\u00e9s",
+    3,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-24",
+    "Sevilla FC",
+    "RCD Mallorca",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-02-28",
+    "Real Valladolid CF",
+    "UD Las Palmas",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-01",
+    "Girona FC",
+    "RC Celta de Vigo",
+    2,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-01",
+    "Rayo Vallecano de Madrid",
+    "Sevilla FC",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-01",
+    "Real Betis Balompi\u00e9",
+    "Real Madrid CF",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-01",
+    "Club Atl\u00e9tico de Madrid",
+    "Athletic Club",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-02",
+    "CD Legan\u00e9s",
+    "Getafe CF",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-02",
+    "FC Barcelona",
+    "Real Sociedad de F\u00fatbol",
+    4,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-02",
+    "RCD Mallorca",
+    "Deportivo Alav\u00e9s",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-02",
+    "CA Osasuna",
+    "Valencia CF",
+    3,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-08",
+    "RC Celta de Vigo",
+    "CD Legan\u00e9s",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-08",
+    "Deportivo Alav\u00e9s",
+    "Villarreal CF",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-08",
+    "Valencia CF",
+    "Real Valladolid CF",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-09",
+    "Getafe CF",
+    "Club Atl\u00e9tico de Madrid",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-09",
+    "Real Madrid CF",
+    "Rayo Vallecano de Madrid",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-09",
+    "Athletic Club",
+    "RCD Mallorca",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-09",
+    "Real Betis Balompi\u00e9",
+    "UD Las Palmas",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-09",
+    "Real Sociedad de F\u00fatbol",
+    "Sevilla FC",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-10",
+    "RCD Espanyol de Barcelona",
+    "Girona FC",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-14",
+    "UD Las Palmas",
+    "Deportivo Alav\u00e9s",
+    2,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-15",
+    "Real Valladolid CF",
+    "RC Celta de Vigo",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-15",
+    "RCD Mallorca",
+    "RCD Espanyol de Barcelona",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-15",
+    "Villarreal CF",
+    "Real Madrid CF",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-15",
+    "Girona FC",
+    "Valencia CF",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-16",
+    "CD Legan\u00e9s",
+    "Real Betis Balompi\u00e9",
+    2,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-16",
+    "Sevilla FC",
+    "Athletic Club",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-16",
+    "CA Osasuna",
+    "Getafe CF",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-16",
+    "Rayo Vallecano de Madrid",
+    "Real Sociedad de F\u00fatbol",
+    2,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-16",
+    "Club Atl\u00e9tico de Madrid",
+    "FC Barcelona",
+    2,
+    4,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-27",
+    "FC Barcelona",
+    "CA Osasuna",
+    3,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-29",
+    "Real Sociedad de F\u00fatbol",
+    "Real Valladolid CF",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-29",
+    "RCD Espanyol de Barcelona",
+    "Club Atl\u00e9tico de Madrid",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-29",
+    "Deportivo Alav\u00e9s",
+    "Rayo Vallecano de Madrid",
+    0,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-29",
+    "Real Madrid CF",
+    "CD Legan\u00e9s",
+    3,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-30",
+    "Getafe CF",
+    "Villarreal CF",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-30",
+    "FC Barcelona",
+    "Girona FC",
+    4,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-30",
+    "Athletic Club",
+    "CA Osasuna",
+    0,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-30",
+    "Valencia CF",
+    "RCD Mallorca",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-30",
+    "Real Betis Balompi\u00e9",
+    "Sevilla FC",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-03-31",
+    "RC Celta de Vigo",
+    "UD Las Palmas",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-04",
+    "Rayo Vallecano de Madrid",
+    "RCD Espanyol de Barcelona",
+    0,
+    4,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-05",
+    "Girona FC",
+    "Deportivo Alav\u00e9s",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-05",
+    "Real Madrid CF",
+    "Valencia CF",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-05",
+    "RCD Mallorca",
+    "RC Celta de Vigo",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-05",
+    "FC Barcelona",
+    "Real Betis Balompi\u00e9",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-06",
+    "UD Las Palmas",
+    "Real Sociedad de F\u00fatbol",
+    1,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-06",
+    "Sevilla FC",
+    "Club Atl\u00e9tico de Madrid",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-06",
+    "Real Valladolid CF",
+    "Getafe CF",
+    0,
+    4,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-06",
+    "Villarreal CF",
+    "Athletic Club",
+    0,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-07",
+    "CD Legan\u00e9s",
+    "CA Osasuna",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-11",
+    "Valencia CF",
+    "Sevilla FC",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-12",
+    "Real Sociedad de F\u00fatbol",
+    "RCD Mallorca",
+    0,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-12",
+    "Getafe CF",
+    "UD Las Palmas",
+    1,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-12",
+    "RC Celta de Vigo",
+    "RCD Espanyol de Barcelona",
+    0,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-12",
+    "CD Legan\u00e9s",
+    "FC Barcelona",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-13",
+    "CA Osasuna",
+    "Girona FC",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-13",
+    "Deportivo Alav\u00e9s",
+    "Real Madrid CF",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-13",
+    "Real Betis Balompi\u00e9",
+    "Villarreal CF",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-13",
+    "Athletic Club",
+    "Rayo Vallecano de Madrid",
+    3,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-14",
+    "Club Atl\u00e9tico de Madrid",
+    "Real Valladolid CF",
+    4,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-18",
+    "RCD Espanyol de Barcelona",
+    "Getafe CF",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-19",
+    "Rayo Vallecano de Madrid",
+    "Valencia CF",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-19",
+    "FC Barcelona",
+    "RC Celta de Vigo",
+    4,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-19",
+    "RCD Mallorca",
+    "CD Legan\u00e9s",
+    0,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-19",
+    "UD Las Palmas",
+    "Club Atl\u00e9tico de Madrid",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-20",
+    "Real Valladolid CF",
+    "CA Osasuna",
+    2,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-20",
+    "Villarreal CF",
+    "Real Sociedad de F\u00fatbol",
+    2,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-20",
+    "Sevilla FC",
+    "Deportivo Alav\u00e9s",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-20",
+    "Real Madrid CF",
+    "Athletic Club",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-21",
+    "Girona FC",
+    "Real Betis Balompi\u00e9",
+    1,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-22",
+    "Valencia CF",
+    "RCD Espanyol de Barcelona",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-22",
+    "FC Barcelona",
+    "RCD Mallorca",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-23",
+    "Athletic Club",
+    "UD Las Palmas",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-23",
+    "RC Celta de Vigo",
+    "Villarreal CF",
+    3,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-23",
+    "Deportivo Alav\u00e9s",
+    "Real Sociedad de F\u00fatbol",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-23",
+    "Getafe CF",
+    "Real Madrid CF",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-24",
+    "CA Osasuna",
+    "Sevilla FC",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-24",
+    "CD Legan\u00e9s",
+    "Girona FC",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-24",
+    "Club Atl\u00e9tico de Madrid",
+    "Rayo Vallecano de Madrid",
+    3,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-24",
+    "Real Betis Balompi\u00e9",
+    "Real Valladolid CF",
+    5,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-04-27",
+    "Villarreal CF",
+    "RCD Espanyol de Barcelona",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-02",
+    "Rayo Vallecano de Madrid",
+    "Getafe CF",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-03",
+    "Deportivo Alav\u00e9s",
+    "Club Atl\u00e9tico de Madrid",
+    0,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-03",
+    "Villarreal CF",
+    "CA Osasuna",
+    4,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-03",
+    "UD Las Palmas",
+    "Valencia CF",
+    2,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-03",
+    "Real Valladolid CF",
+    "FC Barcelona",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-04",
+    "Real Madrid CF",
+    "RC Celta de Vigo",
+    3,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-04",
+    "Sevilla FC",
+    "CD Legan\u00e9s",
+    2,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-04",
+    "RCD Espanyol de Barcelona",
+    "Real Betis Balompi\u00e9",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-04",
+    "Real Sociedad de F\u00fatbol",
+    "Athletic Club",
+    0,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-05",
+    "Girona FC",
+    "RCD Mallorca",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-09",
+    "UD Las Palmas",
+    "Rayo Vallecano de Madrid",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-10",
+    "Valencia CF",
+    "Getafe CF",
+    3,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-10",
+    "RC Celta de Vigo",
+    "Sevilla FC",
+    3,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-10",
+    "Girona FC",
+    "Villarreal CF",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-10",
+    "RCD Mallorca",
+    "Real Valladolid CF",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-10",
+    "Club Atl\u00e9tico de Madrid",
+    "Real Sociedad de F\u00fatbol",
+    4,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-11",
+    "CD Legan\u00e9s",
+    "RCD Espanyol de Barcelona",
+    3,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-11",
+    "FC Barcelona",
+    "Real Madrid CF",
+    4,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-11",
+    "Athletic Club",
+    "Deportivo Alav\u00e9s",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-11",
+    "Real Betis Balompi\u00e9",
+    "CA Osasuna",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-13",
+    "Real Valladolid CF",
+    "Girona FC",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-13",
+    "Real Sociedad de F\u00fatbol",
+    "RC Celta de Vigo",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-13",
+    "Sevilla FC",
+    "UD Las Palmas",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-14",
+    "Deportivo Alav\u00e9s",
+    "Valencia CF",
+    1,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-14",
+    "Villarreal CF",
+    "CD Legan\u00e9s",
+    3,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-14",
+    "Real Madrid CF",
+    "RCD Mallorca",
+    2,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-15",
+    "CA Osasuna",
+    "Club Atl\u00e9tico de Madrid",
+    2,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-15",
+    "Rayo Vallecano de Madrid",
+    "Real Betis Balompi\u00e9",
+    2,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-15",
+    "Getafe CF",
+    "Athletic Club",
+    0,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-15",
+    "RCD Espanyol de Barcelona",
+    "FC Barcelona",
+    0,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-18",
+    "Club Atl\u00e9tico de Madrid",
+    "Real Betis Balompi\u00e9",
+    4,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-18",
+    "RC Celta de Vigo",
+    "Rayo Vallecano de Madrid",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-18",
+    "FC Barcelona",
+    "Villarreal CF",
+    2,
+    3,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-18",
+    "Sevilla FC",
+    "Real Madrid CF",
+    0,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-18",
+    "Valencia CF",
+    "Athletic Club",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-18",
+    "RCD Mallorca",
+    "Getafe CF",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-18",
+    "Real Sociedad de F\u00fatbol",
+    "Girona FC",
+    3,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-18",
+    "Real Valladolid CF",
+    "Deportivo Alav\u00e9s",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-18",
+    "UD Las Palmas",
+    "CD Legan\u00e9s",
+    0,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-18",
+    "CA Osasuna",
+    "RCD Espanyol de Barcelona",
+    2,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-23",
+    "Real Betis Balompi\u00e9",
+    "Valencia CF",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-24",
+    "Real Madrid CF",
+    "Real Sociedad de F\u00fatbol",
+    2,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-24",
+    "CD Legan\u00e9s",
+    "Real Valladolid CF",
+    3,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-24",
+    "RCD Espanyol de Barcelona",
+    "UD Las Palmas",
+    2,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-24",
+    "Deportivo Alav\u00e9s",
+    "CA Osasuna",
+    1,
+    1,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-24",
+    "Getafe CF",
+    "RC Celta de Vigo",
+    1,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-24",
+    "Rayo Vallecano de Madrid",
+    "RCD Mallorca",
+    0,
+    0,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-25",
+    "Girona FC",
+    "Club Atl\u00e9tico de Madrid",
+    0,
+    4,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-25",
+    "Villarreal CF",
+    "Sevilla FC",
+    4,
+    2,
+    "La Liga",
+    false
+  ],
+  [
+    "2025-05-25",
+    "Athletic Club",
+    "FC Barcelona",
+    0,
+    3,
+    "La Liga",
+    false
   ]
 ]
