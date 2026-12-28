@@ -3146,5 +3146,117 @@
       "pd": 0.25689557219005466,
       "pa": 0.2731467009280443
     }
+  },
+  "Real Sociedad de F\u00fatbol|CA Osasuna": {
+    "home": "Real Sociedad de F\u00fatbol",
+    "away": "CA Osasuna",
+    "date": "2027-01-02",
+    "ph": 0.5511588123030288,
+    "pd": 0.21603904631371987,
+    "pa": 0.23280214138325153,
+    "predicted_winner": "H",
+    "predicted_score": "2-1",
+    "snapped_at": "2026-12-28",
+    "model": {
+      "sha": "29aaa44",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.5700443731711277,
+      "pd": 0.23140622242599965,
+      "pa": 0.19854940440287264
+    }
+  },
+  "Levante UD|Valencia CF": {
+    "home": "Levante UD",
+    "away": "Valencia CF",
+    "date": "2027-01-02",
+    "ph": 0.417048458923215,
+    "pd": 0.25482898510885493,
+    "pa": 0.32812255596793016,
+    "predicted_winner": "H",
+    "predicted_score": "2-1",
+    "snapped_at": "2026-12-28",
+    "model": {
+      "sha": "29aaa44",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.37196035111455567,
+      "pd": 0.2855101638648702,
+      "pa": 0.342529485020574
+    }
+  },
+  "RCD Espanyol de Barcelona|FC Barcelona": {
+    "home": "RCD Espanyol de Barcelona",
+    "away": "FC Barcelona",
+    "date": "2027-01-02",
+    "ph": 0.13291748770090395,
+    "pd": 0.1793257755185057,
+    "pa": 0.6877567367805905,
+    "predicted_winner": "A",
+    "predicted_score": "0-2",
+    "snapped_at": "2026-12-28",
+    "model": {
+      "sha": "29aaa44",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.07630152689822728,
+      "pd": 0.12705662708445253,
+      "pa": 0.7966418460173201
+    }
+  },
+  "Rayo Vallecano de Madrid|Club Atl\u00e9tico de Madrid": {
+    "home": "Rayo Vallecano de Madrid",
+    "away": "Club Atl\u00e9tico de Madrid",
+    "date": "2027-01-02",
+    "ph": 0.25182301366191756,
+    "pd": 0.2459607987000649,
+    "pa": 0.5022161876380177,
+    "predicted_winner": "A",
+    "predicted_score": "0-1",
+    "snapped_at": "2026-12-28",
+    "model": {
+      "sha": "29aaa44",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.20926013080025335,
+      "pd": 0.24147990415844692,
+      "pa": 0.5492599650412996
+    }
   }
 }
