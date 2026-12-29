@@ -3258,5 +3258,145 @@
       "pd": 0.24147990415844692,
       "pa": 0.5492599650412996
     }
+  },
+  "Real Madrid CF|Getafe CF": {
+    "home": "Real Madrid CF",
+    "away": "Getafe CF",
+    "date": "2027-01-03",
+    "ph": 0.7309804662354795,
+    "pd": 0.1910909842044582,
+    "pa": 0.07792854956006241,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-29",
+    "model": {
+      "sha": "7cf5844",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.869413913798647,
+      "pd": 0.08870465745659566,
+      "pa": 0.04188142874475749
+    }
+  },
+  "Real Racing Club de Santander|Athletic Club": {
+    "home": "Real Racing Club de Santander",
+    "away": "Athletic Club",
+    "date": "2027-01-03",
+    "ph": 0.26536809699974934,
+    "pd": 0.20966789379520304,
+    "pa": 0.5249640092050478,
+    "predicted_winner": "A",
+    "predicted_score": "1-2",
+    "snapped_at": "2026-12-29",
+    "model": {
+      "sha": "7cf5844",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.2299874951969077,
+      "pd": 0.22737789496487407,
+      "pa": 0.5426346098382183
+    }
+  },
+  "M\u00e1laga CF|Elche CF": {
+    "home": "M\u00e1laga CF",
+    "away": "Elche CF",
+    "date": "2027-01-03",
+    "ph": 0.21668208676962697,
+    "pd": 0.23059684773785746,
+    "pa": 0.5527210654925157,
+    "predicted_winner": "A",
+    "predicted_score": "0-1",
+    "snapped_at": "2026-12-29",
+    "model": {
+      "sha": "7cf5844",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.37470292167705405,
+      "pd": 0.26782576079875914,
+      "pa": 0.35747131752418687
+    }
+  },
+  "RC Celta de Vigo|RC Deportivo La Coru\u00f1a": {
+    "home": "RC Celta de Vigo",
+    "away": "RC Deportivo La Coru\u00f1a",
+    "date": "2027-01-03",
+    "ph": 0.5353217027704719,
+    "pd": 0.2495943706342326,
+    "pa": 0.21508392659529568,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-29",
+    "model": {
+      "sha": "7cf5844",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.5042914598234803,
+      "pd": 0.2658856297743828,
+      "pa": 0.2298229104021369
+    }
+  },
+  "Villarreal CF|Sevilla FC": {
+    "home": "Villarreal CF",
+    "away": "Sevilla FC",
+    "date": "2027-01-03",
+    "ph": 0.612010196479932,
+    "pd": 0.20025969827735693,
+    "pa": 0.18773010524271103,
+    "predicted_winner": "H",
+    "predicted_score": "2-1",
+    "snapped_at": "2026-12-29",
+    "model": {
+      "sha": "7cf5844",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.49032755423991065,
+      "pd": 0.24938701834533364,
+      "pa": 0.26028542741475574
+    }
   }
 }
