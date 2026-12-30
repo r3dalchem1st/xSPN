@@ -1531,28 +1531,28 @@
   },
   "Hull City AFC|Leeds United FC": {
     "date": "2026-12-29",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Hull City AFC": null,
-      "Leeds United FC": null
+      "Hull City AFC": 0,
+      "Leeds United FC": 5
     },
     "round": "Matchday 18"
   },
   "Tottenham Hotspur FC|Brighton & Hove Albion FC": {
     "date": "2026-12-29",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Tottenham Hotspur FC": null,
-      "Brighton & Hove Albion FC": null
+      "Tottenham Hotspur FC": 1,
+      "Brighton & Hove Albion FC": 1
     },
     "round": "Matchday 18"
   },
   "Everton FC|Manchester City FC": {
     "date": "2026-12-29",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Everton FC": null,
-      "Manchester City FC": null
+      "Everton FC": 0,
+      "Manchester City FC": 0
     },
     "round": "Matchday 18"
   },
