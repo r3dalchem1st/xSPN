@@ -3398,5 +3398,33 @@
       "pd": 0.24938701834533364,
       "pa": 0.26028542741475574
     }
+  },
+  "Real Betis Balompi\u00e9|Deportivo Alav\u00e9s": {
+    "home": "Real Betis Balompi\u00e9",
+    "away": "Deportivo Alav\u00e9s",
+    "date": "2027-01-04",
+    "ph": 0.5513541585251579,
+    "pd": 0.23147388608812206,
+    "pa": 0.21717195538671996,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2026-12-30",
+    "model": {
+      "sha": "4a06271",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.5659984687986002,
+      "pd": 0.2307795290511606,
+      "pa": 0.20322200215023922
+    }
   }
 }
