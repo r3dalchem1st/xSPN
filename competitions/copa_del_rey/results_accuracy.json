@@ -391,16 +391,6 @@
       "xg_regime": "pre_xg"
     },
     {
-      "home": "Real \u00c1vila",
-      "away": "Real Madrid CF",
-      "date": "2026-12-17",
-      "correct_winner": true,
-      "brier": 0.011028965422714965,
-      "log_loss": 0.08655670046792871,
-      "total_goal_error": 1,
-      "xg_regime": "pre_xg"
-    },
-    {
       "home": "Granada CF",
       "away": "Athletic Club",
       "date": "2026-12-17",
@@ -412,9 +402,9 @@
     }
   ],
   "summary": {
-    "n_scored": 41,
-    "accuracy": 0.5365853658536586,
-    "avg_brier": 0.5500716062238654,
-    "avg_log_loss": 0.9332336396416364
+    "n_scored": 40,
+    "accuracy": 0.525,
+    "avg_brier": 0.5635476722438942,
+    "avg_log_loss": 0.9544005631209791
   }
 }

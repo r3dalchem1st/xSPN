@@ -482,5 +482,16 @@
     "predicted_winner": "A",
     "predicted_score": "0-1",
     "snapped_at": "2026-12-12"
+  },
+  "Round of 16|CF Rayo Majadahonda|Club Atl\u00e9tico de Madrid": {
+    "home": "CF Rayo Majadahonda",
+    "away": "Club Atl\u00e9tico de Madrid",
+    "date": "2027-01-05",
+    "ph": 0.09377137153247755,
+    "pd": 0.16271831510325807,
+    "pa": 0.7435103133642645,
+    "predicted_winner": "A",
+    "predicted_score": "0-3",
+    "snapped_at": "2026-12-31"
   }
 }
