@@ -4095,5 +4095,117 @@
       "pd": 0.23694593270043118,
       "pa": 0.5568653714798036
     }
+  },
+  "Fulham FC|Tottenham Hotspur FC": {
+    "home": "Fulham FC",
+    "away": "Tottenham Hotspur FC",
+    "date": "2027-01-06",
+    "ph": 0.378770996382817,
+    "pd": 0.27093742231801005,
+    "pa": 0.3502915812991728,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2027-01-01",
+    "model": {
+      "sha": "e2571cc",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.2788071675003791,
+      "pd": 0.2653131497136891,
+      "pa": 0.45587968278593194
+    }
+  },
+  "Crystal Palace FC|Chelsea FC": {
+    "home": "Crystal Palace FC",
+    "away": "Chelsea FC",
+    "date": "2027-01-06",
+    "ph": 0.2840512791666369,
+    "pd": 0.22681264942236273,
+    "pa": 0.4891360714110004,
+    "predicted_winner": "A",
+    "predicted_score": "1-2",
+    "snapped_at": "2027-01-01",
+    "model": {
+      "sha": "e2571cc",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.22918748990589452,
+      "pd": 0.2439727669563912,
+      "pa": 0.5268397431377142
+    }
+  },
+  "Ipswich Town FC|Coventry City FC": {
+    "home": "Ipswich Town FC",
+    "away": "Coventry City FC",
+    "date": "2027-01-06",
+    "ph": 0.4101438160873345,
+    "pd": 0.2281027591179936,
+    "pa": 0.3617534247946718,
+    "predicted_winner": "H",
+    "predicted_score": "1-0",
+    "snapped_at": "2027-01-01",
+    "model": {
+      "sha": "e2571cc",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.44407046598635724,
+      "pd": 0.26544734949625115,
+      "pa": 0.29048218451739155
+    }
+  },
+  "Leeds United FC|Manchester City FC": {
+    "home": "Leeds United FC",
+    "away": "Manchester City FC",
+    "date": "2027-01-06",
+    "ph": 0.2875393190461267,
+    "pd": 0.25545245446952797,
+    "pa": 0.45700822648434575,
+    "predicted_winner": "A",
+    "predicted_score": "1-2",
+    "snapped_at": "2027-01-01",
+    "model": {
+      "sha": "e2571cc",
+      "odds_fit_weight": 0.0,
+      "momentum_weight": 0.0,
+      "momentum_n": 5,
+      "strength_shrink": 1.0,
+      "draw_inflate": 0.0,
+      "use_rho": false,
+      "xg_weight": 0.75,
+      "xg_coverage": 0.0,
+      "ensemble": 60
+    },
+    "market": {
+      "ph": 0.27278585025905117,
+      "pd": 0.25951991054057083,
+      "pa": 0.46769423920037795
+    }
   }
 }
