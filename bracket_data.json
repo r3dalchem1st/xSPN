@@ -83,7 +83,7 @@
       {
         "home": "Canada",
         "away": "Qatar",
-        "lam": 2.94,
+        "lam": 2.95,
         "mu": 0.93,
         "score": "2\u20130",
         "ph": 0.694,
@@ -399,7 +399,7 @@
       {
         "home": "Sweden",
         "away": "Tunisia",
-        "lam": 3.23,
+        "lam": 3.22,
         "mu": 1.03,
         "score": "3\u20131",
         "ph": 0.748,
@@ -538,7 +538,7 @@
         "lam": 0.82,
         "mu": 1.29,
         "score": "0\u20131",
-        "ph": 0.209,
+        "ph": 0.208,
         "pd": 0.38,
         "pa": 0.412,
         "likely_winner": "Uruguay"
@@ -1163,7 +1163,7 @@
       "win_pct": 78.8,
       "ph": 0.705,
       "pd": 0.17,
-      "pa": 0.125,
+      "pa": 0.124,
       "reg_winner": "England",
       "lam": 2.44,
       "mu": 0.92
@@ -1436,15 +1436,15 @@
     "mu": 1.8
   },
   "champion": "Spain",
-  "champion_pct": 92.7,
+  "champion_pct": 92.5,
   "reach_final": {
     "Spain": 97.6,
-    "Argentina": 84.1,
-    "England": 9.2,
-    "Colombia": 6.0,
+    "Argentina": 83.8,
+    "England": 9.3,
+    "Colombia": 6.1,
     "France": 1.9,
     "Senegal": 0.8,
-    "USA": 0.4,
+    "USA": 0.3,
     "Algeria": 0.1
   }
 }
