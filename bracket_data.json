@@ -1100,7 +1100,7 @@
       "pd": 0.234,
       "pa": 0.234,
       "reg_winner": "Portugal",
-      "lam": 1.77,
+      "lam": 1.76,
       "mu": 1.09
     },
     {
@@ -1161,7 +1161,7 @@
       "score": "2\u20131",
       "winner": "England",
       "win_pct": 78.8,
-      "ph": 0.705,
+      "ph": 0.706,
       "pd": 0.17,
       "pa": 0.124,
       "reg_winner": "England",
@@ -1189,7 +1189,7 @@
       "win_pct": 66.6,
       "ph": 0.557,
       "pd": 0.211,
-      "pa": 0.232,
+      "pa": 0.231,
       "reg_winner": "Belgium",
       "lam": 2.07,
       "mu": 1.27
@@ -1436,15 +1436,15 @@
     "mu": 1.8
   },
   "champion": "Spain",
-  "champion_pct": 92.5,
+  "champion_pct": 92.6,
   "reach_final": {
     "Spain": 97.6,
-    "Argentina": 83.8,
+    "Argentina": 83.9,
     "England": 9.3,
     "Colombia": 6.1,
     "France": 1.9,
     "Senegal": 0.8,
     "USA": 0.3,
-    "Algeria": 0.1
+    "Algeria": 0.2
   }
 }
