@@ -1621,10 +1621,10 @@
   },
   "Leeds United FC|Everton FC": {
     "date": "2027-01-01",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "goals": {
-      "Leeds United FC": null,
-      "Everton FC": null
+      "Leeds United FC": 3,
+      "Everton FC": 1
     },
     "round": "Matchday 19"
   },

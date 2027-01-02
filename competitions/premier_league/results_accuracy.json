@@ -2279,24 +2279,34 @@
       "market_correct_winner": true,
       "market_brier": 0.29239750149120936,
       "disagree": false
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "Everton FC",
+      "date": "2027-01-01",
+      "correct_winner": true,
+      "brier": 0.4379842528246727,
+      "log_loss": 0.7769477217732619,
+      "total_goal_error": 3,
+      "xg_regime": "goals"
     }
   ],
   "summary": {
-    "n_scored": 180,
-    "accuracy": 0.4888888888888889,
-    "avg_brier": 0.6182056645802517,
-    "avg_log_loss": 1.0323402388248986,
-    "avg_goal_error": 2.088888888888889,
+    "n_scored": 181,
+    "accuracy": 0.49171270718232046,
+    "avg_brier": 0.6172099661727624,
+    "avg_log_loss": 1.030929230443398,
+    "avg_goal_error": 2.0939226519337018,
     "baseline": {
       "base_rate": [
         0.41710526315789476,
         0.25921052631578945,
         0.3236842105263158
       ],
-      "avg_brier": 0.6607629270544784,
-      "skill": 0.06440625030816449,
-      "skill_lo": 0.0041312568495850445,
-      "skill_hi": 0.12813678529998845
+      "avg_brier": 0.6599395287797861,
+      "skill": 0.06474769390769708,
+      "skill_lo": 0.006617156461093368,
+      "skill_hi": 0.12415465493721214
     },
     "vs_market": {
       "n": 120,
@@ -2315,8 +2325,8 @@
     },
     "by_xg_regime": {
       "goals": {
-        "n": 89,
-        "avg_brier": 0.5965755205604677,
+        "n": 90,
+        "avg_brier": 0.5948133953634033,
         "vs_market": {
           "n": 89,
           "accuracy": 0.4943820224719101,
